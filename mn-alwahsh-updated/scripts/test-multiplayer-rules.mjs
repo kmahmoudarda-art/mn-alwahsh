@@ -69,12 +69,15 @@ const gArgs = { goldenTile: '1-4', numCategories: 6, answeredTiles: none };
 assert.ok(R.goldenAvailable({ ...gArgs, goldenOwner: 1, team: 1 }));
 assert.ok(!R.goldenAvailable({ ...gArgs, goldenOwner: 1, team: 2 }));
 assert.ok(!R.goldenAvailable({ ...gArgs, goldenOwner: null, team: 1 }));
-const side1Done = new Set(); // all of columns 0-2 except the golden
-for (let c = 0; c < 3; c++) for (let r = 0; r < 6; r++) if (`${c}-${r}` !== '1-4') side1Done.add(`${c}-${r}`);
-assert.ok(R.goldenAvailable({ ...gArgs, answeredTiles: side1Done, goldenOwner: null, team: 2 }));
-assert.ok(R.goldenAvailable({ ...gArgs, answeredTiles: side1Done, goldenOwner: 1, team: 2 }));
-const side1Almost = new Set(side1Done); side1Almost.delete('0-0');
-assert.ok(!R.goldenAvailable({ ...gArgs, answeredTiles: side1Almost, goldenOwner: null, team: 2 }));
+const allDone = allBut(['1-4']); // everything but the golden answered
+assert.ok(R.goldenAvailable({ ...gArgs, answeredTiles: allDone, goldenOwner: null, team: 2 }));
+assert.ok(R.goldenAvailable({ ...gArgs, answeredTiles: allDone, goldenOwner: 1, team: 2 }));
+const almost = allBut(['1-4', '0-0']); // one other tile still open
+assert.ok(!R.goldenAvailable({ ...gArgs, answeredTiles: almost, goldenOwner: null, team: 2 }));
+// a whole side finished is NOT enough
+const side1 = new Set();
+for (let c = 0; c < 3; c++) for (let r = 0; r < 6; r++) if (`${c}-${r}` !== '1-4') side1.add(`${c}-${r}`);
+assert.ok(!R.goldenAvailable({ ...gArgs, answeredTiles: side1, goldenOwner: null, team: 2 }));
 
 // Gifts: 8 marked tiles, exactly 4 hold a gift, never on excluded tiles.
 for (let i = 0; i < 200; i++) {

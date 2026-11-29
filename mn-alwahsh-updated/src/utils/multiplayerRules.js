@@ -35,13 +35,11 @@ export function pickTrapTiles(numCategories, excluded = {}, rng = Math.random) {
 
 // ── Golden question ────────────────────────────────────────────────────────
 // One 600-tier tile. It opens only for the team that reaches GOLDEN_UNLOCK_SCORE
-// first (or for both teams once it is the last question left on its team's
-// side of the board). No helps. Correct = GOLDEN_REWARD; if the team that
+// first (or for both teams once it is the last question left in the game). No helps. Correct = GOLDEN_REWARD; if the team that
 // opened it fails, the other team gets one chance worth GOLDEN_STEAL_REWARD.
 export const GOLDEN_UNLOCK_SCORE = 4000;
 export const GOLDEN_REWARD = 800;
 export const GOLDEN_STEAL_REWARD = 1000;
-const CATS_PER_TEAM = 3;
 
 export function pickGoldenTile(numCategories, excluded = {}, rng = Math.random) {
   const pool = [];
@@ -51,15 +49,12 @@ export function pickGoldenTile(numCategories, excluded = {}, rng = Math.random) 
   return pool.length ? pool[Math.floor(rng() * pool.length)] : null;
 }
 
-// Can `team` open the golden tile right now?
+// Can `team` open the golden tile right now? Only its owner — unless it is the
+// last question left in the whole game, then both teams can.
 export function goldenAvailable({ goldenTile, goldenOwner, team, answeredTiles, numCategories }) {
   if (!goldenTile) return false;
   if (goldenOwner === team) return true;
-  // Last question of its side of the board (or of the whole board) → open to both.
-  const goldenCol = Number(goldenTile.split('-')[0]);
-  const half = Math.floor(goldenCol / CATS_PER_TEAM);
-  const lastCol = Math.min(numCategories, (half + 1) * CATS_PER_TEAM);
-  for (let col = half * CATS_PER_TEAM; col < lastCol; col++) {
+  for (let col = 0; col < numCategories; col++) {
     for (let row = 0; row < TOTAL_ROWS; row++) {
       const key = `${col}-${row}`;
       if (key !== goldenTile && !answeredTiles.has(key)) return false;
