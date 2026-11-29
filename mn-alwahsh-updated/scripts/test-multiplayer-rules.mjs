@@ -3,7 +3,7 @@ import * as R from '../src/utils/multiplayerRules.js';
 
 const base = {
   numCategories: 6,
-  trapTile: '0-5',
+  trapTiles: { '0-5': 600 },
   bonusTiles: {},
   giftTiles: {},
   teamLifelines: { 1: { trap: true }, 2: { trap: true } }, // double already spent
@@ -42,14 +42,50 @@ assert.ok(R.canTrailingTeamStillWin({ ...base, teamLifelines: { 1: {}, 2: {} }, 
 assert.ok(R.canTrailingTeamStillWin({ ...base, scores: { 1: 5, 2: 5 }, answeredTiles: allBut(['1-0']) }));
 assert.ok(R.canTrailingTeamStillWin({ ...base, scores: { 1: 9, 2: 5 }, answeredTiles: allBut([]) }));
 
-// Gifts: exactly 2, distinct, never on excluded tiles.
+// A 200-tier trap is worth 200 both ways.
+assert.ok(R.canTrailingTeamStillWin({ ...base, trapTiles: { '0-1': 200 }, scores: { 1: 5400, 2: 5000 }, answeredTiles: allBut(['0-1']) }));
+assert.ok(!R.canTrailingTeamStillWin({ ...base, trapTiles: { '0-1': 200 }, scores: { 1: 5401, 2: 5000 }, answeredTiles: allBut(['0-1']) }));
+// A golden tile left: the trailing team can steal it for 1000.
+assert.ok(R.canTrailingTeamStillWin({ ...base, goldenTile: '1-4', scores: { 1: 6000, 2: 5000 }, answeredTiles: allBut(['1-4']) }));
+assert.ok(!R.canTrailingTeamStillWin({ ...base, goldenTile: '1-4', scores: { 1: 6001, 2: 5000 }, answeredTiles: allBut(['1-4']) }));
+
+// Trap tiles: exactly one per tier, valued at the tier's points, avoiding excluded tiles.
+for (let i = 0; i < 200; i++) {
+  const excluded = { '0-5': 1, '2-4': 1, '3-0': 1 };
+  const t = R.pickTrapTiles(6, excluded);
+  const keys = Object.keys(t);
+  assert.equal(keys.length, 3);
+  assert.deepEqual(Object.values(t).sort((a, b) => a - b), [200, 400, 600]);
+  assert.ok(keys.every(k => !excluded[k] && R.rowPoints(Number(k.split('-')[1])) === t[k]));
+}
+// Golden: always a 600-tier tile.
+for (let i = 0; i < 100; i++) {
+  const k = R.pickGoldenTile(6, { '0-4': 1 });
+  assert.ok(k && !['0-4'].includes(k) && Number(k.split('-')[1]) >= 4);
+}
+// Golden availability: owner only — until it is the last tile on its side.
+const none = new Set();
+const gArgs = { goldenTile: '1-4', numCategories: 6, answeredTiles: none };
+assert.ok(R.goldenAvailable({ ...gArgs, goldenOwner: 1, team: 1 }));
+assert.ok(!R.goldenAvailable({ ...gArgs, goldenOwner: 1, team: 2 }));
+assert.ok(!R.goldenAvailable({ ...gArgs, goldenOwner: null, team: 1 }));
+const side1Done = new Set(); // all of columns 0-2 except the golden
+for (let c = 0; c < 3; c++) for (let r = 0; r < 6; r++) if (`${c}-${r}` !== '1-4') side1Done.add(`${c}-${r}`);
+assert.ok(R.goldenAvailable({ ...gArgs, answeredTiles: side1Done, goldenOwner: null, team: 2 }));
+assert.ok(R.goldenAvailable({ ...gArgs, answeredTiles: side1Done, goldenOwner: 1, team: 2 }));
+const side1Almost = new Set(side1Done); side1Almost.delete('0-0');
+assert.ok(!R.goldenAvailable({ ...gArgs, answeredTiles: side1Almost, goldenOwner: null, team: 2 }));
+
+// Gifts: 8 marked tiles, exactly 4 hold a gift, never on excluded tiles.
 for (let i = 0; i < 200; i++) {
   const excluded = { '0-5': 1, '2-4': 1, '3-0': 1 };
   const g = R.pickGiftTiles(6, excluded);
   const keys = Object.keys(g);
-  assert.equal(keys.length, 2);
+  assert.equal(keys.length, 8);
   assert.ok(keys.every(k => !excluded[k]));
-  assert.ok(keys.every(k => R.GIFT_TABLE.some(t => t.kind === g[k].kind && t.value === g[k].value && t.id === g[k].id)));
+  const real = keys.filter(k => g[k]);
+  assert.equal(real.length, 4);
+  assert.ok(real.every(k => R.GIFT_TABLE.some(t => t.kind === g[k].kind && t.value === g[k].value && t.id === g[k].id)));
 }
 // every gift in the table is reachable
 const seen = new Set();

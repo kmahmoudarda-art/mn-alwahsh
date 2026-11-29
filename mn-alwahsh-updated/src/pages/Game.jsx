@@ -17,7 +17,11 @@ import GameNameScreen from '../components/game/GameNameScreen';
 import LuckyDoublePopup from '../components/game/LuckyDoublePopup';
 import FirstTimeTips, { BOARD_TIPS } from '../components/game/FirstTimeTips';
 import { friendSuggestion } from '../utils/soloEngine';
-import { POINT_VALUES, BONUS_CONF, pickGiftTiles, canTrailingTeamStillWin } from '../utils/multiplayerRules';
+import {
+  POINT_VALUES, BONUS_CONF, pickGiftTiles, pickTrapTiles, pickGoldenTile, goldenAvailable,
+  canTrailingTeamStillWin, GOLDEN_UNLOCK_SCORE, GOLDEN_REWARD, GOLDEN_STEAL_REWARD,
+} from '../utils/multiplayerRules';
+import GiftBoxScreen from '../components/game/GiftBoxScreen';
 
 const TOTAL_TILES = 36;
 
@@ -57,10 +61,6 @@ export default function Game() {
   // Every wrong pick on this question, so all of them stay red (a two-answers
   // miss, or a miss followed by the other team's steal)
   const [wrongAnswers, setWrongAnswers] = useState([]);
-  // A help was pressed on this question: the other team can no longer steal it
-  // (a miss or the timer running out simply ends the question).
-  const [helpUsedOnTile, setHelpUsedOnTile] = useState(false);
-  const answerRef = useRef(null);
   const [timerSeconds, setTimerSeconds] = useState(null);
   const [stealMode, setStealMode] = useState(false);
   const [usedLucky, setUsedLucky] = useState({ 1: false, 2: false });
@@ -82,15 +82,26 @@ export default function Game() {
   // Bonus tiles: { "col-row": pointsTier } — must be declared before useEffects that reference it
   const [bonusTiles, setBonusTiles] = useState({});
 
-  // Trap tile: one random 600-pt tile key ("col-row") — wrong answer costs 600
-  const [trapTile, setTrapTile] = useState(null);
+  // Trap tiles: { "col-row": points } — one per tier (200 / 400 / 600). A wrong
+  // answer costs the picking team the tile's points.
+  const [trapTiles, setTrapTiles] = useState({});
+
+  // Golden question: one 600-tier tile ("col-row"). It opens only for the team
+  // that reaches 4000 points first (goldenOwner), or for both once it is the
+  // last question on its side of the board.
+  const [goldenTile, setGoldenTile] = useState(null);
+  const [goldenOwner, setGoldenOwner] = useState(null);
 
   // Gift tiles: { "col-row": gift } — the team that answers one correctly gets
   // the gift (points, or an extra 📞 / 🗑️ help). giftHelps holds the extra
   // help uses a team has earned: { 1: { friend: n, callFriend: n }, 2: {...} }.
   const [giftTiles, setGiftTiles] = useState({});
   const [giftHelps, setGiftHelps] = useState({ 1: {}, 2: {} });
-  const [giftResult, setGiftResult] = useState(null); // { team, gift } for the question on screen
+  // Surprise box shown after a correct answer on a tile that really holds a gift:
+  // { team, gift } pending the team's choice, then { team, gift, opened } once decided.
+  const [giftOffer, setGiftOffer] = useState(null);
+  const [giftResult, setGiftResult] = useState(null); // opened gift for the question on screen
+  const [giftEmpty, setGiftEmpty] = useState(false);  // marked tile, but nothing inside
   const lastGiftRef = useRef(null);
 
   // What the team had before this tile was opened. Closing a question without
@@ -147,14 +158,10 @@ export default function Game() {
   // When timer hits 0 in normal mode, switch to steal mode
   useEffect(() => {
     if (timerSeconds === 0 && !stealMode && modalOpen && !answered) {
-      if (helpUsedOnTile) {
-        answerRef.current?.(null, { timeout: true }); // no steal after a help
-      } else {
-        setStealMode(true);
-        startTimer(10);
-      }
+      setStealMode(true);
+      startTimer(10);
     }
-  }, [timerSeconds, stealMode, modalOpen, answered, startTimer, helpUsedOnTile]);
+  }, [timerSeconds, stealMode, modalOpen, answered, startTimer]);
 
   // When steal timer hits 0, auto-close
   useEffect(() => {
@@ -228,7 +235,8 @@ export default function Game() {
       scores: { 1: teams[1].score, 2: teams[2].score },
       numCategories: categories.length,
       answeredTiles,
-      trapTile,
+      trapTiles,
+      goldenTile,
       bonusTiles,
       giftTiles,
       teamLifelines,
@@ -237,7 +245,15 @@ export default function Game() {
       luckyCell,
     });
     if (!canWin) setGamePhase('finished');
-  }, [teams, answeredTiles, usedLucky, luckyCell, luckyUsed, gamePhase, categories, modalOpen, showLuckyPopup, trapTile, bonusTiles, giftTiles, teamLifelines]);
+  }, [teams, answeredTiles, usedLucky, luckyCell, luckyUsed, gamePhase, categories, modalOpen, showLuckyPopup, trapTiles, goldenTile, bonusTiles, giftTiles, teamLifelines]);
+
+  // The first team to reach 4000 points owns the golden question.
+  useEffect(() => {
+    if (gamePhase !== 'playing' || goldenOwner || !goldenTile) return;
+    const a = teams[1].score >= GOLDEN_UNLOCK_SCORE;
+    const b = teams[2].score >= GOLDEN_UNLOCK_SCORE;
+    if (a || b) setGoldenOwner(a && b ? (teams[1].score >= teams[2].score ? 1 : 2) : a ? 1 : 2);
+  }, [teams, gamePhase, goldenOwner, goldenTile]);
 
   // Persist game state on meaningful changes
   useEffect(() => {
@@ -252,11 +268,13 @@ export default function Game() {
       usedLucky,
       usedQuickTimer,
       bonusTiles,
-      trapTile,
+      trapTiles,
+      goldenTile,
+      goldenOwner,
       giftTiles,
       giftHelps,
     });
-  }, [gameName, gamePhase, categories, teams, currentTeam, answeredTiles, teamLifelines, usedLucky, usedQuickTimer, bonusTiles, trapTile, giftTiles, giftHelps]);
+  }, [gameName, gamePhase, categories, teams, currentTeam, answeredTiles, teamLifelines, usedLucky, usedQuickTimer, bonusTiles, trapTiles, goldenTile, goldenOwner, giftTiles, giftHelps]);
 
   // Clear saved session when game is finished (game over — no resume needed)
   useEffect(() => {
@@ -312,22 +330,20 @@ export default function Game() {
     return result;
   }, []);
 
-  const generateTrapTile = useCallback((numCategories, existingBonusTiles = {}) => {
-    const pool = [];
-    for (let col = 0; col < numCategories; col++) {
-      const k4 = `${col}-4`, k5 = `${col}-5`;
-      if (!existingBonusTiles[k4]) pool.push(k4);
-      if (!existingBonusTiles[k5]) pool.push(k5);
-    }
-    if (!pool.length) return null;
-    return pool[Math.floor(Math.random() * pool.length)];
-  }, []);
-
-  // Gifts never share a tile with a bonus or the trap.
-  const generateGiftTiles = useCallback((numCategories, bonusTilesVal, trapVal) => {
-    const excluded = { ...bonusTilesVal };
-    if (trapVal) excluded[trapVal] = true;
-    return pickGiftTiles(numCategories, excluded);
+  // Traps (one per tier), the golden tile and the gift tiles — none of them
+  // shares a tile with a bonus or with each other.
+  const applySpecialTiles = useCallback((numCategories, bonusTilesVal) => {
+    const traps = pickTrapTiles(numCategories, bonusTilesVal);
+    const golden = pickGoldenTile(numCategories, { ...bonusTilesVal, ...traps });
+    const excluded = { ...bonusTilesVal, ...traps };
+    if (golden) excluded[golden] = true;
+    setTrapTiles(traps);
+    setGoldenTile(golden);
+    setGoldenOwner(null);
+    setGiftTiles(pickGiftTiles(numCategories, excluded));
+    setGiftHelps({ 1: {}, 2: {} });
+    setGiftOffer(null);
+    setGiftResult(null);
   }, []);
 
   const handleStartGame = useCallback((setup) => {
@@ -346,10 +362,7 @@ export default function Game() {
     usedAnswersRef.current = {};
     const bonusTilesVal = generateBonusTiles(allCategories.length);
     setBonusTiles(bonusTilesVal);
-    const trapVal = generateTrapTile(allCategories.length, bonusTilesVal);
-    setTrapTile(trapVal);
-    setGiftTiles(generateGiftTiles(allCategories.length, bonusTilesVal, trapVal));
-    setGiftHelps({ 1: {}, 2: {} });
+    applySpecialTiles(allCategories.length, bonusTilesVal);
     setGamePhase('playing');
     startPregeneration(allCategories);
     insertGameSession({
@@ -358,7 +371,7 @@ export default function Game() {
       team2_name: setup.team2.name,
       categories: allCategories,
     }).then(id => { gameSessionIdRef.current = id; });
-  }, [startPregeneration, generateBonusTiles, generateTrapTile, generateGiftTiles, gameName]);
+  }, [startPregeneration, generateBonusTiles, applySpecialTiles, gameName]);
 
   const getQuestion = useCallback(async (category, points) => {
     const prevAnswers = usedAnswersRef.current[category] || [];
@@ -380,7 +393,9 @@ export default function Game() {
     window.scrollTo(0, 0);
     document.documentElement.scrollTop = 0;
     document.body.scrollTop = 0;
-    const isTrapTileClick = trapTile === `${colIndex}-${rowIndex}`;
+    const tileKeyClick = `${colIndex}-${rowIndex}`;
+    const isTrapTileClick = !!trapTiles[tileKeyClick];
+    const isGoldenClick = goldenTile === tileKeyClick;
 
     // Remember what the team has right now so closing this question without
     // answering can hand every help back.
@@ -388,7 +403,7 @@ export default function Game() {
     passPendingRef.current = false;
     setGiftResult(null);
 
-    setCurrentTile({ colIndex, rowIndex, category, points: isTrapTileClick ? 600 : points });
+    setCurrentTile({ colIndex, rowIndex, category, points });
     setCurrentQuestion(null);
     setAnswered(false);
     setSelectedAnswer(null);
@@ -400,7 +415,8 @@ export default function Game() {
     setRestTarget(null);
     setTwoAnswersMode(false);
     setWrongAnswers([]);
-    setHelpUsedOnTile(false);
+    setGiftOffer(null);
+    setGiftEmpty(false);
     setLoading(false);
     setModalPhase('lifeline-before');
     setStealMode(false);
@@ -408,7 +424,7 @@ export default function Game() {
 
     // Check if this is the lucky cell for the losing team — not allowed on bonus/trap tiles
     const isBonusTile = !!bonusTiles[`${colIndex}-${rowIndex}`];
-    const isLucky = !isBonusTile && !isTrapTileClick && !luckyUsed && luckyCell &&
+    const isLucky = !isBonusTile && !isTrapTileClick && !isGoldenClick && !luckyUsed && luckyCell &&
       luckyCell.col === colIndex && luckyCell.row === rowIndex &&
       luckyCell.losingTeam === currentTeam;
     setLuckyDoubleActive(isLucky);
@@ -425,14 +441,16 @@ export default function Game() {
       sounds.modalOpen();
       setModalOpen(true);
     }
-  }, [stopTimer, luckyCell, luckyUsed, currentTeam, categories, trapTile, bonusTiles, teamLifelines, usedPassToOther, giftHelps]);
+  }, [stopTimer, luckyCell, luckyUsed, currentTeam, categories, trapTiles, goldenTile, bonusTiles, teamLifelines, usedPassToOther, giftHelps]);
 
   const loadQuestion = useCallback(async () => {
     if (!currentTile) return;
     setLoading(true);
     setModalPhase('loading');
     const tileKey = `${currentTile.colIndex}-${currentTile.rowIndex}`;
-    const isTrap = tileKey === trapTile;
+    const isTrap = !!trapTiles[tileKey];
+    // The golden tile stays shut for a team that hasn't earned it
+    if (tileKey === goldenTile && !goldenAvailable({ goldenTile, goldenOwner, team: currentTeam, answeredTiles, numCategories: categories.length })) return;
     let fetchCategory = currentTile.category;
     if (isTrap && categories.length > 0) {
       const otherCats = categories.filter(c => c !== currentTile.category);
@@ -474,7 +492,7 @@ export default function Game() {
       }
       return prev;
     });
-  }, [currentTile, getQuestion, startTimer, beginQuestionTimer, quickTimerActiveFor, trapTile, categories]);
+  }, [currentTile, getQuestion, startTimer, beginQuestionTimer, quickTimerActiveFor, trapTiles, goldenTile, goldenOwner, currentTeam, answeredTiles, categories]);
 
   // Only these two helps can be won as gifts and stack on top of the team's own use.
   const handleUseLifeline = useCallback((lifelineId) => {
@@ -514,27 +532,26 @@ export default function Game() {
       }));
     }
     setActiveLifeline(lifelineId);
-    setHelpUsedOnTile(true);
   }, [currentTeam, currentQuestion, teamLifelines, giftHelps, removedAnswers, wrongAnswers]);
 
   const handleRestSubmit = useCallback((playerName) => {
     setRestTarget(playerName);
   }, []);
 
-  const handleAnswer = useCallback((key, opts = {}) => {
+  const handleAnswer = useCallback((key) => {
     if (!currentQuestion || !currentTile) return;
 
     const correct = key === currentQuestion.correct;
 
-    if (key !== null && wrongAnswers.includes(key)) return; // already marked wrong
+    if (wrongAnswers.includes(key)) return; // already marked wrong
 
     // ✌️ two answers: the first miss is free, the team picks again
-    if (!opts.timeout && twoAnswersMode && !correct && wrongAnswers.length === 0) {
+    if (twoAnswersMode && !correct && wrongAnswers.length === 0) {
       setWrongAnswers([key]);
       return;
     }
 
-    if (!correct && !stealMode && !helpUsedOnTile) {
+    if (!correct && !stealMode) {
       stopTimer();
       setWrongAnswers(prev => [...prev, key]); // keep every miss red
       setStealMode(true);
@@ -543,7 +560,7 @@ export default function Game() {
     }
 
     stopTimer();
-    if (!correct && key !== null) setWrongAnswers(prev => [...prev, key]);
+    if (!correct) setWrongAnswers(prev => [...prev, key]);
     setSelectedAnswer(key);
     setIsCorrect(correct);
     setAnswered(true);
@@ -561,6 +578,10 @@ export default function Game() {
     // Base points — apply bonus multiplier if correct on a bonus tile
     let rawPts = currentTile.points;
     if (bonusCfg && correct) rawPts = Math.round(rawPts * bonusCfg.mult);
+    // ⭐ Golden question: 800 for the team that opened it, 1000 for the other
+    // team's one chance if the first team misses.
+    const isGoldenTile = goldenTile === tileKey;
+    if (isGoldenTile) rawPts = stealMode ? GOLDEN_STEAL_REWARD : GOLDEN_REWARD;
 
     const scoringTeam = stealMode ? (currentTeam === 1 ? 2 : 1) : currentTeam;
     // Apply lucky double only when the losing team (non-steal) answers correctly — never on bonus tiles
@@ -599,27 +620,12 @@ export default function Game() {
         }));
       }
 
-      // 🎁 Gift tile: whoever answers it correctly gets the gift.
-      const gift = giftTiles[tileKey];
-      if (gift) {
-        setGiftResult({ team: scoringTeam, gift });
-        lastGiftRef.current = { team: scoringTeam, gift };
-        if (gift.kind === 'points') {
-          delta[scoringTeam] += gift.value;
-          setTeams(prev => ({
-            ...prev,
-            [scoringTeam]: {
-              ...prev[scoringTeam],
-              score: prev[scoringTeam].score + gift.value,
-              scoreKey: prev[scoringTeam].scoreKey + 1,
-            },
-          }));
-        } else {
-          setGiftHelps(prev => ({
-            ...prev,
-            [scoringTeam]: { ...prev[scoringTeam], [gift.id]: (prev[scoringTeam]?.[gift.id] || 0) + 1 },
-          }));
-        }
+      // 🎁 Marked gift tile: the team that answered correctly is offered a
+      // surprise box (open it or skip it, without knowing what's inside).
+      if (tileKey in giftTiles) {
+        const gift = giftTiles[tileKey];
+        if (gift) setGiftOffer({ team: scoringTeam, gift });
+        else setGiftEmpty(true);
       }
     } else {
       // Wrong answer (both teams missed) — apply bonus penalty to the original team
@@ -636,23 +642,47 @@ export default function Game() {
       }
     }
 
-    // Trap tile penalty: the team that picked the tile always loses 600
+    // Trap tile penalty: the team that picked the tile always loses the tile's points
     // UNLESS they answered it correctly themselves (correct + not steal mode)
-    if (tileKey === trapTile && !(correct && !stealMode)) {
-      delta[currentTeam] -= 600;
+    const trapPts = trapTiles[tileKey];
+    if (trapPts && !(correct && !stealMode)) {
+      delta[currentTeam] -= trapPts;
       setTeams(prev => ({
         ...prev,
         [currentTeam]: {
           ...prev[currentTeam],
-          score: prev[currentTeam].score - 600,
+          score: prev[currentTeam].score - trapPts,
           scoreKey: prev[currentTeam].scoreKey + 1,
         },
       }));
     }
 
     lastAnswerDeltaRef.current = delta;
-  }, [currentQuestion, currentTile, currentTeam, activeLifeline, trapActiveForTile, twoAnswersMode, wrongAnswers, stealMode, stopTimer, startTimer, luckyDoubleActive, bonusTiles, trapTile, giftTiles, helpUsedOnTile]);
-  answerRef.current = handleAnswer;
+  }, [currentQuestion, currentTile, currentTeam, activeLifeline, trapActiveForTile, twoAnswersMode, wrongAnswers, stealMode, stopTimer, startTimer, luckyDoubleActive, bonusTiles, trapTiles, goldenTile, giftTiles]);
+
+  // The team's choice on the surprise box. Opening applies the gift (points go
+  // into the question's score delta so a later report can still reverse it).
+  const handleGiftDecision = useCallback((open) => {
+    if (!giftOffer) return;
+    const { team, gift } = giftOffer;
+    if (open) {
+      if (gift.kind === 'points') {
+        lastAnswerDeltaRef.current = { ...lastAnswerDeltaRef.current, [team]: (lastAnswerDeltaRef.current[team] || 0) + gift.value };
+        setTeams(prev => ({
+          ...prev,
+          [team]: { ...prev[team], score: prev[team].score + gift.value, scoreKey: prev[team].scoreKey + 1 },
+        }));
+      } else {
+        setGiftHelps(prev => ({
+          ...prev,
+          [team]: { ...prev[team], [gift.id]: (prev[team]?.[gift.id] || 0) + 1 },
+        }));
+        lastGiftRef.current = { team, gift };
+      }
+      setGiftResult({ team, gift });
+    }
+    setGiftOffer({ team, gift, opened: !!open });
+  }, [giftOffer]);
 
   // Called when a question gets reported — QuestionModal has already
   // fetched the replacement (newQ) and reported it to Supabase. If it was
@@ -680,6 +710,8 @@ export default function Game() {
       }
       lastGiftRef.current = null;
       setGiftResult(null);
+      setGiftOffer(null);
+      setGiftEmpty(false);
 
       stopTimer();
       setStealMode(false);
@@ -782,12 +814,13 @@ export default function Game() {
     tileSnapshotRef.current = null;
     passPendingRef.current = false;
     setActiveLifeline(null);
-    setHelpUsedOnTile(false);
     setTrapActiveForTile(false);
     setFriendKey(null);
     setRemovedAnswers([]);
     setTwoAnswersMode(false);
     setGiftResult(null);
+    setGiftOffer(null);
+    setGiftEmpty(false);
 
     setStealMode(false);
     setModalOpen(false);
@@ -832,13 +865,10 @@ export default function Game() {
     setShowLuckyPopup(false);
     const bonusTilesVal = generateBonusTiles(categories.length);
     setBonusTiles(bonusTilesVal);
-    const trapVal = generateTrapTile(categories.length, bonusTilesVal);
-    setTrapTile(trapVal);
-    setGiftTiles(generateGiftTiles(categories.length, bonusTilesVal, trapVal));
-    setGiftHelps({ 1: {}, 2: {} });
+    applySpecialTiles(categories.length, bonusTilesVal);
     setGamePhase('playing');
     if (categories.length > 0) startPregeneration(categories);
-  }, [teams, categories, startPregeneration, generateBonusTiles, generateTrapTile, generateGiftTiles]);
+  }, [teams, categories, startPregeneration, generateBonusTiles, applySpecialTiles]);
 
   const handlePlayAgain = useCallback(() => {
     resetQuestionCache();
@@ -866,6 +896,10 @@ export default function Game() {
     setQuickTimerActiveFor(null);
     setGiftTiles({});
     setGiftHelps({ 1: {}, 2: {} });
+    setTrapTiles({});
+    setGoldenTile(null);
+    setGoldenOwner(null);
+    setGiftOffer(null);
   }, [gameName]);
 
 
@@ -895,7 +929,10 @@ export default function Game() {
       if (existing.usedLucky) setUsedLucky(existing.usedLucky);
       if (existing.usedQuickTimer) setUsedQuickTimer(existing.usedQuickTimer);
       if (existing.bonusTiles) setBonusTiles(existing.bonusTiles);
-      if (existing.trapTile !== undefined) setTrapTile(existing.trapTile);
+      // Older saves had one 600-pt trap and no golden tile
+      setTrapTiles(existing.trapTiles || (existing.trapTile ? { [existing.trapTile]: 600 } : {}));
+      setGoldenTile(existing.goldenTile ?? null);
+      setGoldenOwner(existing.goldenOwner ?? null);
       // Games saved before gifts existed simply have none
       setGiftTiles(existing.giftTiles || {});
       setGiftHelps(existing.giftHelps || { 1: {}, 2: {} });
@@ -914,6 +951,9 @@ export default function Game() {
       setUsedQuickTimer({ 1: false, 2: false });
       setGiftTiles({});
       setGiftHelps({ 1: {}, 2: {} });
+      setTrapTiles({});
+      setGoldenTile(null);
+      setGoldenOwner(null);
     }
   }, [startPregeneration]);
 
@@ -1170,7 +1210,9 @@ export default function Game() {
           teamNames={[teams[1].name, teams[2].name]}
           readyTiles={readyTiles}
           bonusTiles={bonusTiles}
-          trapTile={trapTile}
+          trapTiles={trapTiles}
+          goldenTile={goldenTile}
+          giftTiles={giftTiles}
         />
       </div>
 
@@ -1288,6 +1330,17 @@ export default function Game() {
         document.body
       )}
 
+      {/* Surprise box — open it or skip it, blind (like the solo box) */}
+      {giftOffer && createPortal(
+        <GiftBoxScreen
+          teamName={teams[giftOffer.team]?.name}
+          offer={giftOffer}
+          onDecide={handleGiftDecision}
+          onDone={() => setGiftOffer(null)}
+        />,
+        document.body
+      )}
+
       {/* Modal rendered via portal to document.body to escape the zoom transform stacking context */}
       {modalOpen && createPortal(
         <AnimatePresence>
@@ -1326,7 +1379,13 @@ export default function Game() {
             onSongStarted={handleSongStarted}
             bonusTier={bonusTiles[`${currentTile?.colIndex}-${currentTile?.rowIndex}`] || null}
             bonusConf={BONUS_CONF}
-            isTrapTile={trapTile === `${currentTile?.colIndex}-${currentTile?.rowIndex}`}
+            isTrapTile={!!trapTiles[`${currentTile?.colIndex}-${currentTile?.rowIndex}`]}
+            trapPoints={trapTiles[`${currentTile?.colIndex}-${currentTile?.rowIndex}`] || 0}
+            isGolden={goldenTile === `${currentTile?.colIndex}-${currentTile?.rowIndex}`}
+            goldenLocked={goldenTile === `${currentTile?.colIndex}-${currentTile?.rowIndex}` && !goldenAvailable({ goldenTile, goldenOwner, team: currentTeam, answeredTiles, numCategories: categories.length })}
+            goldenOwnerName={goldenOwner ? teams[goldenOwner].name : null}
+            goldenRewards={{ reward: GOLDEN_REWARD, steal: GOLDEN_STEAL_REWARD, unlock: GOLDEN_UNLOCK_SCORE }}
+            giftEmpty={giftEmpty}
           />
         </AnimatePresence>,
         document.body
