@@ -257,7 +257,6 @@ export default function QuestionModal({
   removedAnswers = [],
   friendKey = null,
   giftHelps = {},
-  giftTile = null,
   giftResult = null,
   restTarget,
   onAnswer,
@@ -667,20 +666,6 @@ export default function QuestionModal({
                 تُخصم من فريقك
               </p>
             </div>
-          </div>
-        )}
-
-        {/* ── Gift tile banner ── */}
-        {giftTile && !answered && !isTrapTile && (
-          <div style={{
-            flexShrink: 0,
-            background: 'linear-gradient(90deg, #b45309 0%, #f59e0b 50%, #b45309 100%)',
-            padding: '6px 16px', textAlign: 'center', direction: 'rtl',
-            borderBottom: '2px solid rgba(245,158,11,0.5)',
-          }}>
-            <p style={{ margin: 0, fontFamily: 'var(--font-cairo)', fontWeight: 900, fontSize: 13, color: '#fff' }}>
-              🎁 سؤال هدية! أجب صح لتحصل على مفاجأة
-            </p>
           </div>
         )}
 

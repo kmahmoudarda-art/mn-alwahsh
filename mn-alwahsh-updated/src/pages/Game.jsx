@@ -57,6 +57,10 @@ export default function Game() {
   // Every wrong pick on this question, so all of them stay red (a two-answers
   // miss, or a miss followed by the other team's steal)
   const [wrongAnswers, setWrongAnswers] = useState([]);
+  // A help was pressed on this question: the other team can no longer steal it
+  // (a miss or the timer running out simply ends the question).
+  const [helpUsedOnTile, setHelpUsedOnTile] = useState(false);
+  const answerRef = useRef(null);
   const [timerSeconds, setTimerSeconds] = useState(null);
   const [stealMode, setStealMode] = useState(false);
   const [usedLucky, setUsedLucky] = useState({ 1: false, 2: false });
@@ -143,10 +147,14 @@ export default function Game() {
   // When timer hits 0 in normal mode, switch to steal mode
   useEffect(() => {
     if (timerSeconds === 0 && !stealMode && modalOpen && !answered) {
-      setStealMode(true);
-      startTimer(10);
+      if (helpUsedOnTile) {
+        answerRef.current?.(null, { timeout: true }); // no steal after a help
+      } else {
+        setStealMode(true);
+        startTimer(10);
+      }
     }
-  }, [timerSeconds, stealMode, modalOpen, answered, startTimer]);
+  }, [timerSeconds, stealMode, modalOpen, answered, startTimer, helpUsedOnTile]);
 
   // When steal timer hits 0, auto-close
   useEffect(() => {
@@ -392,6 +400,7 @@ export default function Game() {
     setRestTarget(null);
     setTwoAnswersMode(false);
     setWrongAnswers([]);
+    setHelpUsedOnTile(false);
     setLoading(false);
     setModalPhase('lifeline-before');
     setStealMode(false);
@@ -505,26 +514,27 @@ export default function Game() {
       }));
     }
     setActiveLifeline(lifelineId);
+    setHelpUsedOnTile(true);
   }, [currentTeam, currentQuestion, teamLifelines, giftHelps, removedAnswers, wrongAnswers]);
 
   const handleRestSubmit = useCallback((playerName) => {
     setRestTarget(playerName);
   }, []);
 
-  const handleAnswer = useCallback((key) => {
+  const handleAnswer = useCallback((key, opts = {}) => {
     if (!currentQuestion || !currentTile) return;
 
     const correct = key === currentQuestion.correct;
 
-    if (wrongAnswers.includes(key)) return; // already marked wrong
+    if (key !== null && wrongAnswers.includes(key)) return; // already marked wrong
 
     // ✌️ two answers: the first miss is free, the team picks again
-    if (twoAnswersMode && !correct && wrongAnswers.length === 0) {
+    if (!opts.timeout && twoAnswersMode && !correct && wrongAnswers.length === 0) {
       setWrongAnswers([key]);
       return;
     }
 
-    if (!correct && !stealMode) {
+    if (!correct && !stealMode && !helpUsedOnTile) {
       stopTimer();
       setWrongAnswers(prev => [...prev, key]); // keep every miss red
       setStealMode(true);
@@ -533,7 +543,7 @@ export default function Game() {
     }
 
     stopTimer();
-    if (!correct) setWrongAnswers(prev => [...prev, key]);
+    if (!correct && key !== null) setWrongAnswers(prev => [...prev, key]);
     setSelectedAnswer(key);
     setIsCorrect(correct);
     setAnswered(true);
@@ -641,7 +651,8 @@ export default function Game() {
     }
 
     lastAnswerDeltaRef.current = delta;
-  }, [currentQuestion, currentTile, currentTeam, activeLifeline, trapActiveForTile, twoAnswersMode, wrongAnswers, stealMode, stopTimer, startTimer, luckyDoubleActive, bonusTiles, trapTile, giftTiles]);
+  }, [currentQuestion, currentTile, currentTeam, activeLifeline, trapActiveForTile, twoAnswersMode, wrongAnswers, stealMode, stopTimer, startTimer, luckyDoubleActive, bonusTiles, trapTile, giftTiles, helpUsedOnTile]);
+  answerRef.current = handleAnswer;
 
   // Called when a question gets reported — QuestionModal has already
   // fetched the replacement (newQ) and reported it to Supabase. If it was
@@ -771,6 +782,7 @@ export default function Game() {
     tileSnapshotRef.current = null;
     passPendingRef.current = false;
     setActiveLifeline(null);
+    setHelpUsedOnTile(false);
     setTrapActiveForTile(false);
     setFriendKey(null);
     setRemovedAnswers([]);
@@ -1159,7 +1171,6 @@ export default function Game() {
           readyTiles={readyTiles}
           bonusTiles={bonusTiles}
           trapTile={trapTile}
-          giftTiles={giftTiles}
         />
       </div>
 
@@ -1295,7 +1306,6 @@ export default function Game() {
             removedAnswers={removedAnswers}
             friendKey={friendKey}
             giftHelps={giftHelps}
-            giftTile={currentTile ? giftTiles[`${currentTile.colIndex}-${currentTile.rowIndex}`] || null : null}
             giftResult={giftResult}
             restTarget={restTarget}
             onAnswer={handleAnswer}

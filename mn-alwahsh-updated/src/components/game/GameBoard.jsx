@@ -152,7 +152,7 @@ const BONUS_BADGE = {
   600: { label: '×1.2', color: '#7c3aed', glow: 'rgba(124,58,237,0.7)' },
 };
 
-export default function GameBoard({ categories, answeredTiles, onTileClick, teamNames, readyTiles = new Set(), bonusTiles = {}, trapTile = null, giftTiles = {} }) {
+export default function GameBoard({ categories, answeredTiles, onTileClick, teamNames, readyTiles = new Set(), bonusTiles = {}, trapTile = null }) {
   const [popupType, setPopupType] = useState(null);
   const [popupMessage, setPopupMessage] = useState(null);
   const [pendingTile, setPendingTile] = useState(null);
@@ -288,7 +288,6 @@ export default function GameBoard({ categories, answeredTiles, onTileClick, team
                                 style={(() => {
                                   const bonus = !isAnswered && bonusTiles[tileKey];
                                   const isTrap = !isAnswered && trapTile === tileKey;
-                                  const isGift = !isAnswered && !!giftTiles[tileKey];
                                   const base = isAnswered
                                     ? {
                                         background: 'rgba(255,255,255,0.04)',
@@ -307,9 +306,6 @@ export default function GameBoard({ categories, answeredTiles, onTileClick, team
                                   }
                                   if (isTrap) {
                                     return { ...base, border: '2px solid #ef4444', boxShadow: '0 0 10px rgba(239,68,68,0.7), 0 3px 12px rgba(239,68,68,0.5)' };
-                                  }
-                                  if (isGift) {
-                                    return { ...base, border: '2px solid #f59e0b', boxShadow: '0 0 10px rgba(245,158,11,0.7), 0 3px 12px rgba(245,158,11,0.5)' };
                                   }
                                   return base;
                                 })()}
@@ -345,19 +341,6 @@ export default function GameBoard({ categories, answeredTiles, onTileClick, team
                                       letterSpacing: '0.02em',
                                       animation: 'starPulse 1.8s ease-in-out infinite',
                                     }}>☠️ فخ</span>
-                                  )}
-                                  {!isAnswered && !!giftTiles[tileKey] && (
-                                    <span style={{
-                                      position: 'absolute', top: 2, left: 2,
-                                      background: '#f59e0b',
-                                      color: '#1a0a00',
-                                      fontSize: '8px', fontWeight: 900,
-                                      padding: '1px 4px', borderRadius: 4,
-                                      fontFamily: 'var(--font-cairo)',
-                                      lineHeight: 1.4,
-                                      boxShadow: '0 0 6px rgba(245,158,11,0.8)',
-                                      animation: 'starPulse 1.8s ease-in-out infinite',
-                                    }}>🎁 هدية</span>
                                   )}
                                   {!isAnswered && <div className="shine-overlay" />}
                                 </motion.button>
