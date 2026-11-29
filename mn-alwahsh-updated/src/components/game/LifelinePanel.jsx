@@ -1,7 +1,11 @@
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 
+// Note: the id 'callFriend' is the long-standing id of "احذف اجابة" (scratch a
+// wrong answer) — saved games already store it, so it keeps that id. The
+// real phone-a-friend help (same logic as solo) is 'friend'.
 const LIFELINES = [
+  { id: 'friend', label: 'اتصل بصديق 📞', desc: 'صديقك يقترح إجابة — صحيحة بنسبة 70% وقد يخطئ', phase: 'after' },
   { id: 'callFriend', label: 'احذف اجابة 🗑️', desc: 'احذف إجابة خاطئة من الخيارات', phase: 'after' },
   { id: 'trap', label: 'دبل يا كبير 🎯', desc: 'إجابة صح = خصم من الخصم', phase: 'before' },
   { id: 'twoAnswers', label: 'جاوب جوابين ✌️', desc: 'اختر إجابتين', phase: 'after' },

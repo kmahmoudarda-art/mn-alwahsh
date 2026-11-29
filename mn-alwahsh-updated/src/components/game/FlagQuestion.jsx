@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 
-export default function FlagQuestion({ question, answered, isCorrect, selectedAnswer, onAnswer, onClose }) {
+export default function FlagQuestion({ question, answered, isCorrect, selectedAnswer, wrongAnswers = [], onAnswer, onClose }) {
   return (
     <div className="space-y-5">
       {/* Giant flag emoji */}
@@ -18,17 +18,20 @@ export default function FlagQuestion({ question, answered, isCorrect, selectedAn
       <div className="grid grid-cols-1 gap-3">
         {Object.entries(question.options).map(([key, value]) => {
           const isSelected = selectedAnswer === key;
+          const isMissed = wrongAnswers.includes(key); // an earlier wrong pick stays red
           const isCorrectAnswer = question.correct === key;
           let btnClass = 'bg-secondary hover:bg-secondary/80 text-foreground border border-border hover:border-primary/40 cursor-pointer';
 
           if (answered) {
             if (isCorrectAnswer) {
               btnClass = 'bg-green-600/30 border-2 border-green-400 text-green-300 animate-correct-pulse cursor-not-allowed';
-            } else if (isSelected) {
+            } else if (isSelected || isMissed) {
               btnClass = 'bg-red-600/30 border-2 border-red-400 text-red-300 animate-wrong-shake cursor-not-allowed';
             } else {
               btnClass = 'bg-secondary/40 text-muted-foreground border border-border opacity-50 cursor-not-allowed';
             }
+          } else if (isMissed) {
+            btnClass = 'bg-red-600/30 border-2 border-red-400 text-red-300 cursor-not-allowed';
           }
 
           return (
@@ -36,8 +39,8 @@ export default function FlagQuestion({ question, answered, isCorrect, selectedAn
               key={key}
               whileHover={!answered ? { scale: 1.01 } : {}}
               whileTap={!answered ? { scale: 0.99 } : {}}
-              onClick={() => !answered && onAnswer(key)}
-              disabled={answered}
+              onClick={() => !answered && !isMissed && onAnswer(key)}
+              disabled={answered || isMissed}
               className={`w-full rounded-xl px-5 py-4 text-right font-cairo text-base md:text-lg transition-all duration-200 ${btnClass}`}
             >
               <span className="font-bold ml-3 text-primary">{key}.</span>

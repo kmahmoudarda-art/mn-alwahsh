@@ -9,6 +9,7 @@ import FlagQuestion from './FlagQuestion';
 import { fetchSwapQuestion, prefetchSwapCandidate, commitSwapCandidate, reportQuestion } from '../../utils/supabaseClient';
 import { getCachedImageUrl, fetchAndCacheImage } from '../../utils/questionGenerator';
 import { LIFELINES } from './LifelinePanel';
+import { giftLabel } from '../../utils/multiplayerRules';
 import SongPlayer from './SongPlayer';
 
 const GOLD = 'hsl(45 90% 42%)';
@@ -253,7 +254,10 @@ export default function QuestionModal({
   teamNames,
   teamLifelines,
   activeLifeline,
-  friendHint,
+  removedAnswers = [],
+  friendKey = null,
+  giftHelps = {},
+  giftResult = null,
   restTarget,
   onAnswer,
   onUseLifeline,
@@ -264,7 +268,7 @@ export default function QuestionModal({
   selectedAnswer,
   isCorrect,
   twoAnswersMode,
-  firstWrongAnswer,
+  wrongAnswers = [],
   timerSeconds,
   stealMode,
   onPassToOther,
@@ -447,6 +451,11 @@ export default function QuestionModal({
   };
 
   const usedLifelines = teamLifelines[currentTeam] || {};
+  // Uses a team has left of a help: its own (once) plus any won as gifts —
+  // only 📞 and 🗑️ can be gifted, and gifts stack.
+  const lifelineLeft = (id) =>
+    (usedLifelines[id] ? 0 : 1) +
+    ((id === 'friend' || id === 'callFriend') ? (giftHelps[currentTeam]?.[id] || 0) : 0);
   const activeTeamName = stealMode
     ? (currentTeam === 1 ? teamNames[1] : teamNames[0])
     : (currentTeam === 1 ? teamNames[0] : teamNames[1]);
@@ -699,7 +708,7 @@ export default function QuestionModal({
                           border: `1px solid ${isDisabled ? 'rgba(255,255,255,0.1)' : GOLD_BORDER}`,
                           fontFamily:'var(--font-cairo)', opacity: isDisabled ? 0.4 : 1,
                           textDecoration: isUsed ? 'line-through' : 'none', cursor: isDisabled ? 'not-allowed' : 'pointer',
-                        }}>{ll.label}</button>
+                        }}>{ll.label}{lifelineLeft(ll.id) > 1 ? ` ×${lifelineLeft(ll.id)}` : ''}</button>
                     );
                   })}
                 </div>
@@ -707,6 +716,20 @@ export default function QuestionModal({
                   <div style={{ background:'rgba(234,179,8,0.85)', border:'1px solid rgba(180,130,0,0.6)', borderRadius:12, padding:'10px 14px', textAlign:'center' }}>
                     <p style={{ color:'#000000', fontFamily:'var(--font-cairo)', fontWeight:800, fontSize:13, margin:0 }}>🎯 دبل يا كبير مفعّل! إجابة صح = خصم من الخصم</p>
                   </div>
+                )}
+                {/* Giving the question away is only possible here, before it is shown —
+                    and not once a help (دبل يا كبير) has been pressed for it. */}
+                {activeLifeline !== 'trap' && !stealMode && (
+                  <button onClick={!passToOtherUsed ? onPassToOther : undefined} disabled={passToOtherUsed} style={{
+                    width:'100%', padding:'8px 12px', borderRadius:12, fontSize:13,
+                    background: passToOtherUsed ? 'rgba(0,0,0,0.04)' : 'rgba(160,0,0,0.9)',
+                    border: passToOtherUsed ? '1px solid rgba(0,0,0,0.1)' : '1px solid rgba(120,0,0,0.9)',
+                    color: passToOtherUsed ? 'rgba(0,0,0,0.3)' : '#fff',
+                    fontFamily:'var(--font-cairo)', cursor: passToOtherUsed ? 'not-allowed' : 'pointer',
+                    textAlign:'center', opacity: passToOtherUsed ? 0.5 : 1,
+                    textDecoration: passToOtherUsed ? 'line-through' : 'none',
+                    fontWeight: 700,
+                  }}>🎯 اسرق يا غالي → أعطها للفريق الثاني (10 ثواني)</button>
                 )}
                 <Button onClick={onShowQuestion} className="w-full font-cairo font-bold bg-primary text-primary-foreground">أظهر السؤال</Button>
               </>
@@ -720,7 +743,7 @@ export default function QuestionModal({
         {/* Flag mode */}
         {question && !loading && question.flag_mode && (
           <div style={{ flex:1, overflowY:'auto' }}>
-            <FlagQuestion question={question} answered={answered} isCorrect={isCorrect} selectedAnswer={selectedAnswer} onAnswer={onAnswer} onClose={onClose} />
+            <FlagQuestion question={question} answered={answered} isCorrect={isCorrect} selectedAnswer={selectedAnswer} wrongAnswers={wrongAnswers} onAnswer={onAnswer} onClose={onClose} />
           </div>
         )}
 
@@ -756,11 +779,11 @@ export default function QuestionModal({
                         justifyContent: 'center',
                       }}>
                         {optionEntries.map(([key, value]) => {
-                          const isEliminated = friendHint === key;
-                          const isDisabled = isEliminated || (twoAnswersMode && firstWrongAnswer === key);
+                          const isEliminated = removedAnswers.includes(key);
+                          const isDisabled = isEliminated || wrongAnswers.includes(key);
                           const isCorrectAnswer = question.correct === key;
                           const isSelected = selectedAnswer === key;
-                          const isFirstWrong = firstWrongAnswer === key;
+                          const isFirstWrong = wrongAnswers.includes(key);
                           let bg = ANS_DEFAULT_BG, bdr = ANS_DEFAULT_BDR, color = ANS_DEFAULT_CLR;
                           if (answered) {
                             bg = '#f5f5f5'; bdr = '1px solid #e0e0e0'; color = '#888';
@@ -789,6 +812,7 @@ export default function QuestionModal({
                               }}>
                               <span style={{ fontWeight:700, color: showRedCross ? 'rgb(185,28,28)' : ANS_KEY_CLR, flexShrink:0 }}>{key}. {showRedCross ? '✗' : ''}</span>
                               {value}
+                              {friendKey === key && !answered && <span aria-label="اقتراح الصديق">📞</span>}
                             </Tag>
                           );
                         })}
@@ -828,26 +852,19 @@ export default function QuestionModal({
 
                     {/* Status bar */}
                     <div style={{ flexShrink:0, padding:'0 12px 4px' }}>
-                      {!isTrapTile && activeLifeline !== 'trap' && !stealMode && !answered && (
-                        <button onClick={!passToOtherUsed ? onPassToOther : undefined} disabled={passToOtherUsed} style={{
-                          width:'100%', padding:'4px 10px', borderRadius:10, fontSize:11,
-                          background: passToOtherUsed ? 'rgba(255,255,255,0.03)' : 'rgba(160,0,0,0.85)',
-                          border: passToOtherUsed ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(120,0,0,0.9)',
-                          color: passToOtherUsed ? 'rgba(255,255,255,0.2)' : '#fff',
-                          fontFamily:'var(--font-cairo)', cursor: passToOtherUsed ? 'not-allowed' : 'pointer',
-                          textAlign:'center', opacity: passToOtherUsed ? 0.4 : 1,
-                          textDecoration: passToOtherUsed ? 'line-through' : 'none',
-                          fontWeight: 700,
-                        }}>🎯 اسرق يا غالي → أعطها للفريق الثاني (10 ثواني)</button>
-                      )}
                       {stealMode && !answered && (
                         <div style={{ background:'#ffffff', border:'1px solid rgba(251,146,60,0.5)', borderRadius:10, padding:'6px 10px', textAlign:'center' }}>
                           <p style={{ color:'#d97706', fontFamily:'var(--font-cairo)', fontWeight:800, fontSize:14, margin:0 }}>⚡ فرصة السرقة!</p>
                         </div>
                       )}
-                      {friendHint && (
+                      {removedAnswers.length > 0 && (
                         <div style={{ background:'rgba(239,68,68,0.1)', border:'1px solid rgba(239,68,68,0.25)', borderRadius:8, padding:'4px 10px', marginTop:4, textAlign:'center' }}>
-                          <p style={{ color:'#fca5a5', fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:11, margin:0 }}>🗑️ تم حذف إجابة خاطئة</p>
+                          <p style={{ color:'#fca5a5', fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:11, margin:0 }}>🗑️ تم حذف {removedAnswers.length > 1 ? `${removedAnswers.length} إجابات خاطئة` : 'إجابة خاطئة'}</p>
+                        </div>
+                      )}
+                      {friendKey && !answered && (
+                        <div style={{ background:'rgba(234,179,8,0.18)', border:'1px solid rgba(180,130,0,0.5)', borderRadius:8, padding:'4px 10px', marginTop:4, textAlign:'center' }}>
+                          <p style={{ color:'#92400e', fontFamily:'var(--font-cairo)', fontWeight:800, fontSize:12, margin:0 }}>📞 صديقك يظن أن الإجابة {friendKey}، لكنه قد يخطئ</p>
                         </div>
                       )}
                     </div>
@@ -856,7 +873,7 @@ export default function QuestionModal({
                     {!isTrapTile && !stealMode && !answered && (
                       <div className="ll-scroll" style={{ flexShrink:0, display:'flex', flexDirection:'row', overflowX:'auto', gap:8, padding:'0 12px 6px' }}>
                         {LIFELINES.filter(ll => ll.id !== 'trap').map(ll => {
-                          const isUsed = usedLifelines[ll.id];
+                          const isUsed = lifelineLeft(ll.id) === 0;
                           const isActive = activeLifeline === ll.id;
                           return (
                             <button key={ll.id} onClick={() => !isUsed && onUseLifeline(ll.id)} disabled={isUsed}
@@ -867,7 +884,7 @@ export default function QuestionModal({
                                 fontFamily:'var(--font-cairo)', opacity: isUsed ? 0.35 : 1,
                                 textDecoration: isUsed ? 'line-through' : 'none',
                                 cursor: isUsed ? 'not-allowed' : 'pointer',
-                              }}>{ll.label}</button>
+                              }}>{ll.label}{lifelineLeft(ll.id) > 1 ? ` ×${lifelineLeft(ll.id)}` : ''}</button>
                           );
                         })}
                         <button onClick={handleSwap} disabled={swapAnimating}
@@ -911,11 +928,11 @@ export default function QuestionModal({
                         justifyContent: 'center', overflow: 'hidden',
                       }}>
                         {optionEntries.map(([key, value]) => {
-                          const isEliminated = friendHint === key;
-                          const isDisabled = isEliminated || (twoAnswersMode && firstWrongAnswer === key);
+                          const isEliminated = removedAnswers.includes(key);
+                          const isDisabled = isEliminated || wrongAnswers.includes(key);
                           const isCorrectAnswer = question.correct === key;
                           const isSelected = selectedAnswer === key;
-                          const isFirstWrong = firstWrongAnswer === key;
+                          const isFirstWrong = wrongAnswers.includes(key);
                           let bg = ANS_DEFAULT_BG, bdr = ANS_DEFAULT_BDR, color = ANS_DEFAULT_CLR;
                           if (answered) {
                             bg = '#f5f5f5'; bdr = '1px solid #e0e0e0'; color = '#888';
@@ -944,6 +961,7 @@ export default function QuestionModal({
                               }}>
                               <span style={{ fontWeight:700, color: showRedCross ? 'rgb(185,28,28)' : ANS_KEY_CLR, flexShrink:0 }}>{key}. {showRedCross ? '✗' : ''}</span>
                               {value}
+                              {friendKey === key && !answered && <span aria-label="اقتراح الصديق">📞</span>}
                             </Tag>
                           );
                         })}
@@ -981,26 +999,19 @@ export default function QuestionModal({
 
                     {/* Status bar */}
                     <div style={{ flexShrink:0, padding:'0 12px 2px' }}>
-                      {!isTrapTile && activeLifeline !== 'trap' && !stealMode && !answered && (
-                        <button onClick={!passToOtherUsed ? onPassToOther : undefined} disabled={passToOtherUsed} style={{
-                          width:'100%', padding:'3px 10px', borderRadius:10, fontSize:10,
-                          background: passToOtherUsed ? 'rgba(255,255,255,0.03)' : 'rgba(160,0,0,0.85)',
-                          border: passToOtherUsed ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(120,0,0,0.9)',
-                          color: passToOtherUsed ? 'rgba(255,255,255,0.2)' : '#fff',
-                          fontFamily:'var(--font-cairo)', cursor: passToOtherUsed ? 'not-allowed' : 'pointer',
-                          textAlign:'center', opacity: passToOtherUsed ? 0.4 : 1,
-                          textDecoration: passToOtherUsed ? 'line-through' : 'none',
-                          fontWeight: 700,
-                        }}>🎯 اسرق يا غالي → أعطها للفريق الثاني (10 ثواني)</button>
-                      )}
                       {stealMode && !answered && (
                         <div style={{ background:'#ffffff', border:'1px solid rgba(251,146,60,0.5)', borderRadius:10, padding:'4px 10px', textAlign:'center' }}>
                           <p style={{ color:'#d97706', fontFamily:'var(--font-cairo)', fontWeight:800, fontSize:14, margin:0 }}>⚡ فرصة السرقة!</p>
                         </div>
                       )}
-                      {friendHint && (
+                      {removedAnswers.length > 0 && (
                         <div style={{ background:'rgba(239,68,68,0.1)', border:'1px solid rgba(239,68,68,0.25)', borderRadius:8, padding:'3px 10px', marginTop:2, textAlign:'center' }}>
-                          <p style={{ color:'#fca5a5', fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:10, margin:0 }}>🗑️ تم حذف إجابة خاطئة</p>
+                          <p style={{ color:'#fca5a5', fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:10, margin:0 }}>🗑️ تم حذف {removedAnswers.length > 1 ? `${removedAnswers.length} إجابات خاطئة` : 'إجابة خاطئة'}</p>
+                        </div>
+                      )}
+                      {friendKey && !answered && (
+                        <div style={{ background:'rgba(234,179,8,0.18)', border:'1px solid rgba(180,130,0,0.5)', borderRadius:8, padding:'4px 10px', marginTop:4, textAlign:'center' }}>
+                          <p style={{ color:'#92400e', fontFamily:'var(--font-cairo)', fontWeight:800, fontSize:12, margin:0 }}>📞 صديقك يظن أن الإجابة {friendKey}، لكنه قد يخطئ</p>
                         </div>
                       )}
                     </div>
@@ -1009,7 +1020,7 @@ export default function QuestionModal({
                     {!isTrapTile && !stealMode && !answered && (
                       <div className="ll-scroll" style={{ flexShrink:0, display:'flex', flexDirection:'row', overflowX:'auto', gap:6, padding:'0 12px 4px' }}>
                         {LIFELINES.filter(ll => ll.id !== 'trap').map(ll => {
-                          const isUsed = usedLifelines[ll.id];
+                          const isUsed = lifelineLeft(ll.id) === 0;
                           const isActive = activeLifeline === ll.id;
                           return (
                             <button key={ll.id} onClick={() => !isUsed && onUseLifeline(ll.id)} disabled={isUsed}
@@ -1020,7 +1031,7 @@ export default function QuestionModal({
                                 fontFamily:'var(--font-cairo)', opacity: isUsed ? 0.35 : 1,
                                 textDecoration: isUsed ? 'line-through' : 'none',
                                 cursor: isUsed ? 'not-allowed' : 'pointer',
-                              }}>{ll.label}</button>
+                              }}>{ll.label}{lifelineLeft(ll.id) > 1 ? ` ×${lifelineLeft(ll.id)}` : ''}</button>
                           );
                         })}
                         <button onClick={handleSwap} disabled={swapAnimating}
@@ -1067,26 +1078,19 @@ export default function QuestionModal({
 
                   {/* Status bar */}
                   <div style={{ flexShrink:0, padding:'0 12px 4px' }}>
-                    {!isTrapTile && activeLifeline !== 'trap' && !stealMode && !answered && (
-                      <button onClick={!passToOtherUsed ? onPassToOther : undefined} disabled={passToOtherUsed} style={{
-                        width:'100%', padding:'4px 10px', borderRadius:10, fontSize:11,
-                        background: passToOtherUsed ? 'rgba(255,255,255,0.03)' : 'rgba(160,0,0,0.85)',
-                        border: passToOtherUsed ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(120,0,0,0.9)',
-                        color: passToOtherUsed ? 'rgba(255,255,255,0.2)' : '#fff',
-                        fontFamily:'var(--font-cairo)', cursor: passToOtherUsed ? 'not-allowed' : 'pointer',
-                        textAlign:'center', opacity: passToOtherUsed ? 0.4 : 1,
-                        textDecoration: passToOtherUsed ? 'line-through' : 'none',
-                        fontWeight: 700,
-                      }}>🎯 اسرق يا غالي → أعطها للفريق الثاني (10 ثواني)</button>
-                    )}
                     {stealMode && !answered && (
                       <div style={{ background:'#ffffff', border:'1px solid rgba(251,146,60,0.5)', borderRadius:10, padding:'6px 10px', textAlign:'center' }}>
                         <p style={{ color:'#d97706', fontFamily:'var(--font-cairo)', fontWeight:800, fontSize:14, margin:0 }}>⚡ فرصة السرقة!</p>
                       </div>
                     )}
-                    {friendHint && (
+                    {removedAnswers.length > 0 && (
                       <div style={{ background:'rgba(239,68,68,0.1)', border:'1px solid rgba(239,68,68,0.25)', borderRadius:8, padding:'4px 10px', marginTop:4, textAlign:'center' }}>
-                        <p style={{ color:'#fca5a5', fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:11, margin:0 }}>🗑️ تم حذف إجابة خاطئة</p>
+                        <p style={{ color:'#fca5a5', fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:11, margin:0 }}>🗑️ تم حذف {removedAnswers.length > 1 ? `${removedAnswers.length} إجابات خاطئة` : 'إجابة خاطئة'}</p>
+                      </div>
+                    )}
+                    {friendKey && !answered && (
+                      <div style={{ background:'rgba(234,179,8,0.18)', border:'1px solid rgba(180,130,0,0.5)', borderRadius:8, padding:'4px 10px', marginTop:4, textAlign:'center' }}>
+                        <p style={{ color:'#92400e', fontFamily:'var(--font-cairo)', fontWeight:800, fontSize:12, margin:0 }}>📞 صديقك يظن أن الإجابة {friendKey}، لكنه قد يخطئ</p>
                       </div>
                     )}
                   </div>
@@ -1095,7 +1099,7 @@ export default function QuestionModal({
                   {!isTrapTile && !stealMode && !answered && (
                     <div className="ll-scroll" style={{ flexShrink:0, display:'flex', flexDirection:'row', overflowX:'auto', gap:8, padding:'0 12px 6px' }}>
                       {LIFELINES.filter(ll => ll.id !== 'trap').map(ll => {
-                        const isUsed = usedLifelines[ll.id];
+                        const isUsed = lifelineLeft(ll.id) === 0;
                         const isActive = activeLifeline === ll.id;
                         return (
                           <button key={ll.id} onClick={() => !isUsed && onUseLifeline(ll.id)} disabled={isUsed}
@@ -1106,7 +1110,7 @@ export default function QuestionModal({
                               fontFamily:'var(--font-cairo)', opacity: isUsed ? 0.35 : 1,
                               textDecoration: isUsed ? 'line-through' : 'none',
                               cursor: isUsed ? 'not-allowed' : 'pointer',
-                            }}>{ll.label}</button>
+                            }}>{ll.label}{lifelineLeft(ll.id) > 1 ? ` ×${lifelineLeft(ll.id)}` : ''}</button>
                         );
                       })}
                       <button onClick={handleSwap} disabled={swapAnimating}
@@ -1133,9 +1137,9 @@ export default function QuestionModal({
                   {!answered && (
                     <div style={{ flexShrink:0, display:'grid', gridTemplateColumns:'minmax(0,1fr) minmax(0,1fr)', gap:6, padding:'0 12px 10px' }}>
                       {Object.entries(question.options).map(([key, value]) => {
-                        const isEliminated = friendHint === key;
-                        const isFirstWrong = firstWrongAnswer === key;
-                        const isDisabled = isEliminated || (twoAnswersMode && isFirstWrong);
+                        const isEliminated = removedAnswers.includes(key);
+                        const isFirstWrong = wrongAnswers.includes(key);
+                        const isDisabled = isEliminated || isFirstWrong;
                         let bg = isEliminated ? ANS_DIM_BG : ANS_DEFAULT_BG;
                         let bdr = isEliminated ? ANS_DIM_BDR : ANS_DEFAULT_BDR;
                         let clr = isEliminated ? ANS_DIM_CLR : ANS_DEFAULT_CLR;
@@ -1155,6 +1159,7 @@ export default function QuestionModal({
                             }}>
                             <span style={{ fontWeight:700, color: isFirstWrong ? 'rgb(185,28,28)' : GOLD, flexShrink:0 }}>{key}. {isFirstWrong ? '✗' : ''}</span>
                             {value}
+                            {friendKey === key && !answered && <span aria-label="اقتراح الصديق">📞</span>}
                           </button>
                         );
                       })}
@@ -1167,7 +1172,7 @@ export default function QuestionModal({
                       {Object.entries(question.options).map(([key, value]) => {
                         const isCorrectAnswer = question.correct === key;
                         const isSelected = selectedAnswer === key;
-                        const isFirstWrong = firstWrongAnswer === key;
+                        const isFirstWrong = wrongAnswers.includes(key);
                         let bg = '#f5f5f5', border = '1px solid #e0e0e0', color = '#888';
                         if (isCorrectAnswer) { bg=ANS_CORRECT_BG; border=ANS_CORRECT_BDR; color=ANS_CORRECT_CLR; }
                         else if (isSelected || isFirstWrong) { bg=ANS_WRONG_BG; border=ANS_WRONG_BDR; color=ANS_WRONG_CLR; }
@@ -1203,6 +1208,12 @@ export default function QuestionModal({
                 </p>
                 {question.explanation && (
                   <p style={{ fontFamily:'var(--font-tajawal)', fontSize:12, color:'#555', margin:'0 0 8px' }}>{question.explanation}</p>
+                )}
+                {giftResult && isCorrect && (
+                  <p style={{ fontFamily:'var(--font-cairo)', fontWeight:900, fontSize:15, margin:'0 0 8px',
+                    color: giftResult.gift.kind === 'points' && giftResult.gift.value < 0 ? '#CC0000' : '#b45309' }}>
+                    🎁 هدية {teamNames[giftResult.team - 1]}: {giftLabel(giftResult.gift)}
+                  </p>
                 )}
                 <div style={{ display:'flex', gap:8, justifyContent:'center', flexWrap:'wrap' }}>
                   <Button onClick={onClose} className="font-cairo bg-primary text-primary-foreground hover:bg-primary/90">متابعة</Button>

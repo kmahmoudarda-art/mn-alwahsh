@@ -16,15 +16,10 @@ import SpecialCards from '../components/game/SpecialCards';
 import GameNameScreen from '../components/game/GameNameScreen';
 import LuckyDoublePopup from '../components/game/LuckyDoublePopup';
 import FirstTimeTips, { BOARD_TIPS } from '../components/game/FirstTimeTips';
+import { friendSuggestion } from '../utils/soloEngine';
+import { POINT_VALUES, BONUS_CONF, pickGiftTiles, canTrailingTeamStillWin } from '../utils/multiplayerRules';
 
 const TOTAL_TILES = 36;
-const POINT_VALUES = [200, 400, 600];
-
-const BONUS_CONF = {
-  200: { mult: 1.5, penalty: 50,  label: '×1.5', penaltyLabel: '-50'  },
-  400: { mult: 1.3, penalty: 100, label: '×1.3', penaltyLabel: '-100' },
-  600: { mult: 1.2, penalty: 200, label: '×1.2', penaltyLabel: '-200' },
-};
 
 export default function Game() {
   const [gameName, setGameName] = useState(null);
@@ -53,11 +48,19 @@ export default function Game() {
   const [isCorrect, setIsCorrect] = useState(false);
   const [activeLifeline, setActiveLifeline] = useState(null);
   const [trapActiveForTile, setTrapActiveForTile] = useState(false); // "دبل يا كبير" stays active even if another help button is used after it
-  const [friendHint, setFriendHint] = useState(null);
-  const [friendHintLoading, setFriendHintLoading] = useState(false);
+  // 🗑️ "احذف اجابة": every answer scratched so far (gifts let a team scratch more than one)
+  const [removedAnswers, setRemovedAnswers] = useState([]);
+  // 📞 "اتصل بصديق": the option the friend suggests (right 70% of the time — same as solo)
+  const [friendKey, setFriendKey] = useState(null);
   const [restTarget, setRestTarget] = useState(null);
   const [twoAnswersMode, setTwoAnswersMode] = useState(false);
-  const [firstWrongAnswer, setFirstWrongAnswer] = useState(null);
+  // Every wrong pick on this question, so all of them stay red (a two-answers
+  // miss, or a miss followed by the other team's steal)
+  const [wrongAnswers, setWrongAnswers] = useState([]);
+  // A help was pressed on this question: the other team can no longer steal it
+  // (a miss or the timer running out simply ends the question).
+  const [helpUsedOnTile, setHelpUsedOnTile] = useState(false);
+  const answerRef = useRef(null);
   const [timerSeconds, setTimerSeconds] = useState(null);
   const [stealMode, setStealMode] = useState(false);
   const [usedLucky, setUsedLucky] = useState({ 1: false, 2: false });
@@ -82,6 +85,19 @@ export default function Game() {
   // Trap tile: one random 600-pt tile key ("col-row") — wrong answer costs 600
   const [trapTile, setTrapTile] = useState(null);
 
+  // Gift tiles: { "col-row": gift } — the team that answers one correctly gets
+  // the gift (points, or an extra 📞 / 🗑️ help). giftHelps holds the extra
+  // help uses a team has earned: { 1: { friend: n, callFriend: n }, 2: {...} }.
+  const [giftTiles, setGiftTiles] = useState({});
+  const [giftHelps, setGiftHelps] = useState({ 1: {}, 2: {} });
+  const [giftResult, setGiftResult] = useState(null); // { team, gift } for the question on screen
+  const lastGiftRef = useRef(null);
+
+  // What the team had before this tile was opened. Closing a question without
+  // answering puts all of it back — a help clicked then closed (maybe by
+  // mistake) must not stay spent.
+  const tileSnapshotRef = useRef(null);
+
   const startTimer = useCallback((seconds) => {
     setTimerSeconds(seconds);
     clearInterval(timerRef.current);
@@ -105,6 +121,9 @@ export default function Game() {
   // Song questions: hold the countdown until the clip actually starts playing
   // (after any YouTube ad). SongPlayer calls handleSongStarted.
   const pendingTimerRef = useRef(null);
+  // The team gave the question away before seeing it (🎯 اسرق يا غالي) — the
+  // other team answers it on a 10-second steal clock.
+  const passPendingRef = useRef(false);
   const beginQuestionTimer = useCallback((q, seconds) => {
     if (q && q.itunes_id) {
       clearInterval(timerRef.current);
@@ -128,10 +147,14 @@ export default function Game() {
   // When timer hits 0 in normal mode, switch to steal mode
   useEffect(() => {
     if (timerSeconds === 0 && !stealMode && modalOpen && !answered) {
-      setStealMode(true);
-      startTimer(10);
+      if (helpUsedOnTile) {
+        answerRef.current?.(null, { timeout: true }); // no steal after a help
+      } else {
+        setStealMode(true);
+        startTimer(10);
+      }
     }
-  }, [timerSeconds, stealMode, modalOpen, answered, startTimer]);
+  }, [timerSeconds, stealMode, modalOpen, answered, startTimer, helpUsedOnTile]);
 
   // When steal timer hits 0, auto-close
   useEffect(() => {
@@ -194,40 +217,27 @@ export default function Game() {
     }
   }, [answeredTiles, luckyCell, luckyUsed]);
 
-  // Early game-end: impossible to win for the losing team
+  // Early game-end: the trailing team can no longer catch up, whatever happens
+  // on the tiles still left (trap swing, bonus multipliers, gifts, luck cards,
+  // "double", lucky double — see canTrailingTeamStillWin). Never evaluated
+  // while a question is open: a score changing mid-question (e.g. a trap
+  // penalty) must not cut the question and its result short.
   useEffect(() => {
-    if (gamePhase !== 'playing' || categories.length === 0) return;
-    const s1 = teams[1].score, s2 = teams[2].score;
-    if (s1 === s2) return; // tied — no early end
-    const leaderTeam = s1 > s2 ? 1 : 2;
-    const loserTeam  = leaderTeam === 1 ? 2 : 1;
-    const deficit    = teams[leaderTeam].score - teams[loserTeam].score;
-
-    // Sum all remaining tile points (row determines value: 0-1→200, 2-3→400, 4-5→600)
-    let remainingPoints = 0;
-    for (let col = 0; col < categories.length; col++) {
-      for (let row = 0; row < 6; row++) {
-        if (!answeredTiles.has(`${col}-${row}`)) {
-          remainingPoints += POINT_VALUES[Math.floor(row / 2)];
-        }
-      }
-    }
-    if (remainingPoints === 0) return; // board done — normal handler finishes it
-
-    // Max luck-card bonus for loser (positive doubleLuck max = 400)
-    const maxLuckCardBonus = usedLucky[loserTeam] ? 0 : 400;
-
-    // Max lucky-double bonus: doubles one tile (max extra = 600)
-    const maxLuckyDoubleBonus = luckyUsed ? 0
-      : luckyCell !== null ? (luckyCell.losingTeam === loserTeam ? 600 : 0)
-      : 600; // not yet assigned — could still go to loserTeam
-
-    const maxPossible = remainingPoints + maxLuckCardBonus + maxLuckyDoubleBonus;
-
-    if (maxPossible < deficit) {
-      setGamePhase('finished');
-    }
-  }, [teams, answeredTiles, usedLucky, luckyCell, luckyUsed, gamePhase, categories]);
+    if (gamePhase !== 'playing' || categories.length === 0 || modalOpen || showLuckyPopup) return;
+    const canWin = canTrailingTeamStillWin({
+      scores: { 1: teams[1].score, 2: teams[2].score },
+      numCategories: categories.length,
+      answeredTiles,
+      trapTile,
+      bonusTiles,
+      giftTiles,
+      teamLifelines,
+      usedLucky,
+      luckyUsed,
+      luckyCell,
+    });
+    if (!canWin) setGamePhase('finished');
+  }, [teams, answeredTiles, usedLucky, luckyCell, luckyUsed, gamePhase, categories, modalOpen, showLuckyPopup, trapTile, bonusTiles, giftTiles, teamLifelines]);
 
   // Persist game state on meaningful changes
   useEffect(() => {
@@ -243,8 +253,10 @@ export default function Game() {
       usedQuickTimer,
       bonusTiles,
       trapTile,
+      giftTiles,
+      giftHelps,
     });
-  }, [gameName, gamePhase, categories, teams, currentTeam, answeredTiles, teamLifelines, usedLucky, usedQuickTimer, bonusTiles, trapTile]);
+  }, [gameName, gamePhase, categories, teams, currentTeam, answeredTiles, teamLifelines, usedLucky, usedQuickTimer, bonusTiles, trapTile, giftTiles, giftHelps]);
 
   // Clear saved session when game is finished (game over — no resume needed)
   useEffect(() => {
@@ -311,6 +323,13 @@ export default function Game() {
     return pool[Math.floor(Math.random() * pool.length)];
   }, []);
 
+  // Gifts never share a tile with a bonus or the trap.
+  const generateGiftTiles = useCallback((numCategories, bonusTilesVal, trapVal) => {
+    const excluded = { ...bonusTilesVal };
+    if (trapVal) excluded[trapVal] = true;
+    return pickGiftTiles(numCategories, excluded);
+  }, []);
+
   const handleStartGame = useCallback((setup) => {
     const allCategories = [...setup.team1.categories, ...setup.team2.categories];
     setCategories(allCategories);
@@ -327,7 +346,10 @@ export default function Game() {
     usedAnswersRef.current = {};
     const bonusTilesVal = generateBonusTiles(allCategories.length);
     setBonusTiles(bonusTilesVal);
-    setTrapTile(generateTrapTile(allCategories.length, bonusTilesVal));
+    const trapVal = generateTrapTile(allCategories.length, bonusTilesVal);
+    setTrapTile(trapVal);
+    setGiftTiles(generateGiftTiles(allCategories.length, bonusTilesVal, trapVal));
+    setGiftHelps({ 1: {}, 2: {} });
     setGamePhase('playing');
     startPregeneration(allCategories);
     insertGameSession({
@@ -336,7 +358,7 @@ export default function Game() {
       team2_name: setup.team2.name,
       categories: allCategories,
     }).then(id => { gameSessionIdRef.current = id; });
-  }, [startPregeneration, generateBonusTiles, generateTrapTile, gameName]);
+  }, [startPregeneration, generateBonusTiles, generateTrapTile, generateGiftTiles, gameName]);
 
   const getQuestion = useCallback(async (category, points) => {
     const prevAnswers = usedAnswersRef.current[category] || [];
@@ -350,13 +372,6 @@ export default function Game() {
     return res;
   }, []);
 
-  const generateFriendHint = useCallback(async (question, correct) => {
-    // Return a wrong answer key to eliminate
-    const wrongKeys = Object.keys(question.options || {}).filter(k => k !== correct);
-    const keyToEliminate = wrongKeys[Math.floor(Math.random() * wrongKeys.length)];
-    return keyToEliminate;
-  }, []);
-
   const handleTileClick = useCallback((colIndex, rowIndex, category, points) => {
     sounds.tileClick();
     // Reset viewport zoom immediately before modal renders
@@ -367,6 +382,12 @@ export default function Game() {
     document.body.scrollTop = 0;
     const isTrapTileClick = trapTile === `${colIndex}-${rowIndex}`;
 
+    // Remember what the team has right now so closing this question without
+    // answering can hand every help back.
+    tileSnapshotRef.current = { teamLifelines, usedPassToOther, giftHelps };
+    passPendingRef.current = false;
+    setGiftResult(null);
+
     setCurrentTile({ colIndex, rowIndex, category, points: isTrapTileClick ? 600 : points });
     setCurrentQuestion(null);
     setAnswered(false);
@@ -374,11 +395,12 @@ export default function Game() {
     setIsCorrect(false);
     setActiveLifeline(null);
     setTrapActiveForTile(false);
-    setFriendHint(null);
-    setFriendHintLoading(false);
+    setRemovedAnswers([]);
+    setFriendKey(null);
     setRestTarget(null);
     setTwoAnswersMode(false);
-    setFirstWrongAnswer(null);
+    setWrongAnswers([]);
+    setHelpUsedOnTile(false);
     setLoading(false);
     setModalPhase('lifeline-before');
     setStealMode(false);
@@ -403,7 +425,7 @@ export default function Game() {
       sounds.modalOpen();
       setModalOpen(true);
     }
-  }, [stopTimer, luckyCell, luckyUsed, currentTeam, categories, trapTile, bonusTiles]);
+  }, [stopTimer, luckyCell, luckyUsed, currentTeam, categories, trapTile, bonusTiles, teamLifelines, usedPassToOther, giftHelps]);
 
   const loadQuestion = useCallback(async () => {
     if (!currentTile) return;
@@ -424,13 +446,23 @@ export default function Game() {
       const tileKey = `${currentTile.colIndex}-${currentTile.rowIndex}`;
       setAnsweredTiles(prev => new Set([...prev, tileKey]));
       setCurrentTeam(prev => (prev === 1 ? 2 : 1));
+      // nothing was played — hand back any help pressed before the question
+      if (tileSnapshotRef.current) {
+        setTeamLifelines(tileSnapshotRef.current.teamLifelines);
+        setUsedPassToOther(tileSnapshotRef.current.usedPassToOther);
+        setGiftHelps(tileSnapshotRef.current.giftHelps);
+        tileSnapshotRef.current = null;
+      }
+      passPendingRef.current = false;
       setModalOpen(false);
       setModalPhase('lifeline-before');
       return;
     }
     setCurrentQuestion(q);
     setModalPhase('question');
-    const timerDuration = quickTimerActiveFor !== null ? 15 : 30;
+    const passed = passPendingRef.current;
+    passPendingRef.current = false;
+    const timerDuration = passed ? 10 : quickTimerActiveFor !== null ? 15 : 30;
     setQuickTimerActiveFor(null);
     // If استريح lifeline was used, immediately enter steal mode so the other team answers
     setActiveLifeline(prev => {
@@ -444,52 +476,74 @@ export default function Game() {
     });
   }, [currentTile, getQuestion, startTimer, beginQuestionTimer, quickTimerActiveFor, trapTile, categories]);
 
+  // Only these two helps can be won as gifts and stack on top of the team's own use.
   const handleUseLifeline = useCallback((lifelineId) => {
-    setTeamLifelines(prev => ({
-      ...prev,
-      [currentTeam]: { ...prev[currentTeam], [lifelineId]: true },
-    }));
-    setActiveLifeline(lifelineId);
-    if (lifelineId === 'trap') {
+    const stackable = lifelineId === 'friend' || lifelineId === 'callFriend';
+    const alreadyUsed = !!teamLifelines[currentTeam]?.[lifelineId];
+    const giftLeft = giftHelps[currentTeam]?.[lifelineId] || 0;
+    if (alreadyUsed && !(stackable && giftLeft > 0)) return;
+    if (!currentQuestion && lifelineId !== 'trap') return;
+
+    // Keys still on screen — what a help can act on
+    const liveKeys = currentQuestion
+      ? Object.keys(currentQuestion.options || {}).filter(k => currentQuestion.options[k] && !removedAnswers.includes(k) && !wrongAnswers.includes(k))
+      : [];
+
+    if (lifelineId === 'callFriend') {
+      const wrong = liveKeys.filter(k => k !== currentQuestion.correct);
+      if (!wrong.length) return; // nothing left to scratch — don't burn the help
+      setRemovedAnswers(prev => [...prev, wrong[Math.floor(Math.random() * wrong.length)]]);
+    } else if (lifelineId === 'friend') {
+      setFriendKey(friendSuggestion(currentQuestion.correct, liveKeys));
+    } else if (lifelineId === 'twoAnswers') {
+      setTwoAnswersMode(true);
+    } else if (lifelineId === 'trap') {
       setTrapActiveForTile(true);
     }
 
-    if (lifelineId === 'callFriend') {
-      if (currentQuestion) {
-        setFriendHintLoading(true);
-        generateFriendHint(currentQuestion, currentQuestion.correct).then(hint => {
-          setFriendHint(hint);
-          setFriendHintLoading(false);
-        });
-      }
-    } else if (lifelineId === 'twoAnswers') {
-      setTwoAnswersMode(true);
+    // The team's own use is spent first; once it's gone a gifted use is.
+    if (!alreadyUsed) {
+      setTeamLifelines(prev => ({
+        ...prev,
+        [currentTeam]: { ...prev[currentTeam], [lifelineId]: true },
+      }));
+    } else {
+      setGiftHelps(prev => ({
+        ...prev,
+        [currentTeam]: { ...prev[currentTeam], [lifelineId]: giftLeft - 1 },
+      }));
     }
-  }, [currentTeam, currentQuestion, generateFriendHint]);
+    setActiveLifeline(lifelineId);
+    setHelpUsedOnTile(true);
+  }, [currentTeam, currentQuestion, teamLifelines, giftHelps, removedAnswers, wrongAnswers]);
 
   const handleRestSubmit = useCallback((playerName) => {
     setRestTarget(playerName);
   }, []);
 
-  const handleAnswer = useCallback((key) => {
+  const handleAnswer = useCallback((key, opts = {}) => {
     if (!currentQuestion || !currentTile) return;
 
     const correct = key === currentQuestion.correct;
 
-    if (twoAnswersMode && !correct && !firstWrongAnswer) {
-      setFirstWrongAnswer(key);
+    if (key !== null && wrongAnswers.includes(key)) return; // already marked wrong
+
+    // ✌️ two answers: the first miss is free, the team picks again
+    if (!opts.timeout && twoAnswersMode && !correct && wrongAnswers.length === 0) {
+      setWrongAnswers([key]);
       return;
     }
 
-    if (!correct && !stealMode) {
+    if (!correct && !stealMode && !helpUsedOnTile) {
       stopTimer();
-      setFirstWrongAnswer(key);
+      setWrongAnswers(prev => [...prev, key]); // keep every miss red
       setStealMode(true);
       startTimer(10);
       return;
     }
 
     stopTimer();
+    if (!correct && key !== null) setWrongAnswers(prev => [...prev, key]);
     setSelectedAnswer(key);
     setIsCorrect(correct);
     setAnswered(true);
@@ -544,6 +598,29 @@ export default function Game() {
           },
         }));
       }
+
+      // 🎁 Gift tile: whoever answers it correctly gets the gift.
+      const gift = giftTiles[tileKey];
+      if (gift) {
+        setGiftResult({ team: scoringTeam, gift });
+        lastGiftRef.current = { team: scoringTeam, gift };
+        if (gift.kind === 'points') {
+          delta[scoringTeam] += gift.value;
+          setTeams(prev => ({
+            ...prev,
+            [scoringTeam]: {
+              ...prev[scoringTeam],
+              score: prev[scoringTeam].score + gift.value,
+              scoreKey: prev[scoringTeam].scoreKey + 1,
+            },
+          }));
+        } else {
+          setGiftHelps(prev => ({
+            ...prev,
+            [scoringTeam]: { ...prev[scoringTeam], [gift.id]: (prev[scoringTeam]?.[gift.id] || 0) + 1 },
+          }));
+        }
+      }
     } else {
       // Wrong answer (both teams missed) — apply bonus penalty to the original team
       if (bonusCfg) {
@@ -574,7 +651,8 @@ export default function Game() {
     }
 
     lastAnswerDeltaRef.current = delta;
-  }, [currentQuestion, currentTile, currentTeam, activeLifeline, trapActiveForTile, twoAnswersMode, firstWrongAnswer, stealMode, stopTimer, startTimer, luckyDoubleActive, bonusTiles, trapTile]);
+  }, [currentQuestion, currentTile, currentTeam, activeLifeline, trapActiveForTile, twoAnswersMode, wrongAnswers, stealMode, stopTimer, startTimer, luckyDoubleActive, bonusTiles, trapTile, giftTiles, helpUsedOnTile]);
+  answerRef.current = handleAnswer;
 
   // Called when a question gets reported — QuestionModal has already
   // fetched the replacement (newQ) and reported it to Supabase. If it was
@@ -592,9 +670,20 @@ export default function Game() {
       });
       lastAnswerDeltaRef.current = { 1: 0, 2: 0 };
 
+      // Take back a gifted help too (gift points are already inside `delta`)
+      const g = lastGiftRef.current;
+      if (g?.gift?.kind === 'help') {
+        setGiftHelps(prev => ({
+          ...prev,
+          [g.team]: { ...prev[g.team], [g.gift.id]: Math.max(0, (prev[g.team]?.[g.gift.id] || 0) - 1) },
+        }));
+      }
+      lastGiftRef.current = null;
+      setGiftResult(null);
+
       stopTimer();
       setStealMode(false);
-      setFirstWrongAnswer(null);
+      setWrongAnswers([]);
       setAnswered(false);
       setSelectedAnswer(null);
       setIsCorrect(false);
@@ -657,12 +746,16 @@ export default function Game() {
     }));
   }, []);
 
+  // 🎯 اسرق يا غالي — only offered on the screen before the question is shown.
+  // The team gives the question away unseen; the other team answers it on a
+  // 10-second clock.
   const handlePassToOther = useCallback(() => {
+    if (modalPhase !== 'lifeline-before' || usedPassToOther[currentTeam]) return;
     setUsedPassToOther(prev => ({ ...prev, [currentTeam]: true }));
-    stopTimer();
+    passPendingRef.current = true;
     setStealMode(true);
-    startTimer(10);
-  }, [stopTimer, startTimer, currentTeam]);
+    loadQuestion();
+  }, [modalPhase, usedPassToOther, currentTeam, loadQuestion]);
 
   const handleCloseModal = useCallback(() => {
     stopTimer();
@@ -677,7 +770,24 @@ export default function Game() {
       });
       setCurrentTeam(prev => (prev === 1 ? 2 : 1));
     }
-    // If not answered — tile stays available, team stays the same
+    // If not answered — tile stays available, team stays the same, and every
+    // help pressed on this question is handed back (the close may have been a
+    // mistake, and the next try gets a fresh question anyway).
+    if (!answered && tileSnapshotRef.current) {
+      const snap = tileSnapshotRef.current;
+      setTeamLifelines(snap.teamLifelines);
+      setUsedPassToOther(snap.usedPassToOther);
+      setGiftHelps(snap.giftHelps);
+    }
+    tileSnapshotRef.current = null;
+    passPendingRef.current = false;
+    setActiveLifeline(null);
+    setHelpUsedOnTile(false);
+    setTrapActiveForTile(false);
+    setFriendKey(null);
+    setRemovedAnswers([]);
+    setTwoAnswersMode(false);
+    setGiftResult(null);
 
     setStealMode(false);
     setModalOpen(false);
@@ -722,10 +832,13 @@ export default function Game() {
     setShowLuckyPopup(false);
     const bonusTilesVal = generateBonusTiles(categories.length);
     setBonusTiles(bonusTilesVal);
-    setTrapTile(generateTrapTile(categories.length, bonusTilesVal));
+    const trapVal = generateTrapTile(categories.length, bonusTilesVal);
+    setTrapTile(trapVal);
+    setGiftTiles(generateGiftTiles(categories.length, bonusTilesVal, trapVal));
+    setGiftHelps({ 1: {}, 2: {} });
     setGamePhase('playing');
     if (categories.length > 0) startPregeneration(categories);
-  }, [teams, categories, startPregeneration, generateBonusTiles, generateTrapTile]);
+  }, [teams, categories, startPregeneration, generateBonusTiles, generateTrapTile, generateGiftTiles]);
 
   const handlePlayAgain = useCallback(() => {
     resetQuestionCache();
@@ -751,6 +864,8 @@ export default function Game() {
     setUsedQuickTimer({ 1: false, 2: false });
     setUsedPassToOther({ 1: false, 2: false });
     setQuickTimerActiveFor(null);
+    setGiftTiles({});
+    setGiftHelps({ 1: {}, 2: {} });
   }, [gameName]);
 
 
@@ -781,6 +896,9 @@ export default function Game() {
       if (existing.usedQuickTimer) setUsedQuickTimer(existing.usedQuickTimer);
       if (existing.bonusTiles) setBonusTiles(existing.bonusTiles);
       if (existing.trapTile !== undefined) setTrapTile(existing.trapTile);
+      // Games saved before gifts existed simply have none
+      setGiftTiles(existing.giftTiles || {});
+      setGiftHelps(existing.giftHelps || { 1: {}, 2: {} });
       if (existing.gamePhase === 'playing' && existing.categories?.length > 0) {
         startPregeneration(existing.categories);
       }
@@ -794,6 +912,8 @@ export default function Game() {
       setTeamLifelines({ 1: {}, 2: {} });
       setUsedLucky({ 1: false, 2: false });
       setUsedQuickTimer({ 1: false, 2: false });
+      setGiftTiles({});
+      setGiftHelps({ 1: {}, 2: {} });
     }
   }, [startPregeneration]);
 
@@ -1183,8 +1303,10 @@ export default function Game() {
             timerSeconds={timerSeconds}
             teamLifelines={teamLifelines}
             activeLifeline={activeLifeline}
-            friendHint={friendHint}
-            friendHintLoading={friendHintLoading}
+            removedAnswers={removedAnswers}
+            friendKey={friendKey}
+            giftHelps={giftHelps}
+            giftResult={giftResult}
             restTarget={restTarget}
             onAnswer={handleAnswer}
             onUseLifeline={handleUseLifeline}
@@ -1195,7 +1317,7 @@ export default function Game() {
             selectedAnswer={selectedAnswer}
             isCorrect={isCorrect}
             twoAnswersMode={twoAnswersMode}
-            firstWrongAnswer={firstWrongAnswer}
+            wrongAnswers={wrongAnswers}
             luckyDoubleActive={luckyDoubleActive}
             passToOtherUsed={usedPassToOther[currentTeam]}
             onQuestionSwapped={(newQ) => setCurrentQuestion(newQ)}
