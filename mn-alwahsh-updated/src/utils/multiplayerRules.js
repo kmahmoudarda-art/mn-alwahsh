@@ -15,17 +15,64 @@ export const BONUS_CONF = {
   600: { mult: 1.2, penalty: 200, label: '×1.2', penaltyLabel: '-200' },
 };
 
-// The trap tile is worth 600 and costs the picking team 600 unless they
+// Trap tiles: one per tier (a 200, a 400 and a 600 tile). A trap is worth the
+// tile's own points and costs the picking team the same amount unless they
 // answer it themselves.
-export const TRAP_POINTS = 600;
+const TIER_ROWS = [[0, 1], [2, 3], [4, 5]];
+
+// { "col-row": points } — one random tile in each tier, never on `excluded`.
+export function pickTrapTiles(numCategories, excluded = {}, rng = Math.random) {
+  const result = {};
+  TIER_ROWS.forEach(([a, b]) => {
+    const pool = [];
+    for (let col = 0; col < numCategories; col++) {
+      [a, b].forEach(row => { if (!excluded[`${col}-${row}`]) pool.push(`${col}-${row}`); });
+    }
+    if (pool.length) result[pool[Math.floor(rng() * pool.length)]] = rowPoints(a);
+  });
+  return result;
+}
+
+// ── Golden question ────────────────────────────────────────────────────────
+// One 600-tier tile. It opens only for the team that reaches GOLDEN_UNLOCK_SCORE
+// first (or for both teams once it is the last question left in the game). No helps. Correct = GOLDEN_REWARD; if the team that
+// opened it fails, the other team gets one chance worth GOLDEN_STEAL_REWARD.
+export const GOLDEN_UNLOCK_SCORE = 4000;
+export const GOLDEN_REWARD = 800;
+export const GOLDEN_STEAL_REWARD = 1000;
+
+export function pickGoldenTile(numCategories, excluded = {}, rng = Math.random) {
+  const pool = [];
+  for (let col = 0; col < numCategories; col++) {
+    [4, 5].forEach(row => { if (!excluded[`${col}-${row}`]) pool.push(`${col}-${row}`); });
+  }
+  return pool.length ? pool[Math.floor(rng() * pool.length)] : null;
+}
+
+// Can `team` open the golden tile right now? Only its owner — unless it is the
+// last question left in the whole game, then both teams can.
+export function goldenAvailable({ goldenTile, goldenOwner, team, answeredTiles, numCategories }) {
+  if (!goldenTile) return false;
+  if (goldenOwner === team) return true;
+  for (let col = 0; col < numCategories; col++) {
+    for (let row = 0; row < TOTAL_ROWS; row++) {
+      const key = `${col}-${row}`;
+      if (key !== goldenTile && !answeredTiles.has(key)) return false;
+    }
+  }
+  return true;
+}
 
 // ── Gifts ──────────────────────────────────────────────────────────────────
-// Two random ordinary tiles hold a gift for the team that answers them
-// correctly. A gift is either points or one extra use of a help. Help ids are
+// GIFT_CANDIDATES tiles are marked 🎁 for everybody, but only GIFT_COUNT of
+// them really hold a gift. The team that answers a marked tile correctly is
+// shown a surprise box and chooses to open it or skip it without knowing what
+// is inside (like the solo box). A gift is either points or one extra use of a help. Help ids are
 // the same ids the question modal uses: 'friend' = 📞 call a friend,
 // 'callFriend' = 🗑️ scratch a wrong answer (that id is a legacy name — saved
 // games already store it, so it stays).
-export const GIFT_COUNT = 2;
+export const GIFT_COUNT = 4;
+export const GIFT_CANDIDATES = 8;
 export const GIFT_TABLE = [
   { kind: 'points', value: 100 },
   { kind: 'points', value: 200 },
@@ -40,8 +87,9 @@ export function rollGift(rng = Math.random) {
   return { ...GIFT_TABLE[Math.floor(rng() * GIFT_TABLE.length)] };
 }
 
-// { "col-row": gift } for GIFT_COUNT random tiles, never on a bonus or trap
-// tile (those already carry their own twist).
+// { "col-row": gift | null } for GIFT_CANDIDATES random tiles — GIFT_COUNT of
+// them hold a gift, the rest are empty. Never on an excluded tile (bonus, trap,
+// golden already carry their own twist).
 export function pickGiftTiles(numCategories, excluded = {}, rng = Math.random) {
   const pool = [];
   for (let col = 0; col < numCategories; col++) {
@@ -55,7 +103,7 @@ export function pickGiftTiles(numCategories, excluded = {}, rng = Math.random) {
     [pool[i], pool[j]] = [pool[j], pool[i]];
   }
   const result = {};
-  pool.slice(0, GIFT_COUNT).forEach(k => { result[k] = rollGift(rng); });
+  pool.slice(0, GIFT_CANDIDATES).forEach((k, i) => { result[k] = i < GIFT_COUNT ? rollGift(rng) : null; });
   return result;
 }
 
@@ -76,13 +124,15 @@ export const LUCK_MAX_GAIN = 1000;
 export const LUCK_MAX_LOSS = 250;
 
 // The most the gap can close on one unanswered tile.
-function tileSwing(key, row, { trapTile, bonusTiles, giftTiles }) {
+function tileSwing(key, row, { trapTiles, goldenTile, bonusTiles, giftTiles }) {
   const base = rowPoints(row);
   let swing;
-  if (key === trapTile) {
-    // The trailing team answers it (+600) — and if the leader is the one who
-    // picked it and missed, the leader also loses 600.
-    swing = TRAP_POINTS * 2;
+  if (trapTiles?.[key]) {
+    // The trailing team answers it (+points) — and if the leader is the one who
+    // picked it and missed, the leader also loses the same amount.
+    swing = trapTiles[key] * 2;
+  } else if (key === goldenTile) {
+    swing = GOLDEN_STEAL_REWARD; // the leader opens it, misses, the trailing team steals
   } else if (bonusTiles?.[key]) {
     swing = Math.round(base * BONUS_CONF[bonusTiles[key]].mult);
   } else {
@@ -100,7 +150,8 @@ export function canTrailingTeamStillWin({
   scores,                // { 1: n, 2: n }
   numCategories,
   answeredTiles,         // Set of "col-row"
-  trapTile = null,
+  trapTiles = {},
+  goldenTile = null,
   bonusTiles = {},
   giftTiles = {},
   teamLifelines = {},    // { 1: { trap: true, ... }, 2: {...} }
@@ -120,7 +171,7 @@ export function canTrailingTeamStillWin({
       const key = `${col}-${row}`;
       if (answeredTiles.has(key)) continue;
       tilesLeft++;
-      swing += tileSwing(key, row, { trapTile, bonusTiles, giftTiles });
+      swing += tileSwing(key, row, { trapTiles, goldenTile, bonusTiles, giftTiles });
     }
   }
   if (tilesLeft === 0) return true; // board is done — the normal handler finishes it

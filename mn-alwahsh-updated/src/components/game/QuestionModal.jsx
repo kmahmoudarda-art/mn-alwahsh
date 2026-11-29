@@ -281,7 +281,15 @@ export default function QuestionModal({
   bonusTier,
   bonusConf,
   isTrapTile = false,
+  trapPoints = 600,
+  isGolden = false,
+  goldenLocked = false,
+  goldenOwnerName = null,
+  goldenRewards = { reward: 800, steal: 1000, unlock: 4000 },
+  giftEmpty = false,
 }) {
+  // Trap and golden questions allow no helps (and no swap)
+  const noHelps = isTrapTile || isGolden;
   const [restInput, setRestInput] = useState('');
   const [closeClickCount, setCloseClickCount] = useState(0);
   const [showToast, setShowToast] = useState(false);
@@ -323,11 +331,11 @@ export default function QuestionModal({
   const prefetchRef = useRef(null); // { key, promise }
   useEffect(() => {
     prefetchRef.current = null;
-    if (!question || answered || isTrapTile || stealMode || !category) return;
+    if (!question || answered || noHelps || stealMode || !category) return;
     const key = `${question.source_table}:${question.id}:${category}:${points}`;
     const promise = prefetchSwapCandidate(category, points, question.id, question.source_table).catch(() => null);
     prefetchRef.current = { key, promise };
-  }, [question?.id, question?.source_table, question?.question, category, points, answered, isTrapTile, stealMode]);
+  }, [question?.id, question?.source_table, question?.question, category, points, answered, noHelps, stealMode]);
 
   useEffect(() => {
     setSingerPhotoUrl(null);
@@ -532,7 +540,7 @@ export default function QuestionModal({
           <div>
             <p style={{ fontFamily: 'var(--font-cairo)', fontWeight: 800, color: '#CC0000', fontSize: 15, margin: 0 }}>{displayName(category)}</p>
             <p style={{ fontFamily: 'var(--font-tajawal)', color: '#666', fontSize: 11, margin: 0, fontWeight: 600 }}>
-              {points} نقطة
+              {isGolden ? `⭐ ${goldenRewards.reward} نقطة (ذهبي)` : isTrapTile ? `☠️ ${trapPoints} نقطة (فخ)` : `${points} نقطة`}
             </p>
           </div>
 
@@ -650,7 +658,7 @@ export default function QuestionModal({
                   سؤال فخ!
                 </p>
                 <p className="trap-sub" style={{ margin: 0, fontFamily: 'var(--font-cairo)', fontWeight: 700, fontSize: 11, color: 'rgba(255,255,255,0.85)', lineHeight: 1.2 }}>
-                  إجابة صحيحة → <span style={{ color: '#fde68a', fontWeight: 900 }}>+600 نقطة</span>
+                  إجابة صحيحة → <span style={{ color: '#fde68a', fontWeight: 900 }}>+{trapPoints} نقطة</span>
                 </p>
               </div>
             </div>
@@ -660,7 +668,7 @@ export default function QuestionModal({
               border: '1px solid rgba(255,100,100,0.5)',
             }}>
               <p style={{ margin: 0, fontFamily: 'var(--font-cairo)', fontWeight: 900, fontSize: 13, color: '#fff', lineHeight: 1.1 }}>
-                خطأ ← <span style={{ color: '#fca5a5' }}>-600</span>
+                خطأ ← <span style={{ color: '#fca5a5' }}>-{trapPoints}</span>
               </p>
               <p style={{ margin: 0, fontFamily: 'var(--font-cairo)', fontWeight: 600, fontSize: 10, color: 'rgba(255,255,255,0.75)', lineHeight: 1.1 }}>
                 تُخصم من فريقك
@@ -669,10 +677,45 @@ export default function QuestionModal({
           </div>
         )}
 
+        {/* ── Golden question banner ── */}
+        {isGolden && (
+          <div style={{
+            flexShrink: 0, background: 'linear-gradient(90deg, #7a5a00 0%, #FFD700 50%, #7a5a00 100%)',
+            padding: '8px 16px', textAlign: 'center', direction: 'rtl',
+            borderBottom: '2px solid rgba(255,215,0,0.6)',
+          }}>
+            <p style={{ margin: 0, fontFamily: 'var(--font-cairo)', fontWeight: 900, fontSize: 15, color: '#2a1a00' }}>
+              ⭐ السؤال الذهبي — إجابة صحيحة = +{goldenRewards.reward} نقطة
+            </p>
+          </div>
+        )}
+
         {/* Before question: lifelines */}
         {showLifelinesBefore && (
           <div style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: 16, gap: 12 }}>
-            {isTrapTile ? (
+            {isGolden ? (
+              <>
+                <div style={{ background:'rgba(255,215,0,0.15)', border:'1px solid rgba(180,130,0,0.6)', borderRadius:12, padding:'14px 18px', textAlign:'right', display:'flex', flexDirection:'column', gap:6 }}>
+                  <p style={{ color:'#000', fontFamily:'var(--font-cairo)', fontWeight:900, fontSize:14, margin:0, textAlign:'center' }}>⭐ السؤال الذهبي</p>
+                  <p style={{ color:'#000', fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:12.5, margin:0, lineHeight:1.8 }}>
+                    • يفتح فقط للفريق الذي يصل إلى {goldenRewards.unlock} نقطة أولاً.<br />
+                    • إجابة صحيحة = <b>+{goldenRewards.reward}</b> نقطة.<br />
+                    • ممنوع استخدام أي وسيلة مساعدة فيه.<br />
+                    • إذا لم يجب الفريق الأول صح، يحصل الفريق الثاني على فرصة بقيمة <b>{goldenRewards.steal}</b> نقطة.<br />
+                    • إذا أصبح آخر سؤال في اللعبة كلها، يصبح متاحاً للفريقين.
+                  </p>
+                </div>
+                {goldenLocked ? (
+                  <div style={{ background:'rgba(239,68,68,0.12)', border:'1px solid rgba(239,68,68,0.4)', borderRadius:12, padding:'10px 14px', textAlign:'center' }}>
+                    <p style={{ color:'#991b1b', fontFamily:'var(--font-cairo)', fontWeight:900, fontSize:13, margin:0 }}>
+                      🔒 مقفل — {goldenOwnerName ? `هذا السؤال لفريق ${goldenOwnerName}` : `لم يصل أي فريق إلى ${goldenRewards.unlock} نقطة بعد`}
+                    </p>
+                  </div>
+                ) : (
+                  <Button onClick={onShowQuestion} className="w-full font-cairo font-bold bg-primary text-primary-foreground">أظهر السؤال</Button>
+                )}
+              </>
+            ) : isTrapTile ? (
               <>
                 <div style={{ background:'rgba(239,68,68,0.12)', border:'1px solid rgba(239,68,68,0.35)', borderRadius:12, padding:'14px 18px', textAlign:'center', display:'flex', flexDirection:'column', gap:10 }}>
                   <p style={{ color:'#000', fontFamily:'var(--font-cairo)', fontWeight:900, fontSize:14, margin:0 }}>
@@ -870,7 +913,7 @@ export default function QuestionModal({
                     </div>
 
                     {/* Lifelines — hidden during steal mode and on trap tiles */}
-                    {!isTrapTile && !stealMode && !answered && (
+                    {!noHelps && !stealMode && !answered && (
                       <div className="ll-scroll" style={{ flexShrink:0, display:'flex', flexDirection:'row', overflowX:'auto', gap:8, padding:'0 12px 6px' }}>
                         {LIFELINES.filter(ll => ll.id !== 'trap').map(ll => {
                           const isUsed = lifelineLeft(ll.id) === 0;
@@ -1017,7 +1060,7 @@ export default function QuestionModal({
                     </div>
 
                     {/* Lifelines — hidden during steal mode and on trap tiles */}
-                    {!isTrapTile && !stealMode && !answered && (
+                    {!noHelps && !stealMode && !answered && (
                       <div className="ll-scroll" style={{ flexShrink:0, display:'flex', flexDirection:'row', overflowX:'auto', gap:6, padding:'0 12px 4px' }}>
                         {LIFELINES.filter(ll => ll.id !== 'trap').map(ll => {
                           const isUsed = lifelineLeft(ll.id) === 0;
@@ -1096,7 +1139,7 @@ export default function QuestionModal({
                   </div>
 
                   {/* Lifelines — hidden during steal mode and on trap tiles */}
-                  {!isTrapTile && !stealMode && !answered && (
+                  {!noHelps && !stealMode && !answered && (
                     <div className="ll-scroll" style={{ flexShrink:0, display:'flex', flexDirection:'row', overflowX:'auto', gap:8, padding:'0 12px 6px' }}>
                       {LIFELINES.filter(ll => ll.id !== 'trap').map(ll => {
                         const isUsed = lifelineLeft(ll.id) === 0;
@@ -1208,6 +1251,9 @@ export default function QuestionModal({
                 </p>
                 {question.explanation && (
                   <p style={{ fontFamily:'var(--font-tajawal)', fontSize:12, color:'#555', margin:'0 0 8px' }}>{question.explanation}</p>
+                )}
+                {giftEmpty && isCorrect && (
+                  <p style={{ fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:13, margin:'0 0 8px', color:'#92400e' }}>🎁 لم تكن هناك هدية في هذه الخلية</p>
                 )}
                 {giftResult && isCorrect && (
                   <p style={{ fontFamily:'var(--font-cairo)', fontWeight:900, fontSize:15, margin:'0 0 8px',
