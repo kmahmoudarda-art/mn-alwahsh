@@ -1,0 +1,7 @@
+# Geography + Language category rewrite (2026-11-30)
+
+Rewrote جغرافيا وسفر (أعلام العالم، دول، عواصم ودول، عملات العالم، جغرافيا، سياحة و سفر، عجائب الدنيا، الألغاز الجغرافية) and لغة وأدب (لغة عربية، شعر عربي، أمثال شعبية) in Supabase.
+Result: 60 easy (200) / 60 medium (400) / 60 hard (600) per category (عجائب الدنيا 30/30/30), every question passes `validate.py`.
+Distractors are same-type and same-region (capitals/currencies/flags from the same area, poets from the same era, etc.).
+`../backups/geo_lang_before_rewrite.json` holds every row as it was before the rewrite (restore by DELETE category + POST rows).
+Scripts here are the generators/question banks used; they need the `apikey` header injected by the environment.
