@@ -35,3 +35,11 @@ Backup: `../backups/puzzles_before_rewrite.json`. Files prefixed `round5_`.
 - تكنولوجيا, هواتف ذكية, سيارات: fact tables (country, founder, founding year, model→brand, chip/UI→maker, logos) plus hand-checked concept questions; uncertain facts dropped.
 - `أسئلة إنجليزية` has no rows in the question tables.
 Backup: `../backups/eng_tech_before_rewrite.json`. Files prefixed `round6_`.
+
+## Round 7: بنات فقط, سبيستون, إسلامي, سيرة نبوية, فتوحات إسلامية
+- بنات فقط: rebuilt (makeup/skincare terms, fabrics, jewelry/gems, fashion houses by country/founder/year); removed nonsensical items.
+- سبيستون: rebuilt around anime/manga facts (creators, leads, techniques, years, Ghibli, classic Arab-dubbed series); previously had 15 rule-violating rows and unverifiable dub trivia.
+- إسلامي: audited, already 60/60/60 and clean; unchanged.
+- سيرة نبوية, فتوحات إسلامية: kept existing questions, rebalanced to 60/60/60 with added dated/factual questions; removed one ambiguous item.
+- Not touched: سيفورا (hidden brand category), رمضان (160 rows; left for a later round).
+Backup: `../backups/girls_kids_islam_before_rewrite.json`. Files prefixed `round7_`.
