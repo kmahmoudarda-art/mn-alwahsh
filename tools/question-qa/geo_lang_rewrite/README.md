@@ -1,0 +1,53 @@
+# Geography + Language category rewrite (2026-11-30)
+
+Rewrote جغرافيا وسفر (أعلام العالم، دول، عواصم ودول، عملات العالم، جغرافيا، سياحة و سفر، عجائب الدنيا، الألغاز الجغرافية) and لغة وأدب (لغة عربية، شعر عربي، أمثال شعبية) in Supabase.
+Result: 60 easy (200) / 60 medium (400) / 60 hard (600) per category (عجائب الدنيا 30/30/30), every question passes `validate.py`.
+Distractors are same-type and same-region (capitals/currencies/flags from the same area, poets from the same era, etc.).
+`../backups/geo_lang_before_rewrite.json` holds every row as it was before the rewrite (restore by DELETE category + POST rows).
+Scripts here are the generators/question banks used; they need the `apikey` header injected by the environment.
+
+## Round 2 (science + general)
+Rewrote علوم, الفضاء والكواكب, جسم الإنسان, اختراعات ومخترعون, معلومات عامة the same way (60/60/60). Backup: ../backups/science_info_before_rewrite.json.
+
+## Round 3 (culture): أرقام قياسية، حقائق مجنونة، عادات غريبة، تاريخ، فلسفة
+Same rules as rounds 1–2 (60/60/60 per category at 200/400/600, validator-clean, same-type distractors, no answer in question).
+Files are prefixed `round3_`. Backup of the previous live rows: `../backups/culture_before_rewrite.json`.
+Tables: `Sin-Jim1` (أرقام قياسية، حقائق مجنونة، تاريخ), `Fam` (عادات غريبة), `falsafa` (فلسفة).
+
+## Round 4: محاسبة، الحضارات القديمة، اقتصاد ومال، علم السلوك البشري، IQ
+- محاسبة: rebalanced 62/56/62 → 60/60/60 (kept existing, added 4 medium).
+- الحضارات القديمة: grown from 90 → 180 (60/60/60) with new validated questions.
+- IQ: rebuilt with computed-answer number/letter sequences plus hand-verified logic, analogies and riddles (previously only repetitive sequences).
+- اقتصاد ومال, علم السلوك البشري: audited, already 60/60/60 and validator-clean; unchanged.
+Backup: `../backups/culture2_before_rewrite.json`. Files prefixed `round4_`.
+
+## Round 5: رياضيات، الغاز محيرة، فوازير، براندات، Logos
+- رياضيات: regenerated with computed answers and mistake-based distractors (easy arithmetic → multi-step/percent/fractions → algebra, geometry, combinatorics, GCD/LCM, interest).
+- الغاز محيرة: rebuilt from many puzzle templates (capped per template) plus hand-checked riddles; fixes the earlier gender/wording glitches.
+- براندات: rebalanced 65/62/53 → 60/60/60 with extra hard questions. (Hidden category in the app.)
+- فوازير: audited, already 60/60/60 and clean; unchanged.
+- Logos: no rows exist in the question tables (and the category is hidden), so nothing to fix.
+Backup: `../backups/puzzles_before_rewrite.json`. Files prefixed `round5_`.
+
+## Round 6: English Lang, English Questions, تكنولوجيا, هواتف ذكية, سيارات
+- English Lang: rebuilt as vocabulary (EN→AR and AR→EN) with same-part-of-speech distractors, tiered by word difficulty.
+- English Questions: rebuilt grammar/vocabulary/idioms/figures-of-speech set (removed wrong items such as "Hard bread = alliteration").
+- تكنولوجيا, هواتف ذكية, سيارات: fact tables (country, founder, founding year, model→brand, chip/UI→maker, logos) plus hand-checked concept questions; uncertain facts dropped.
+- `أسئلة إنجليزية` has no rows in the question tables.
+Backup: `../backups/eng_tech_before_rewrite.json`. Files prefixed `round6_`.
+
+## Round 7: بنات فقط, سبيستون, إسلامي, سيرة نبوية, فتوحات إسلامية
+- بنات فقط: rebuilt (makeup/skincare terms, fabrics, jewelry/gems, fashion houses by country/founder/year); removed nonsensical items.
+- سبيستون: rebuilt around anime/manga facts (creators, leads, techniques, years, Ghibli, classic Arab-dubbed series); previously had 15 rule-violating rows and unverifiable dub trivia.
+- إسلامي: audited, already 60/60/60 and clean; unchanged.
+- سيرة نبوية, فتوحات إسلامية: kept existing questions, rebalanced to 60/60/60 with added dated/factual questions; removed one ambiguous item.
+- Not touched: سيفورا (hidden brand category), رمضان (160 rows; left for a later round).
+Backup: `../backups/girls_kids_islam_before_rewrite.json`. Files prefixed `round7_`.
+
+## Round 8: سيفورا, حيوانات, حيوانات خطيرة, كائنات البحر, رمضان, أكل عربي, أكلات العالم, الإمارات, دبي, الأردن, السعودية, الكويت
+- سيفورا: rebuilt around the Sephora brand, perfumes (houses, notes, families, owners) and makeup brands (country/founder/year/product→brand).
+- حيوانات, حيوانات خطيرة: rebuilt from fact tables (class, diet, habitat, baby names, sounds, venom/weapon, records) plus hand-checked items; ambiguous "where does X live" items removed.
+- كائنات البحر, رمضان, أكل عربي, أكلات العالم: rebalanced to 60/60/60; junk and near-duplicate items removed (cap per repeated answer), new verified questions added.
+- الإمارات, دبي, الأردن, السعودية, الكويت: new verified fact questions placed first; remaining slots filled with the old questions that pass the validator (max 6 per repeated answer). The old filler questions were **not** individually fact-checked.
+- Not touched: عُمان, فلسطين, سوريا, لبنان (Arab countries), حشرات (kids table, different schema, 360 rows), and the sports/films/series/music/TV groups.
+Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab_countries_before_rewrite.json`, `../backups/sephora_before_rewrite.json`. Files prefixed `round8_`.

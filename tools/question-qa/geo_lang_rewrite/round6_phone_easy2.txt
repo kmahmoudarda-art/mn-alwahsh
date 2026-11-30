@@ -1,0 +1,25 @@
+## 200
+ما الميزة التي تحدد موقعك على الخريطة؟|GPS|NFC|SIM|USB
+ما الأيقونة التي تدل على وجود اتصال لاسلكي بالإنترنت؟|Wi-Fi|NFC|SIM|GPS
+ما اسم المنفذ الذي يتصل به شاحن آيفون القديم؟|Lightning|HDMI|VGA|Thunderbolt
+ما اسم التطبيق المستخدم لاتصالات الفيديو من أبل؟|FaceTime|Zoom|Skype|Teams
+ما اسم تطبيق الخرائط الافتراضي في آيفون؟|Apple Maps|Google Maps|Waze|Bing Maps
+ما اسم تطبيق الصور من غوغل؟|Google Photos|iCloud|OneDrive|Dropbox
+ما اسم تطبيق الدفع من أبل؟|Apple Pay|Google Pay|Samsung Pay|PayPal
+ما اسم السحابة التي تخزن صور آيفون؟|iCloud|OneDrive|Dropbox|Mega
+ما اسم الهاتف القابل للطي من سامسونج؟|Galaxy Z Flip|Galaxy S Ultra|Galaxy Note|Galaxy A
+ما اسم القلم المرافق لهواتف سامسونج الكبيرة؟|S Pen|Apple Pencil|Surface Pen|Wacom Pen
+ما اسم هاتف أبل الأرخص عادة؟|iPhone SE|iPhone Pro Max|iPhone Plus|iPhone Ultra
+ما اسم جهاز أبل اللوحي؟|iPad|iPod|iMac|iWatch
+ما اسم ساعة أبل الذكية؟|Apple Watch|Galaxy Watch|Pixel Watch|Fitbit
+ما اسم ساعة سامسونج الذكية؟|Galaxy Watch|Apple Watch|Pixel Watch|Fitbit
+ما اسم سماعات أبل اللاسلكية؟|AirPods|Galaxy Buds|Pixel Buds|Beats
+ما اسم سماعات سامسونج اللاسلكية؟|Galaxy Buds|AirPods|Pixel Buds|Beats
+ما اسم النظام الذي يعمل عليه هاتف سامسونج؟|Android|iOS|Windows|Symbian
+ما اسم تطبيق البريد الإلكتروني من غوغل؟|Gmail|Outlook|Yahoo|Hotmail
+ما اسم تطبيق الصور القصيرة والمحتوى المرئي من ميتا؟|Instagram|Snapchat|TikTok|Pinterest
+ما اسم تطبيق مقاطع الفيديو القصيرة الأشهر من الصين؟|TikTok|Snapchat|Vine|Likee
+ما اسم التطبيق الذي يختفي محتواه بعد وقت قصير ويشتهر بالفلاتر؟|Snapchat|Facebook|LinkedIn|Telegram
+ما اسم تطبيق الرسائل المشفرة الذي أسسه بافل دوروف؟|Telegram|WhatsApp|Signal|Viber
+ما الجزء في الهاتف الذي نلمسه للتحكم به؟|الشاشة|الكاميرا|البطارية|السماعة
+ما الجزء الذي يخزن الطاقة في الهاتف؟|البطارية|الشاشة|الكاميرا|الشريحة
