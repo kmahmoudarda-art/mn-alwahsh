@@ -8,3 +8,8 @@ Scripts here are the generators/question banks used; they need the `apikey` head
 
 ## Round 2 (science + general)
 Rewrote علوم, الفضاء والكواكب, جسم الإنسان, اختراعات ومخترعون, معلومات عامة the same way (60/60/60). Backup: ../backups/science_info_before_rewrite.json.
+
+## Round 3 (culture): أرقام قياسية، حقائق مجنونة، عادات غريبة، تاريخ، فلسفة
+Same rules as rounds 1–2 (60/60/60 per category at 200/400/600, validator-clean, same-type distractors, no answer in question).
+Files are prefixed `round3_`. Backup of the previous live rows: `../backups/culture_before_rewrite.json`.
+Tables: `Sin-Jim1` (أرقام قياسية، حقائق مجنونة، تاريخ), `Fam` (عادات غريبة), `falsafa` (فلسفة).
