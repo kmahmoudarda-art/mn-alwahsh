@@ -20,3 +20,11 @@ Tables: `Sin-Jim1` (أرقام قياسية، حقائق مجنونة، تاري
 - IQ: rebuilt with computed-answer number/letter sequences plus hand-verified logic, analogies and riddles (previously only repetitive sequences).
 - اقتصاد ومال, علم السلوك البشري: audited, already 60/60/60 and validator-clean; unchanged.
 Backup: `../backups/culture2_before_rewrite.json`. Files prefixed `round4_`.
+
+## Round 5: رياضيات، الغاز محيرة، فوازير، براندات، Logos
+- رياضيات: regenerated with computed answers and mistake-based distractors (easy arithmetic → multi-step/percent/fractions → algebra, geometry, combinatorics, GCD/LCM, interest).
+- الغاز محيرة: rebuilt from many puzzle templates (capped per template) plus hand-checked riddles; fixes the earlier gender/wording glitches.
+- براندات: rebalanced 65/62/53 → 60/60/60 with extra hard questions. (Hidden category in the app.)
+- فوازير: audited, already 60/60/60 and clean; unchanged.
+- Logos: no rows exist in the question tables (and the category is hidden), so nothing to fix.
+Backup: `../backups/puzzles_before_rewrite.json`. Files prefixed `round5_`.
