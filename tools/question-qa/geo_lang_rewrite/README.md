@@ -43,3 +43,11 @@ Backup: `../backups/eng_tech_before_rewrite.json`. Files prefixed `round6_`.
 - سيرة نبوية, فتوحات إسلامية: kept existing questions, rebalanced to 60/60/60 with added dated/factual questions; removed one ambiguous item.
 - Not touched: سيفورا (hidden brand category), رمضان (160 rows; left for a later round).
 Backup: `../backups/girls_kids_islam_before_rewrite.json`. Files prefixed `round7_`.
+
+## Round 8: سيفورا, حيوانات, حيوانات خطيرة, كائنات البحر, رمضان, أكل عربي, أكلات العالم, الإمارات, دبي, الأردن, السعودية, الكويت
+- سيفورا: rebuilt around the Sephora brand, perfumes (houses, notes, families, owners) and makeup brands (country/founder/year/product→brand).
+- حيوانات, حيوانات خطيرة: rebuilt from fact tables (class, diet, habitat, baby names, sounds, venom/weapon, records) plus hand-checked items; ambiguous "where does X live" items removed.
+- كائنات البحر, رمضان, أكل عربي, أكلات العالم: rebalanced to 60/60/60; junk and near-duplicate items removed (cap per repeated answer), new verified questions added.
+- الإمارات, دبي, الأردن, السعودية, الكويت: new verified fact questions placed first; remaining slots filled with the old questions that pass the validator (max 6 per repeated answer). The old filler questions were **not** individually fact-checked.
+- Not touched: عُمان, فلسطين, سوريا, لبنان (Arab countries), حشرات (kids table, different schema, 360 rows), and the sports/films/series/music/TV groups.
+Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab_countries_before_rewrite.json`, `../backups/sephora_before_rewrite.json`. Files prefixed `round8_`.
