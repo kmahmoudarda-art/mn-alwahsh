@@ -13,3 +13,10 @@ Rewrote علوم, الفضاء والكواكب, جسم الإنسان, اختر
 Same rules as rounds 1–2 (60/60/60 per category at 200/400/600, validator-clean, same-type distractors, no answer in question).
 Files are prefixed `round3_`. Backup of the previous live rows: `../backups/culture_before_rewrite.json`.
 Tables: `Sin-Jim1` (أرقام قياسية، حقائق مجنونة، تاريخ), `Fam` (عادات غريبة), `falsafa` (فلسفة).
+
+## Round 4: محاسبة، الحضارات القديمة، اقتصاد ومال، علم السلوك البشري، IQ
+- محاسبة: rebalanced 62/56/62 → 60/60/60 (kept existing, added 4 medium).
+- الحضارات القديمة: grown from 90 → 180 (60/60/60) with new validated questions.
+- IQ: rebuilt with computed-answer number/letter sequences plus hand-verified logic, analogies and riddles (previously only repetitive sequences).
+- اقتصاد ومال, علم السلوك البشري: audited, already 60/60/60 and validator-clean; unchanged.
+Backup: `../backups/culture2_before_rewrite.json`. Files prefixed `round4_`.
