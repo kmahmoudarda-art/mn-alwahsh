@@ -28,3 +28,10 @@ Backup: `../backups/culture2_before_rewrite.json`. Files prefixed `round4_`.
 - فوازير: audited, already 60/60/60 and clean; unchanged.
 - Logos: no rows exist in the question tables (and the category is hidden), so nothing to fix.
 Backup: `../backups/puzzles_before_rewrite.json`. Files prefixed `round5_`.
+
+## Round 6: English Lang, English Questions, تكنولوجيا, هواتف ذكية, سيارات
+- English Lang: rebuilt as vocabulary (EN→AR and AR→EN) with same-part-of-speech distractors, tiered by word difficulty.
+- English Questions: rebuilt grammar/vocabulary/idioms/figures-of-speech set (removed wrong items such as "Hard bread = alliteration").
+- تكنولوجيا, هواتف ذكية, سيارات: fact tables (country, founder, founding year, model→brand, chip/UI→maker, logos) plus hand-checked concept questions; uncertain facts dropped.
+- `أسئلة إنجليزية` has no rows in the question tables.
+Backup: `../backups/eng_tech_before_rewrite.json`. Files prefixed `round6_`.
