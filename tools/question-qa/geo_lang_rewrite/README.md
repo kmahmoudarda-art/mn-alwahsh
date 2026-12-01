@@ -52,6 +52,12 @@ Backup: `../backups/girls_kids_islam_before_rewrite.json`. Files prefixed `round
 - Not touched: عُمان, فلسطين, سوريا, لبنان (Arab countries), حشرات (kids table, different schema, 360 rows), and the sports/films/series/music/TV groups.
 Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab_countries_before_rewrite.json`, `../backups/sephora_before_rewrite.json`. Files prefixed `round8_`.
 
+## Round 10: music (أغاني, أم كلثوم, عبد الحليم, عمرو دياب, تامر حسني, لمن الاغنية, من غنى ؟)
+- Rebuilt to 60/60/60 from: song→singer / lyric-opening→singer tables, artist fact questions (nicknames, birthplace, films, composers, lyricists, spouses), plus the old questions that pass the validator (duplicates removed).
+- The old per-artist trivia that was kept (album years, arrangers, etc.) was not individually fact-checked.
+- Not changed: `حمو بيكا` (only ~38 valid unique questions exist, not enough to rebuild reliably), and the media-based categories in the `Fanan` table (`خمن الأغنية` audio clips, `فنانون عرب` artist photos), whose answers can't be verified from text.
+- Backups: `tools/question-qa/backups/` is gitignored, so earlier rounds' backups only existed in the working container. This PR force-adds all of them (`git add -f`) so the old rows can be restored.
+
 ## Round 9: حشرات (`kids` table)
 - The old category had 360 rows = 180 questions each stored twice (every question duplicated), 124 rows rule-violating, and many odd/incorrect items.
 - Rewritten to 180 unique questions (60/60/60): kept the solid old questions, added verified insect facts (anatomy, life cycle, orders, bees/ants, disease vectors, Quran mentions, records, scientific names).
