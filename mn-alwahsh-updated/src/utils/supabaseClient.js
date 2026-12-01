@@ -274,13 +274,73 @@ async function fetchOneRandom(table, category, points) {
   return fetchRowAt(table, encodedCategory, intPoints, usedFilter, idFilter, Math.floor(Math.random() * total));
 }
 
-async function fetchRowAt(table, encodedCategory, intPoints, usedFilter, idFilter, offset) {
-  const rowUrl = `${SUPABASE_URL}/rest/v1/${table}?select=*&points=eq.${intPoints}&category=eq.${encodedCategory}${usedFilter}${idFilter}&limit=1&offset=${offset}`;
+async function fetchRowsAt(table, encodedCategory, intPoints, usedFilter, idFilter, offset, limit) {
+  const rowUrl = `${SUPABASE_URL}/rest/v1/${table}?select=*&points=eq.${intPoints}&category=eq.${encodedCategory}${usedFilter}${idFilter}&limit=${limit}&offset=${offset}`;
   const res = await fetch(rowUrl, { cache: 'no-store', headers: { ...BASE_HEADERS, 'Cache-Control': 'no-cache' } });
-  if (!res.ok) return null;
+  if (!res.ok) return [];
   const data = await res.json();
-  if (!Array.isArray(data) || data.length === 0) return null;
-  return data[0];
+  return Array.isArray(data) ? data : [];
+}
+async function fetchRowAt(table, encodedCategory, intPoints, usedFilter, idFilter, offset) {
+  const rows = await fetchRowsAt(table, encodedCategory, intPoints, usedFilter, idFilter, offset, 1);
+  return rows[0] || null;
+}
+
+// ── Local question buffer ───────────────────────────────────────────────────
+// One network round trip (~0.8s on a phone) per question made the next question slow to appear.
+// Instead we download a batch of random rows for a category/points once, and serve the following
+// questions from memory instantly. Rows are still marked used only when actually served.
+const rowBuffer = new Map(); // "table|category|points" → rows[]
+const BUFFER_SIZE = 12;
+const shuffleInPlace = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const inFlightFill = new Map();
+
+async function fillBuffer(table, category, points) {
+  const intPoints = parseInt(points, 10);
+  const encodedCategory = encodeURIComponent(category);
+  if (table === TABLE_FAM || table === TABLE_KIDS) {
+    const url = `${SUPABASE_URL}/rest/v1/${table}?select=*&points=eq.${intPoints}&category=eq.${encodedCategory}&limit=50`;
+    const res = await fetch(url, { cache: 'no-store', headers: { ...BASE_HEADERS, 'Cache-Control': 'no-cache' } });
+    if (!res.ok) return [];
+    const data = await res.json();
+    if (!Array.isArray(data)) return [];
+    const reportedIds = new Set(getReportedIdsForTable(table));
+    return shuffleInPlace(data.filter(r => r.used !== true && !reportedIds.has(rowReportKey(table, r))));
+  }
+  const idFilter = reportedIdFilter(table);
+  const ck = `${table}|${category}|${intPoints}`;
+  let info = countCache.get(ck);
+  if (!info || !(info.total > 0)) {
+    const { total, usedFilter } = await getRowCount(table, category, points, idFilter);
+    if (!(total > 0)) return [];
+    info = { total, usedFilter };
+    countCache.set(ck, info);
+  }
+  const maxStart = Math.max(0, info.total - BUFFER_SIZE);
+  let rows = await fetchRowsAt(table, encodedCategory, intPoints, info.usedFilter, idFilter, Math.floor(Math.random() * (maxStart + 1)), BUFFER_SIZE);
+  if (!rows.length) { // count was stale (rows got used): recount once
+    countCache.delete(ck);
+    const { total, usedFilter } = await getRowCount(table, category, points, idFilter);
+    if (!(total > 0)) return [];
+    countCache.set(ck, { total, usedFilter });
+    rows = await fetchRowsAt(table, encodedCategory, intPoints, usedFilter, idFilter, 0, BUFFER_SIZE);
+  }
+  return shuffleInPlace(rows);
+}
+
+async function fetchBuffered(table, category, points) {
+  const key = `${table}|${category}|${parseInt(points, 10)}`;
+  let buf = rowBuffer.get(key);
+  if (!buf || !buf.length) {
+    let p = inFlightFill.get(key);
+    if (!p) { p = fillBuffer(table, category, points).finally(() => inFlightFill.delete(key)); inFlightFill.set(key, p); }
+    const rows = await p;
+    buf = rowBuffer.get(key) || [];
+    buf.push(...rows);
+    rowBuffer.set(key, buf);
+  }
+  const row = buf.shift() || null;
+  return row;
 }
 
 // Kept only for fetchSwapQuestion (needs a small set to exclude one id)
@@ -328,6 +388,7 @@ async function markQuestionUsed(row, table) {
 // Reset used=false for a single table
 async function resetTable(table) {
   for (const k of [...countCache.keys()]) if (k.startsWith(table + '|')) countCache.delete(k);
+  for (const k of [...rowBuffer.keys()]) if (k.startsWith(table + '|')) rowBuffer.delete(k);
   const res = await fetch(
     `${SUPABASE_URL}/rest/v1/${table}?used=not.is.null`,
     {
@@ -360,14 +421,14 @@ export async function fetchQuestion(category, points) {
   const tablesToTry = ownerTable ? [ownerTable] : ALL_TABLES;
 
   for (const table of tablesToTry) {
-    let row = await fetchOneRandom(table, category, points);
+    let row = await fetchBuffered(table, category, points);
 
     if (!row) {
       // Could be exhausted or absent — only reset if the table owns this category
       const hasIt = ownerTable ? true : await tableHasCategory(table, category, points);
       if (hasIt) {
         await resetTable(table);
-        row = await fetchOneRandom(table, category, points);
+        row = await fetchBuffered(table, category, points);
       } else {
         continue;
       }
