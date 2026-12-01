@@ -70,3 +70,7 @@ Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab
 - Rewritten to 180 unique questions (60/60/60): kept the solid old questions, added verified insect facts (anatomy, life cycle, orders, bees/ants, disease vectors, Quran mentions, records, scientific names).
 - This table's question column is `questions` (not `question`) and `used` is a boolean; `apply(..., qcol='questions', extra=lambda q,o:{'used':False,'image_url':None})`.
 Backup: `../backups/insects_before_rewrite.json`. Files prefixed `round9_`.
+
+## Round 12: فلسطين
+- Rebuilt to 60/60/60: kept the old questions that pass the validator, removed wrong or ambiguous ones (e.g. "highest peak = Mount Gerizim", "Dome of the Rock stands on the Mount of Olives"), cut the repetitive "city X is in which country?" items to three, and added new verified questions (dates, institutions, places, culture, sport). The kept old questions were not all individually fact-checked.
+- Backup of the old rows: `tools/question-qa/backups/arab_countries_before_rewrite.json` (already in the repo).
