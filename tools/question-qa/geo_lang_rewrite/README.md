@@ -57,3 +57,9 @@ Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab
 - The old per-artist trivia that was kept (album years, arrangers, etc.) was not individually fact-checked.
 - Not changed: `حمو بيكا` (only ~38 valid unique questions exist, not enough to rebuild reliably), and the media-based categories in the `Fanan` table (`خمن الأغنية` audio clips, `فنانون عرب` artist photos), whose answers can't be verified from text.
 - Backups: `tools/question-qa/backups/` is gitignored, so earlier rounds' backups only existed in the working container. This PR force-adds all of them (`git add -f`) so the old rows can be restored.
+
+## Round 9: حشرات (`kids` table)
+- The old category had 360 rows = 180 questions each stored twice (every question duplicated), 124 rows rule-violating, and many odd/incorrect items.
+- Rewritten to 180 unique questions (60/60/60): kept the solid old questions, added verified insect facts (anatomy, life cycle, orders, bees/ants, disease vectors, Quran mentions, records, scientific names).
+- This table's question column is `questions` (not `question`) and `used` is a boolean; `apply(..., qcol='questions', extra=lambda q,o:{'used':False,'image_url':None})`.
+Backup: `../backups/insects_before_rewrite.json`. Files prefixed `round9_`.
