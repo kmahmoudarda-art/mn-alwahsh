@@ -1,0 +1,141 @@
+1|Mastercard|fin|1
+2|Airbnb|travel|1
+4|Xiaomi|hw|1
+5|Reddit|social|2
+6|Lufthansa|air|2
+7|Tesla|car|1
+8|Pinterest|social|1
+9|Nvidia|hw|2
+10|Rolex|lux|1
+11|Target|retail|2
+12|Shell|other|1
+13|Nintendo|game|1
+14|Puma|sport|1|M
+15|Starbucks|food|1
+16|Snapchat|social|1
+17|Pepsi|food|1
+18|Amazon|retail|1
+19|Nike|sport|1
+20|Twitter/X|social|1
+21|Netflix|media|1
+22|Android|sw|1
+23|Burger King|food|1|M
+24|YouTube|social|1
+25|Ferrari|car|1
+26|WhatsApp|social|1
+27|Instagram|social|1
+28|LEGO|toy|1|M
+29|TikTok|social|1
+30|IKEA|retail|1|M
+31|Microsoft|sw|1
+32|Google|sw|1
+33|Apple|hw|1
+34|Dove|other|2
+36|Skype|sw|2
+37|BMW|car|1
+38|Firefox|sw|2
+39|Visa|fin|1|M
+40|Discord|social|2
+41|Dropbox|sw|2
+42|PayPal|fin|1
+43|Uber|travel|1
+44|LinkedIn|social|1
+46|Hublot|lux|3
+47|Chanel|lux|1
+48|Louis Vuitton|lux|1
+49|Subway|food|1
+50|KFC|food|1|M
+51|Domino's|food|2
+52|Red Bull|food|1
+53|Adobe|sw|2
+54|Steam|game|2
+55|Twitch|media|2
+56|Ford|car|1|M
+57|Toyota|car|1
+61|Evernote|sw|3
+64|Cisco|hw|3
+65|Beats|hw|2
+66|Baskin-Robbins|food|3
+67|Quiksilver|sport|3
+68|Alibaba|retail|2
+69|Swarovski|lux|3
+70|Logitech|hw|2
+71|Duolingo|sw|2
+72|Shopify|sw|3
+73|Strava|sw|3
+74|Slack|sw|2
+76|Figma|sw|3
+77|Canva|sw|2|C
+78|Zoom|sw|2
+79|Asana|sw|3
+80|Trello|sw|3
+81|Bitly|sw|3
+82|Coursera|sw|3
+83|Grammarly|sw|3
+84|Mailchimp|sw|3
+85|Salesforce|sw|3
+86|Splunk|sw|3
+87|Atlassian|sw|3
+88|Vanguard|fin|3
+89|Goldman Sachs|fin|3
+90|Oakley|sport|3
+91|Arc'teryx|sport|3
+92|Lululemon|sport|3
+93|Harley-Davidson|car|2|M
+94|Nespresso|food|2
+95|Sennheiser|hw|3
+96|Athleta|sport|3
+97|GoPro|hw|2
+98|Parrot|hw|3
+99|Garmin|hw|3
+100|Fitbit|hw|2
+101|Waze|sw|2
+102|Wise|fin|3
+103|Revolut|fin|3
+104|Klarna|fin|3
+105|Robinhood|fin|3
+106|Coinbase|fin|3
+107|MetaMask|fin|3
+108|OpenSea|fin|3
+109|Docker|sw|3
+110|GitHub|sw|2
+111|Stack Overflow|sw|3
+112|VLC|sw|2|W
+113|WinRAR|sw|3
+114|LastPass|sw|3
+115|NordVPN|sw|3
+117|Squarespace|sw|3
+118|WordPress|sw|2
+119|Unity|game|3
+120|Unreal Engine|game|3
+124|Java|sw|3
+125|Goodwill|other|3
+126|Bridgestone|car|3
+127|Traveloka|travel|3
+128|Safeway|retail|3|W
+129|Stripe|fin|3
+130|Zillow|other|3
+131|Buc-ee's|retail|3
+133|Rakuten|retail|3
+134|Picasa|sw|3
+135|Basecamp|sw|3
+136|Wild Rift|game|2
+143|Aston Martin|car|2
+144|GIMP|sw|3
+145|The Last of Us|game|2
+146|Toblerone|food|2
+147|Tour de France|sport|3
+154|Skoda|car|2
+155|Red Alert|game|3
+156|Rocket League|game|2
+160|Subaru|car|2
+161|Geely|car|3
+163|NBC|media|2
+165|Magnum|food|3
+167|Roxy|sport|3
+169|Vacheron Constantin|lux|3
+170|Patek Philippe|lux|3
+171|Audemars Piguet|lux|3
+172|Glashütte|lux|3
+174|Tissot|lux|3
+175|Breitling|lux|3

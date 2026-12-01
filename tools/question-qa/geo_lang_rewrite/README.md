@@ -52,6 +52,13 @@ Backup: `../backups/girls_kids_islam_before_rewrite.json`. Files prefixed `round
 - Not touched: عُمان, فلسطين, سوريا, لبنان (Arab countries), حشرات (kids table, different schema, 360 rows), and the sports/films/series/music/TV groups.
 Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab_countries_before_rewrite.json`, `../backups/sephora_before_rewrite.json`. Files prefixed `round8_`.
 
+## Round 11: Logos and براندات become image questions
+- **Logos** (`logoo` table, 175 rows before): audited every image. Dropped 34 unusable ones (obscure/generic art, wordmark-only logos such as Dell/Intel/Vaio/LG, a broken image, a tobacco brand, duplicates). Cleaned baked-in checkerboard backgrounds and black corners, cropped to the logo, and **blacked out any visible brand name** (Puma, Burger King, LEGO, IKEA, Visa, Ford, KFC, Harley-Davidson, Aston Martin, VLC/Safeway watermarks). Wrong multiple-choice options (e.g. "Swinging Wings", "Saul Foods") replaced with real brands from the same industry. 141 questions, 47/47/47. New images are in bucket `logoo/v2/`; the old images are untouched.
+- **براندات** moved from text questions in `Sin-Jim1` to image questions in `logoo` (the app uses the first table that owns a category, so the text rows had to go). 155 brands, 52/52/51, images from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0), picked only when the glyph contains no brand name, rendered in the brand colour. Bucket `brands/`.
+- Brand logos are still trademarks of their owners even though the icon files are CC0.
+- Counts are below 180 because there are not enough free, name-free images.
+- Backups (force-added): `logoo_before_rewrite.json`, `brands_text_before_images.json`.
+
 ## Round 10: music (أغاني, أم كلثوم, عبد الحليم, عمرو دياب, تامر حسني, لمن الاغنية, من غنى ؟)
 - Rebuilt to 60/60/60 from: song→singer / lyric-opening→singer tables, artist fact questions (nicknames, birthplace, films, composers, lyricists, spouses), plus the old questions that pass the validator (duplicates removed).
 - The old per-artist trivia that was kept (album years, arrangers, etc.) was not individually fact-checked.
