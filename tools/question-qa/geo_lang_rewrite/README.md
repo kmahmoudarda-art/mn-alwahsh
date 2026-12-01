@@ -51,3 +51,9 @@ Backup: `../backups/girls_kids_islam_before_rewrite.json`. Files prefixed `round
 - الإمارات, دبي, الأردن, السعودية, الكويت: new verified fact questions placed first; remaining slots filled with the old questions that pass the validator (max 6 per repeated answer). The old filler questions were **not** individually fact-checked.
 - Not touched: عُمان, فلسطين, سوريا, لبنان (Arab countries), حشرات (kids table, different schema, 360 rows), and the sports/films/series/music/TV groups.
 Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab_countries_before_rewrite.json`, `../backups/sephora_before_rewrite.json`. Files prefixed `round8_`.
+
+## Round 9: حشرات (`kids` table)
+- The old category had 360 rows = 180 questions each stored twice (every question duplicated), 124 rows rule-violating, and many odd/incorrect items.
+- Rewritten to 180 unique questions (60/60/60): kept the solid old questions, added verified insect facts (anatomy, life cycle, orders, bees/ants, disease vectors, Quran mentions, records, scientific names).
+- This table's question column is `questions` (not `question`) and `used` is a boolean; `apply(..., qcol='questions', extra=lambda q,o:{'used':False,'image_url':None})`.
+Backup: `../backups/insects_before_rewrite.json`. Files prefixed `round9_`.
