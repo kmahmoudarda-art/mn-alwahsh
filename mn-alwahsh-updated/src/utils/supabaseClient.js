@@ -4,6 +4,8 @@ const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL || 'https://cqqeyvhofbnvj
 const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNxcWV5dmhvZmJudmplbW9paGNhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY5MDg5ODIsImV4cCI6MjA5MjQ4NDk4Mn0.y_1B1Gy8EIEFpVrJu9TKX1fPSBfR1jFVrcgO1PA1-hs';
 export { SUPABASE_URL, SUPABASE_ANON_KEY };
 
+const countCache = new Map(); // "table|category|points" → { total, usedFilter }
+
 const TABLE_MAIN = 'Sin-Jim1';
 const TABLE_FLAGS = 'Flags';
 const TABLE_FANAN = 'Fanan';
@@ -241,9 +243,21 @@ async function fetchOneRandom(table, category, points) {
     return unused[Math.floor(Math.random() * unused.length)];
   }
 
-  // All other tables: resolve the correct used filter, then count + fetch 1 row at random offset
+  // All other tables: resolve the correct used filter, then count + fetch 1 row at random offset.
+  // The count is remembered per table/category/points: it only shrinks as rows get used, so a
+  // remembered count is a safe upper bound for the random offset. If the offset lands past the
+  // end (empty result) we recount once. This removes one network round trip from most questions.
   const idFilter = reportedIdFilter(table);
+  const cacheKey = `${table}|${category}|${intPoints}`;
+  const cached = countCache.get(cacheKey);
+  if (cached && cached.total > 0) {
+    const off = Math.floor(Math.random() * cached.total);
+    const row = await fetchRowAt(table, encodedCategory, intPoints, cached.usedFilter, idFilter, off);
+    if (row) { cached.total = Math.max(1, cached.total - 1); return row; }
+    countCache.delete(cacheKey);
+  }
   const { total, usedFilter } = await getRowCount(table, category, points, idFilter);
+  if (total > 0) countCache.set(cacheKey, { total: total - 1, usedFilter });
 
   if (total === 0) {
     // Check if category is truly absent or just exhausted
@@ -257,7 +271,10 @@ async function fetchOneRandom(table, category, points) {
     return null; // exhausted — caller handles reset
   }
 
-  const offset = Math.floor(Math.random() * total);
+  return fetchRowAt(table, encodedCategory, intPoints, usedFilter, idFilter, Math.floor(Math.random() * total));
+}
+
+async function fetchRowAt(table, encodedCategory, intPoints, usedFilter, idFilter, offset) {
   const rowUrl = `${SUPABASE_URL}/rest/v1/${table}?select=*&points=eq.${intPoints}&category=eq.${encodedCategory}${usedFilter}${idFilter}&limit=1&offset=${offset}`;
   const res = await fetch(rowUrl, { cache: 'no-store', headers: { ...BASE_HEADERS, 'Cache-Control': 'no-cache' } });
   if (!res.ok) return null;
@@ -310,6 +327,7 @@ async function markQuestionUsed(row, table) {
 
 // Reset used=false for a single table
 async function resetTable(table) {
+  for (const k of [...countCache.keys()]) if (k.startsWith(table + '|')) countCache.delete(k);
   const res = await fetch(
     `${SUPABASE_URL}/rest/v1/${table}?used=not.is.null`,
     {
