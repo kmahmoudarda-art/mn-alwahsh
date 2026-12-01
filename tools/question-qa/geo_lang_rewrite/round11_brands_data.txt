@@ -1,0 +1,155 @@
+audi|Audi|car|1
+chevrolet|Chevrolet|car|1
+honda|Honda|car|1
+hyundai|Hyundai|car|1
+lamborghini|Lamborghini|car|1
+mazda|Mazda|car|1
+mitsubishi|Mitsubishi|car|1
+renault|Renault|car|1
+adidas|Adidas|sport|1
+jordan|Air Jordan|sport|1
+reebok|Reebok|sport|1
+underarmour|Under Armour|sport|1
+huawei|Huawei|hw|1
+motorola|Motorola|hw|1
+linux|Linux|sw|1
+googlechrome|Google Chrome|sw|1
+safari|Safari|sw|1
+gmail|Gmail|sw|1
+wikipedia|Wikipedia|sw|1
+facebook|Facebook|social|1
+messenger|Messenger|social|1
+telegram|Telegram|social|1
+tinder|Tinder|social|1
+shazam|Shazam|media|1
+playstation|PlayStation|game|1
+roblox|Roblox|game|1
+mcdonalds|McDonald's|food|1
+qatarairways|Qatar Airways|air|1
+tripadvisor|Tripadvisor|air|1
+carrefour|Carrefour|retail|1
+bentley|Bentley|car|2
+bugatti|Bugatti|car|2
+cadillac|Cadillac|car|2
+citroen|Citroën|car|2
+maserati|Maserati|car|2
+opel|Opel|car|2
+rollsroyce|Rolls-Royce|car|2
+suzuki|Suzuki|car|2
+acura|Acura|car|2
+newbalance|New Balance|sport|2
+nba|NBA|sport|2
+premierleague|Premier League|sport|2
+razer|Razer|hw|2
+oneplus|OnePlus|hw|2
+bosch|Bosch|hw|2
+ubuntu|Ubuntu|sw|2
+python|Python|sw|2
+opera|Opera|sw|2
+brave|Brave|sw|2
+duckduckgo|DuckDuckGo|sw|2
+notion|Notion|sw|2
+html5|HTML5|sw|2
+blender|Blender|sw|2
+bitcoin|Bitcoin|fin|2
+ethereum|Ethereum|fin|2
+dogecoin|Dogecoin|fin|2
+binance|Binance|fin|2
+hsbc|HSBC|fin|2
+westernunion|Western Union|fin|2
+signal|Signal|social|2
+threads|Threads|social|2
+tumblr|Tumblr|social|2
+quora|Quora|social|2
+viber|Viber|social|2
+wechat|WeChat|social|2
+vimeo|Vimeo|social|2
+soundcloud|SoundCloud|media|2
+applemusic|Apple Music|media|2
+deezer|Deezer|media|2
+crunchyroll|Crunchyroll|media|2
+paramountplus|Paramount+|media|2
+riotgames|Riot Games|game|2
+ubisoft|Ubisoft|game|2
+sega|Sega|game|2
+tacobell|Taco Bell|food|2
+deliveroo|Deliveroo|food|2
+doordash|DoorDash|food|2
+airfrance|Air France|air|2
+britishairways|British Airways|air|2
+ryanair|Ryanair|air|2
+singaporeairlines|Singapore Airlines|air|2
+turkishairlines|Turkish Airlines|air|2
+unilever|Unilever|retail|2
+hermes|Hermès|retail|2
+infiniti|Infiniti|car|3
+polestar|Polestar|car|3
+seat|SEAT|car|3
+smart|Smart|car|3
+tata|Tata|car|3
+mlb|MLB|sport|3
+alienware|Alienware|hw|3
+corsair|Corsair|hw|3
+msi|MSI|hw|3
+seagate|Seagate|hw|3
+tplink|TP-Link|hw|3
+ubiquiti|Ubiquiti|hw|3
+apache|Apache|sw|3
+angular|Angular|sw|3
+archlinux|Arch Linux|sw|3
+debian|Debian|sw|3
+fedora|Fedora|sw|3
+opensuse|openSUSE|sw|3
+redhat|Red Hat|sw|3
+react|React|sw|3
+rust|Rust|sw|3
+swift|Swift|sw|3
+kotlin|Kotlin|sw|3
+laravel|Laravel|sw|3
+kubernetes|Kubernetes|sw|3
+jenkins|Jenkins|sw|3
+gitlab|GitLab|sw|3
+bitbucket|Bitbucket|sw|3
+grafana|Grafana|sw|3
+postgresql|PostgreSQL|sw|3
+mongodb|MongoDB|sw|3
+nginx|NGINX|sw|3
+supabase|Supabase|sw|3
+vercel|Vercel|sw|3
+netlify|Netlify|sw|3
+firebase|Firebase|sw|3
+cloudflare|Cloudflare|sw|3
+digitalocean|DigitalOcean|sw|3
+flask|Flask|sw|3
+vuedotjs|Vue.js|sw|3
+godotengine|Godot|sw|3
+krita|Krita|sw|3
+inkscape|Inkscape|sw|3
+kodi|Kodi|sw|3
+obsidian|Obsidian|sw|3
+jira|Jira|sw|3
+bitwarden|Bitwarden|sw|3
+1password|1Password|sw|3
+protonmail|Proton Mail|sw|3
+vivaldi|Vivaldi|sw|3
+torproject|Tor|sw|3
+quicktime|QuickTime|sw|3
+webex|Webex|sw|3
+tether|Tether|fin|3
+litecoin|Litecoin|fin|3
+barclays|Barclays|fin|3
+fortinet|Fortinet|sw|3
+mastodon|Mastodon|social|3
+bluesky|Bluesky|social|3
+flickr|Flickr|social|3
+dribbble|Dribbble|social|3
+kick|Kick|social|3
+bilibili|Bilibili|social|3
+goodreads|Goodreads|social|3
+letterboxd|Letterboxd|social|3
+tidal|Tidal|media|3
+pandora|Pandora|media|3
+audible|Audible|media|3
+expedia|Expedia|air|3
+gojek|Gojek|food|3
+instacart|Instacart|retail|3
