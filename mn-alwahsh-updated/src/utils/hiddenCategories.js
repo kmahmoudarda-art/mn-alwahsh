@@ -29,9 +29,7 @@ export const HIDDEN_CATEGORIES = [
   // Sports — real player photos / club badges (trademarked)
   'football logo', 'football Logo', 'Football Logo', 'FOOTBALL LOGO',
 
-  // Music — real artist photos (generic "Arab artists" bucket only —
-  // specific named singers were unhidden on request)
-  'فنانون عرب',
+  // Music — 'فنانون عرب' (real artist photos) unhidden on request.
 
   // Fashion / lifestyle brands — Guess Fashion stays hidden, rest unhidden on request
   'guess fashion', 'Guess Fashion', 'GUESS FASHION', 'Guess fashion',
@@ -40,8 +38,7 @@ export const HIDDEN_CATEGORIES = [
   'ديزني', 'Disney', 'بيبي شارك', 'Baby Shark', 'سبونج بوب', 'SpongeBob',
   'رسوم متحركة', 'كرتون',
 
-  // Brand/logo guessing — literally trademarked logos
-  'براندات', 'Logos',
+  // Brand/logo guessing ('براندات', 'Logos') unhidden on request.
 ];
 
 export function isHiddenCategory(name) {
