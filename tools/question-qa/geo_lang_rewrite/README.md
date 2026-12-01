@@ -58,3 +58,15 @@ Backups: `../backups/animals_food_ramadan_before_rewrite.json`, `../backups/arab
 - Brand logos are still trademarks of their owners even though the icon files are CC0.
 - Counts are below 180 because there are not enough free, name-free images.
 - Backups (force-added): `logoo_before_rewrite.json`, `brands_text_before_images.json`.
+
+## Round 10: music (أغاني, أم كلثوم, عبد الحليم, عمرو دياب, تامر حسني, لمن الاغنية, من غنى ؟)
+- Rebuilt to 60/60/60 from: song→singer / lyric-opening→singer tables, artist fact questions (nicknames, birthplace, films, composers, lyricists, spouses), plus the old questions that pass the validator (duplicates removed).
+- The old per-artist trivia that was kept (album years, arrangers, etc.) was not individually fact-checked.
+- Not changed: `حمو بيكا` (only ~38 valid unique questions exist, not enough to rebuild reliably), and the media-based categories in the `Fanan` table (`خمن الأغنية` audio clips, `فنانون عرب` artist photos), whose answers can't be verified from text.
+- Backups: `tools/question-qa/backups/` is gitignored, so earlier rounds' backups only existed in the working container. This PR force-adds all of them (`git add -f`) so the old rows can be restored.
+
+## Round 9: حشرات (`kids` table)
+- The old category had 360 rows = 180 questions each stored twice (every question duplicated), 124 rows rule-violating, and many odd/incorrect items.
+- Rewritten to 180 unique questions (60/60/60): kept the solid old questions, added verified insect facts (anatomy, life cycle, orders, bees/ants, disease vectors, Quran mentions, records, scientific names).
+- This table's question column is `questions` (not `question`) and `used` is a boolean; `apply(..., qcol='questions', extra=lambda q,o:{'used':False,'image_url':None})`.
+Backup: `../backups/insects_before_rewrite.json`. Files prefixed `round9_`.
