@@ -315,7 +315,9 @@ export default function SoloGame() {
         const k = qKey(q);
         if (!validQuestion(q) || seen.current.has(k) || (strict && hist.has(k))) continue;
         if (q.itunes_id && songFails.current >= 2) continue; // clips keep failing: serve other questions
-        if (q.image_url) await Promise.race([fetchAndCacheImage(q.image_url), new Promise(r => setTimeout(r, 2500))]);
+        if (q.source_table === 'Fanan' && q.image_url) continue; // never show photos of real artists
+        // Wait only briefly for the picture: a slow image host must not stall the next question.
+        if (q.image_url) await Promise.race([fetchAndCacheImage(q.image_url), new Promise(r => setTimeout(r, 1200))]);
         return { q, cat };
       }
     }

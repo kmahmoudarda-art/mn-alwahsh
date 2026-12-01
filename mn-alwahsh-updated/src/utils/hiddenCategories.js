@@ -29,7 +29,9 @@ export const HIDDEN_CATEGORIES = [
   // Sports — real player photos / club badges (trademarked)
   'football logo', 'football Logo', 'Football Logo', 'FOOTBALL LOGO',
 
-  // Music — 'فنانون عرب' (real artist photos) unhidden on request.
+  // Music — 'فنانون عرب' is 100% photos of real artists (every question needs the
+  // photo), so the whole category is hidden. 'خمن الأغنية' (audio only) stays.
+  'فنانون عرب', 'مشاهير عرب',
 
   // Fashion / lifestyle brands — Guess Fashion stays hidden, rest unhidden on request
   'guess fashion', 'Guess Fashion', 'GUESS FASHION', 'Guess fashion',
