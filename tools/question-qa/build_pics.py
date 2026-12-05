@@ -1,7 +1,7 @@
 """Build a picture-quiz category from a list file, using free images from Wikimedia Commons.
 
 usage (from tools/question-qa):
-  python3 build_pics.py landmarks|paintings [--insert]
+  python3 build_pics.py landmarks|paintings|cs [--insert]
 
 Reads pics/landmarks_list.txt or pics/paintings_list.txt (sections ## EASY / ## MEDIUM / ## HARD,
 lines: EnglishWikipediaTitle|arabic name|group|country-or-artist-in-arabic).
@@ -14,7 +14,8 @@ import sys,re,json,time,random,urllib.parse,urllib.request
 exec(open('validate.py').read()); exec(open('replace.py').read())
 KIND=sys.argv[1]; INSERT='--insert' in sys.argv
 CFG={'landmarks':dict(file='pics/landmarks_list.txt',cat='معالم العالم',q_name='ما اسم هذا المعلم؟',q_alt='في أي دولة يقع هذا المعلم؟'),
-     'paintings':dict(file='pics/paintings_list.txt',cat='لوحات مشهورة',q_name='ما اسم هذه اللوحة؟',q_alt='من رسم هذه اللوحة؟')}[KIND]
+     'paintings':dict(file='pics/paintings_list.txt',cat='لوحات مشهورة',q_name='ما اسم هذه اللوحة؟',q_alt='من رسم هذه اللوحة؟'),
+     'cs':dict(file='pics/cs_list.txt',cat='علوم الحاسوب',q_name='ما اسم هذه القطعة أو الجهاز؟',q_alt='ما اسم هذه القطعة أو الجهاز؟')}[KIND]
 for a_ in sys.argv:
     if a_.startswith('--list='): CFG['file']=a_[7:]
 PER_TIER=int(next((a_[6:] for a_ in sys.argv if a_.startswith('--per=')),60)); UA={'User-Agent':'mnalwahsh-quiz-tools/1.0 (admin; image build)'}
