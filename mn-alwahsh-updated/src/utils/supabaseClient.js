@@ -85,8 +85,17 @@ async function fetchAllRows(table, select = 'category') {
   let from = 0;
   while (true) {
     const url = `${SUPABASE_URL}/rest/v1/${table}?select=${select}&offset=${from}&limit=${batchSize}`;
-    const res = await fetch(url, { cache: 'no-store', headers: { ...BASE_HEADERS, 'Cache-Control': 'no-cache', Pragma: 'no-cache' } });
-    if (!res.ok) break;
+    // Retry a failed page instead of silently returning a truncated list (that
+    // made categories vanish from the picker); throw if it still fails.
+    let res = null;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        res = await fetch(url, { cache: 'no-store', headers: { ...BASE_HEADERS, 'Cache-Control': 'no-cache', Pragma: 'no-cache' } });
+        if (res.ok) break;
+      } catch { res = null; }
+      await new Promise(r => setTimeout(r, 400 * (attempt + 1)));
+    }
+    if (!res || !res.ok) throw new Error(`تعذّر تحميل الفئات (${table})`);
     const data = await res.json();
     if (!data || data.length === 0) break;
     allRows = [...allRows, ...data];
