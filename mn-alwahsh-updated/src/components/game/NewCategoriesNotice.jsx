@@ -4,7 +4,8 @@ import { motion } from 'framer-motion';
 
 // One-time announcement of new free categories. It is marked as seen the moment it is shown
 // (not when it is dismissed), so a given device never sees it a second time.
-const SEEN_KEY = 'mn_notice_new_cats_v1';
+// NOTE: must start with `mn_alwahsh_v3_` — supabaseClient.js wipes every other localStorage key on startup.
+const SEEN_KEY = 'mn_alwahsh_v3_notice_new_cats';
 const NEW_CATS = [
   ['🐍', 'برمجة بايثون'],
   ['🏰', 'التاريخ العربي والأندلس'],
