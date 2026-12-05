@@ -14,7 +14,7 @@ function read() {
 function write(cats) {
   try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), cats, map: getCategoryTableEntries() })); } catch { /* storage full */ }
 }
-async function refresh() {
+export async function refresh() {
   const cats = await fetchCategories(); // also rebuilds the category → table map
   if (cats.length) write(cats);
   return cats;

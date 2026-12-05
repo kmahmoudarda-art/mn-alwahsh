@@ -1,0 +1,67 @@
+## EASY
+Computer mouse|الفأرة|input|الفأرة
+Computer keyboard|لوحة المفاتيح|input|لوحة المفاتيح
+Computer monitor|الشاشة|output|الشاشة
+Laptop|اللابتوب|device|اللابتوب
+Printer (computing)|الطابعة|output|الطابعة
+USB flash drive|فلاش ميموري|storage|فلاش ميموري
+Headphones|سماعات الرأس|audio|سماعات الرأس
+Webcam|كاميرا الويب|input|كاميرا الويب
+Wireless router|الراوتر|network|الراوتر
+Computer speakers|مكبر الصوت|audio|مكبر الصوت
+Microphone|الميكروفون|audio|الميكروفون
+Tablet computer|الجهاز اللوحي|device|الجهاز اللوحي
+Smartphone|الهاتف الذكي|device|الهاتف الذكي
+Hard disk drive|القرص الصلب|storage|القرص الصلب
+Compact disc|القرص المدمج|storage|القرص المدمج
+Desktop computer|الحاسوب المكتبي|device|الحاسوب المكتبي
+Image scanner|الماسح الضوئي|input|الماسح الضوئي
+Gamepad|يد التحكم|input|يد التحكم
+Joystick|عصا التحكم|input|عصا التحكم
+Touchpad|لوحة اللمس|input|لوحة اللمس
+## MEDIUM
+Motherboard|اللوحة الأم|internal|اللوحة الأم
+Random-access memory|ذاكرة الرام|internal|ذاكرة الرام
+Central processing unit|المعالج|internal|المعالج
+Video card|كرت الشاشة|internal|كرت الشاشة
+Solid-state drive|قرص SSD|storage|قرص SSD
+Power supply unit (computer)|مزود الطاقة|internal|مزود الطاقة
+Network switch|السويتش|network|السويتش
+Registered jack|منفذ الشبكة|network|منفذ الشبكة
+HDMI|كابل HDMI|cable|كابل HDMI
+Serial ATA|كابل SATA|cable|كابل SATA
+Computer fan|مروحة التبريد|internal|مروحة التبريد
+Heat sink|المشتت الحراري|internal|المشتت الحراري
+Floppy disk|القرص المرن|storage|القرص المرن
+Optical disc drive|مشغل الأقراص|storage|مشغل الأقراص
+Projector|جهاز العرض|output|جهاز العرض
+Modem|المودم|network|المودم
+Sound card|كرت الصوت|internal|كرت الصوت
+PCI Express|منفذ PCIe|internal|منفذ PCIe
+Computer case|صندوق الحاسوب|internal|صندوق الحاسوب
+Network interface controller|كرت الشبكة|network|كرت الشبكة
+USB hub|موزع USB|cable|موزع USB
+## HARD
+Punched card|البطاقة المثقبة|history|البطاقة المثقبة
+Magnetic tape|الشريط المغناطيسي|history|الشريط المغناطيسي
+Vacuum tube|الصمام المفرغ|history|الصمام المفرغ
+Abacus|المعداد|history|المعداد
+ENIAC|إينياك|history|إينياك
+Raspberry Pi|راسبيري باي|board|راسبيري باي
+Arduino|أردوينو|board|أردوينو
+Optical fiber|الألياف الضوئية|network|الألياف الضوئية
+Cray-1|كراي-1|history|كراي-1
+IBM Personal Computer|حاسوب آي بي إم|history|حاسوب آي بي إم
+Slide rule|المسطرة الحاسبة|history|المسطرة الحاسبة
+Difference engine|آلة الفروق|history|آلة الفروق
+Transistor|الترانزستور|chip|الترانزستور
+Integrated circuit|الدارة المتكاملة|chip|الدارة المتكاملة
+19-inch rack|حامل الخوادم|network|حامل الخوادم
+Data center|مركز البيانات|network|مركز البيانات
+Capacitor|المكثف|chip|المكثف
+Magnetic-core memory|ذاكرة القلب المغناطيسي|history|ذاكرة القلب المغناطيسي
+Antikythera mechanism|آلية أنتيكيثيرا|history|آلية أنتيكيثيرا
+Commodore 64|كومودور 64|history|كومودور 64
+Altair 8800|ألتير 8800|history|ألتير 8800
+Colossus computer|كولوسس|history|كولوسس
+Curta|حاسبة كورتا|history|حاسبة كورتا

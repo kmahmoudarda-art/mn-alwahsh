@@ -85,8 +85,17 @@ async function fetchAllRows(table, select = 'category') {
   let from = 0;
   while (true) {
     const url = `${SUPABASE_URL}/rest/v1/${table}?select=${select}&offset=${from}&limit=${batchSize}`;
-    const res = await fetch(url, { cache: 'no-store', headers: { ...BASE_HEADERS, 'Cache-Control': 'no-cache', Pragma: 'no-cache' } });
-    if (!res.ok) break;
+    // Retry a failed page instead of silently returning a truncated list (that
+    // made categories vanish from the picker); throw if it still fails.
+    let res = null;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        res = await fetch(url, { cache: 'no-store', headers: { ...BASE_HEADERS, 'Cache-Control': 'no-cache', Pragma: 'no-cache' } });
+        if (res.ok) break;
+      } catch { res = null; }
+      await new Promise(r => setTimeout(r, 400 * (attempt + 1)));
+    }
+    if (!res || !res.ok) throw new Error(`تعذّر تحميل الفئات (${table})`);
     const data = await res.json();
     if (!data || data.length === 0) break;
     allRows = [...allRows, ...data];
@@ -98,6 +107,11 @@ async function fetchAllRows(table, select = 'category') {
 
 // category (lowercase) → owning table — built once at fetchCategories time
 const categoryTableMap = new Map();
+
+// Categories whose questions (text + image ones) live in a later table although an earlier table
+// still holds an older copy of the text rows. The override wins, so image questions can be asked.
+const CATEGORY_TABLE_OVERRIDE = { 'علوم الحاسوب': TABLE_FAM };
+const ownerOf = (key, table) => CATEGORY_TABLE_OVERRIDE[key] || table;
 
 // Fetch distinct categories from ALL tables merged — always fresh, no cache
 export async function fetchCategories() {
@@ -122,7 +136,7 @@ export async function fetchCategories() {
       if (!cat || cat.startsWith('_hidden_')) continue;
       // Map category → first table that owns it (priority order)
       const key = cat.toLowerCase().trim();
-      if (!categoryTableMap.has(key)) categoryTableMap.set(key, table);
+      if (!categoryTableMap.has(key) || CATEGORY_TABLE_OVERRIDE[key]) categoryTableMap.set(key, ownerOf(key, table));
       if (!seen.has(cat)) { seen.add(cat); unique.push(cat); }
     }
   }
@@ -143,7 +157,7 @@ export function getCategoryTable(name) {
 export function seedCategoryTableMap(entries) {
   for (const [name, table] of entries || []) {
     const key = String(name).toLowerCase().trim();
-    if (!categoryTableMap.has(key)) categoryTableMap.set(key, table);
+    if (!categoryTableMap.has(key) || CATEGORY_TABLE_OVERRIDE[key]) categoryTableMap.set(key, ownerOf(key, table));
   }
 }
 export function getCategoryTableEntries() {

@@ -2,7 +2,7 @@ import { displayName } from '../../utils/categoryIcons';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Check, Lock } from 'lucide-react';
-import { fetchCategories } from '../../utils/supabaseClient';
+import { loadCategoriesFast, refresh as refreshCategories } from '../../utils/categoryCache';
 import CATEGORY_ICONS, { getIcon } from '../../utils/categoryIcons';
 import { isPremiumCategory, getPremiumPriceLabel, isTestAccount, ALL_CATEGORIES_PRICE, TRIAL_PRICE_ANDROID } from '../../utils/premiumConfig';
 import { isSignedIn, getCurrentUser } from '../../utils/authClient';
@@ -25,11 +25,11 @@ const CATEGORY_GROUPS = {
   '🌍 جغرافيا وسفر': ['أعلام العالم', 'دول', 'عواصم ودول', 'عملات العالم', 'جغرافيا', 'سياحة و سفر', 'عجائب الدنيا', 'الألغاز الجغرافية'],
   '🕌 دول عربية': ['الإمارات', 'دبي', 'الأردن', 'السعودية', 'الكويت', 'عُمان', 'فلسطين', 'سوريا', 'لبنان'],
   '📖 لغة وأدب': ['لغة عربية', 'شعر عربي', 'أمثال شعبية'],
-  '🔬 علوم واختراعات': ['علوم', 'الفضاء والكواكب', 'جسم الإنسان', 'اختراعات ومخترعون'],
-  '📚 ثقافة ومعلومات': ['معلومات عامة', 'أرقام قياسية', 'حقائق مجنونة', 'عادات غريبة', 'تاريخ', 'فلسفة', 'محاسبة', 'الحضارات القديمة', 'اقتصاد ومال', 'علم السلوك البشري'],
-  '🧠 ألغاز وتحديات': ['IQ', 'رياضيات', 'الغاز محيرة', 'فوازير', 'براندات', 'Logos'],
+  '🔬 علوم واختراعات': ['علوم', 'الفضاء والكواكب', 'جسم الإنسان', 'اختراعات ومخترعون', 'فيزياء'],
+  '📚 ثقافة ومعلومات': ['معلومات عامة', 'أرقام قياسية', 'حقائق مجنونة', 'عادات غريبة', 'تاريخ', 'فلسفة', 'محاسبة', 'الحضارات القديمة', 'اقتصاد ومال', 'علم السلوك البشري', 'التاريخ العربي والأندلس'],
+  '🧠 ألغاز وتحديات': ['IQ', 'رياضيات', 'الغاز محيرة', 'فوازير', 'براندات', 'Logos', 'الجبر'],
   '🔤 إنجليزي': ['English Lang', 'English Questions', 'أسئلة إنجليزية'],
-  '💻 تكنولوجيا وألعاب': ['تكنولوجيا', 'هواتف ذكية', 'سيارات', 'WildRift', 'وايلد ريفت', 'League of Legends'],
+  '💻 تكنولوجيا وألعاب': ['تكنولوجيا', 'علوم الحاسوب', 'برمجة بايثون', 'هواتف ذكية', 'سيارات', 'WildRift', 'وايلد ريفت', 'League of Legends'],
   '👑 بنات وموضة': ['بنات فقط', 'سيفورا', 'Sephora', 'Guess Fashion', 'guess fashion easy', 'Guess Fashion Easy', 'Guess fashion easy', 'GUESS FASHION EASY'],
   '🧒 أطفال': ['kids', 'Kids', 'KIDS', 'kids guess', 'Kids Guess', 'Kids guess', 'KIDS GUESS', 'Kids guess ', 'Kids Guess ', 'kids easy', 'Kids Easy', 'Kids easy', 'KIDS EASY', 'أطفال', 'عالم الأطفال', 'سبيستون', 'رسوم متحركة', 'كرتون', 'من الشخصية ؟'],
   '☪️ ديني': ['إسلامي', 'سيرة نبوية', 'فتوحات إسلامية', 'رمضان'],
@@ -143,10 +143,13 @@ export default function CategoryPicker({ selected, onToggle, onSetSelected, max 
   const load = () => {
     setLoading(true);
     setError(null);
-    fetchCategories()
+    // Instant list from the device cache / shipped snapshot, then the live list
+    // replaces it as soon as it arrives (so new categories still show up).
+    loadCategoriesFast()
       .then(setCategories)
       .catch((e) => setError(e.message))
       .finally(() => setLoading(false));
+    refreshCategories().then((cats) => { if (cats?.length) setCategories(cats); }).catch(() => {});
     loadEntitlements();
   };
 

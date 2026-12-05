@@ -16,7 +16,7 @@ doc='''<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><met
 table{border-collapse:collapse;width:100%%;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
 h1{font-size:22px}small{color:#555}</style></head><body>
 <h1>Image credits</h1>
-<p>Pictures in the landmark and painting categories come from Wikimedia Commons and are used under the licenses shown
+<p>Pictures in the landmark, painting and computer-science categories come from Wikimedia Commons and are used under the licenses shown
 (public domain, CC0, CC BY and CC BY-SA). Each entry links to the original file, author and license terms.</p>
 <table><tr><th>Subject</th><th>Author / source</th><th>License</th><th>Original</th></tr>
 %s</table><p><small>%d images.</small></p></body></html>''' % ('\n'.join(line(c) for c in rows),len(rows))
