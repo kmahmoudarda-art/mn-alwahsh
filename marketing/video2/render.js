@@ -6,7 +6,7 @@ const path = require('path');
   const arg = process.argv.slice(3);
   const FPS = 30, DUR = 25;
   const START = Number(process.env.START_FRAME || 0);
-  const times = arg.length && arg[0] !== 'all' ? arg.map(Number) : Array.from({length: FPS*DUR - START}, (_, i) => (i+START)/FPS);
+  const times = arg.length && arg[0] !== 'all' ? arg.map(Number) : Array.from({length: Math.min(FPS*DUR, Number(process.env.END_FRAME||1e9)) - START}, (_, i) => (i+START)/FPS);
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   await p.goto('file://' + path.resolve(__dirname, 'scene.html'));
