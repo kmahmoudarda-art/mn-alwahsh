@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&display=swap');
+@font-face{font-family:'HelpMe';src:url('../assets/HelpMe.ttf');}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:'Cairo',sans-serif;color:#fff}
+.layer{position:absolute;inset:0;opacity:0}
+.abs{position:absolute;left:0;right:0;text-align:center}
+.t{font-weight:900;text-shadow:0 6px 0 rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.8);-webkit-text-stroke:2px rgba(0,0,0,.55);paint-order:stroke fill}
+.red{color:#ff2a2a}.gold{color:#ffcf3d}.green{color:#35e57a}
+.logo{font-family:'HelpMe',cursive;color:#d40000;text-shadow:0 0 22px #ff1a1a,0 0 60px #a00000,0 8px 0 #300;line-height:.95}
+.pill{display:inline-block;border-radius:80px;padding:18px 54px;font-weight:900}
+#vign{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 35%,rgba(0,0,0,.78) 100%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:50;mix-blend-mode:screen}
+.conf{position:absolute;width:22px;height:34px;border-radius:4px}
+/* split screen */
+.half{position:absolute;top:525px;height:975px;width:520px;border-radius:44px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.7)}
+#hR{right:30px;background:linear-gradient(#b00000,#4a0000);border:6px solid #ff4a4a}
+#hL{left:30px;background:linear-gradient(#1c46d6,#0a1c5c);border:6px solid #5a8bff}
+.av{position:absolute;left:0;right:0;text-align:center;border-radius:50%}
+.bigav{position:absolute;left:80px;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.16);border:6px solid rgba(255,255,255,.5);font-size:220px;line-height:330px;text-align:center}
+.tag{position:absolute;left:0;right:0;text-align:center;font-size:54px;font-weight:900}
+.sub{position:absolute;left:0;right:0;text-align:center;font-size:40px;font-weight:800;opacity:.9}
+.bub{position:absolute;background:#fff;color:#1b1b1b;border-radius:40px;padding:20px 30px;font-weight:900;font-size:50px;line-height:1.4;border:7px solid;text-align:center;box-shadow:0 10px 0 rgba(0,0,0,.35);opacity:0}
+.bub.d{border-color:#e01010}.bub.g{border-color:#2f6bff}
+.bub::after{content:'';position:absolute;bottom:-34px;width:0;height:0;border:22px solid transparent;border-top:28px solid #fff}
+.bub.d::after{right:60px}.bub.g::after{left:60px}
+/* HUD */
+.card{position:absolute;top:250px;width:500px;height:150px;border-radius:34px;box-shadow:0 12px 40px rgba(0,0,0,.6)}
+#cR{right:30px;background:linear-gradient(#d00000,#7a0000);border:5px solid #ff6a6a}
+#cL{left:30px;background:linear-gradient(#2a58f0,#102a8a);border:5px solid #7aa2ff}
+.card .nm{position:absolute;top:10px;right:24px;font-size:34px;font-weight:900}
+.card .sc{position:absolute;top:44px;right:24px;font-size:84px;font-weight:900;line-height:1.2}
+.card .em{position:absolute;top:30px;left:20px;font-size:84px}
+.delta{position:absolute;left:120px;top:42px;font-size:56px;font-weight:900;opacity:0;text-shadow:0 4px 0 rgba(0,0,0,.6)}
+/* chat row */
+.row{position:absolute;top:420px;left:30px;right:30px;display:flex;align-items:center;gap:20px;opacity:0}
+.row.g{flex-direction:row-reverse}
+.row .ava{flex:none;width:124px;height:124px;border-radius:50%;font-size:84px;line-height:116px;text-align:center;border:6px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.5)}
+.row .bub{position:relative;opacity:1;flex:0 1 auto;font-size:52px}
+.row .bub::after{display:none}
+#rD .ava{background:#c40000}#rG .ava{background:#2a58f0}
+#rD .bub{border-color:#e01010}#rG .bub{border-color:#2f6bff}
+.phone{position:absolute;left:240px;top:670px;width:600px;height:880px;border-radius:46px;border:8px solid #ffcf3d;box-shadow:0 0 60px rgba(255,200,60,.45),0 0 0 12px #0b0000,0 30px 80px rgba(0,0,0,.8);overflow:hidden;background:#000}
+.stage{position:absolute;left:0;top:0;width:600px;transform-origin:0 0}
+.stage img{display:block;width:600px;height:auto}
+.ring{position:absolute;border:5px solid #ffcf3d;border-radius:16px;box-shadow:0 0 20px #ffcf3d,inset 0 0 14px #ffcf3d;display:none}
+.pov{position:absolute;left:0;right:0;text-align:center;font-weight:900;opacity:0}
+</style>
+</head>
+<body>
+<div id="vign"></div>
+
+<!-- S1 split screen -->
+<div class="layer" id="s1">
+  <div class="abs logo" id="s1logo" style="top:235px;font-size:118px;line-height:.95">من<br>الوحش</div>
+  <div class="half" id="hR">
+    <div class="bub d" id="b1" style="left:20px;right:20px;top:30px">أنا أعرف كل شي! ما راح تغلبيني! 😎</div>
+    <div class="bigav" id="avD" style="top:330px">👨</div>
+    <div class="tag t" style="top:700px">بابا</div>
+    <div class="sub t" style="top:770px">فريق الوحوش 👹</div>
+  </div>
+  <div class="half" id="hL">
+    <div class="bub g" id="b2" style="left:20px;right:20px;top:30px">أتحداك يا بابا... من الوحش؟ 😏</div>
+    <div class="bigav" id="avG" style="top:330px">👧</div>
+    <div class="tag t" style="top:700px">البنت</div>
+    <div class="sub t" style="top:770px">فريق الأبطال 🛡️</div>
+  </div>
+  <div class="abs" id="vs" style="top:930px;"><span style="display:inline-block;width:150px;height:150px;border-radius:50%;background:#ffcf3d;color:#300;font-size:78px;line-height:150px;font-weight:900;border:8px solid #fff;box-shadow:0 0 40px #ffcf3d;font-family:Cairo">VS</span></div>
+  <div class="abs t gold" id="s1tag" style="top:1530px;font-size:50px">⚔️ تحدّي العيلة!</div>
+</div>
+
+<!-- HUD + phone scenes -->
+<div class="layer" id="hud">
+  <div class="card" id="cR"><div class="nm t">👨 بابا · الوحوش</div><div class="sc t" id="nR">٦٠٠</div><div class="delta red" id="dR">−١٠٠</div><div class="em" id="crR" style="opacity:0">👑</div></div>
+  <div class="card" id="cL"><div class="nm t">👧 البنت · الأبطال</div><div class="sc t" id="nL">٠</div><div class="delta green" id="dL">+٤٠٠</div><div class="em" id="crL" style="opacity:0">👑</div></div>
+  <div class="row" id="rD"><div class="ava">👨</div><div class="bub" id="tD"></div></div>
+  <div class="row g" id="rG"><div class="ava">👧</div><div class="bub" id="tG"></div></div>
+  <div class="phone" id="phone"><div class="stage" id="stage"><img id="phimg" src="../assets/board.png"><div class="ring" id="ringB"></div></div>
+    <div class="pov" id="pTrap" style="top:640px;font-size:130px;color:#ff1d1d;-webkit-text-stroke:4px #fff;paint-order:stroke fill;text-shadow:0 0 40px #f00,0 8px 0 #400">☠️ فخ!</div>
+    <div class="pov" id="pMinus" style="top:150px;font-size:140px;color:#ff3030;-webkit-text-stroke:4px #fff;paint-order:stroke fill;text-shadow:0 8px 0 #400">−١٠٠</div>
+    <div class="pov" id="pSteal" style="top:90px;font-size:110px;color:#ffcf3d;-webkit-text-stroke:4px #300;paint-order:stroke fill;text-shadow:0 8px 0 #300">😈 سرقة!</div>
+    <div class="pov" id="pWin" style="top:520px;line-height:1.15;font-size:84px;color:#ffcf3d;-webkit-text-stroke:4px #300;paint-order:stroke fill;text-shadow:0 8px 0 #300">🏆 البنت<br>هي الوحش!</div>
+  </div>
+</div>
+
+<!-- END -->
+<div class="layer" id="s6">
+  <div class="abs logo" id="s6logo" style="top:230px;font-size:240px">من<br>الوحش</div>
+  <div class="abs t gold" id="s6a" style="top:740px;font-size:78px;white-space:nowrap">أكثر من ١٥٠ ألف سؤال! 🔥</div>
+  <div class="abs t" id="s6b" style="top:880px;font-size:60px">العبوا الحين على:</div>
+  <div class="abs" id="p1" style="top:980px"><span class="pill t" style="background:linear-gradient(#e00000,#900000);font-size:46px;width:880px;white-space:nowrap;padding:22px 20px;border:3px solid #ff6a6a">🍎 آيفون · App Store</span></div>
+  <div class="abs" id="p2" style="top:1115px"><span class="pill t" style="background:linear-gradient(#e00000,#900000);font-size:46px;width:880px;white-space:nowrap;padding:22px 20px;border:3px solid #ff6a6a">🤖 أندرويد · Google Play</span></div>
+  <div class="abs" id="p3" style="top:1250px"><span class="pill t" style="background:linear-gradient(#222,#000);font-size:46px;width:880px;white-space:nowrap;padding:22px 20px;border:3px solid #ff6a6a">🌐 المتصفح · mnalwahsh.com</span></div>
+  <div class="row" id="rE" style="top:1395px;right:60px"><div class="ava" style="background:#c40000">👨</div><div class="bub d" style="border-color:#e01010;font-size:46px">والرابط في أول تعليق! 👇</div></div>
+</div>
+
+<div id="confetti"></div>
+<div id="flash"></div>
+
+<script>
+const clamp=x=>Math.min(1,Math.max(0,x));
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,k)=>a+(b-a)*k;
+const $=id=>document.getElementById(id);
+const AR=n=>String(Math.round(n)).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const T={s1:[0,6.6],s2:[6.6,9.2],s3:[9.2,12.2],s4:[12.2,16.7],s5:[16.7,26.6]};
+
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const COLS=['#ff2a2a','#ffcf3d','#35e57a','#4aa3ff','#fff','#ff7ad9'];
+const confs=[];
+for(let i=0;i<120;i++){confs.push({x:rnd()*1080,v:300+rnd()*700,vx:(rnd()-.5)*500,r:rnd()*720,rv:(rnd()-.5)*900,c:COLS[(rnd()*COLS.length)|0],t0:rnd()*0.4,burst:i%2==0,w:i%3});}
+const BURSTS=[12.6,14.5,16.7];
+const cf=$('confetti');
+confs.forEach(c=>{const d=document.createElement('div');d.className='conf';d.style.background=c.c;cf.appendChild(d);c.el=d;});
+
+function scene(el,t,a,b,fin=.12,fout=.12){
+  let o=0;
+  if(t>=a&&t<b){o=clamp(Math.min(prog(t,a,a+fin),1-prog(t,b-fout,b)));}
+  el.style.opacity=o;el.style.display=o>0?'block':'none';return o>0;
+}
+function popEl(el,t,a,dur=.45,origin='50% 100%',extra=''){
+  const p=prog(t,a,a+dur);
+  el.style.transformOrigin=origin;
+  el.style.opacity=p>0?Math.min(1,p*4):0;
+  el.style.transform=`scale(${.15+.85*eb(p)}) ${extra}`;
+}
+function bounce(el,t,a,b,amp=.07){ // speaking pulse
+  const on=t>=a&&t<=b; el.style.transform=on?`scale(${1+amp*Math.abs(Math.sin((t-a)*13))})`:'scale(1)';
+}
+function slideUp(el,t,a,dur=.5,px=80){const p=eo(prog(t,a,a+dur));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*px}px)`;}
+
+// phone camera keyframes
+function cam(img,t){
+  const A=prog(t,0,1);
+  if(img==='board'){ // trap tile at (350,270)
+    const k=eo(prog(t,6.85,7.5)),z=lerp(1,1.9,k);return [z,lerp(0,-531,k),lerp(0,-201,k)];}
+  if(img==='bonus'){
+    const k=eo(prog(t,9.5,10.1)),z=lerp(1,1.5,k);return [z,lerp(0,-150,k),lerp(0,-707,k)];}
+  const k=prog(t,12.2,16.7);return [1,0,-300*eo(k)];
+}
+const SRC={board:'../assets/board.png',bonus:'../assets/bonus_question.png',score:'../assets/board_scoreboard.png'};
+const imgs={};Object.values(SRC).forEach(s=>{const i=new Image();i.src=s;imgs[s]=i;});
+
+window.renderAt=function(t){
+  // ---------- S1
+  if(scene($('s1'),t,T.s1[0],T.s1[1],.01,.15)){
+    popEl($('s1logo'),t,0,.35);$('s1logo').style.opacity=1;
+    // halves slide in
+    const hp=eo(prog(t,0,.4));
+    $('hR').style.transform=`translateX(${(1-hp)*300}px)`;$('hL').style.transform=`translateX(${-(1-hp)*300}px)`;
+    popEl($('b1'),t,0.3,.4);popEl($('b2'),t,4.3,.4);
+    $('b1').style.opacity=t>=.3?1:0;if(t<.3)$('b1').style.opacity=0;
+    $('b2').style.opacity=t>=4.3?1:0;
+    // b1 dims when girl talks
+    if(t>=4.3)$('b1').style.opacity=.45;
+    bounce($('avD'),t,.3,3.85);bounce($('avG'),t,4.3,6.25);
+    const vp=eb(prog(t,.2,.6));$('vs').style.transform=`scale(${vp})`;
+    $('s1tag').style.opacity=prog(t,1,1.4);
+  }
+  // ---------- HUD (S2-S4)
+  const inHud=scene($('hud'),t,T.s2[0],T.s4[1],.15,.15);
+  if(inHud){
+    let dad=600,girl=0,dDelta=0,gDelta=0;
+    if(t>=7.3){dad=lerp(600,500,eo(prog(t,7.3,7.8)));dDelta=prog(t,7.3,7.4)*(1-prog(t,8.4,8.8));}
+    if(t>=11.2){girl=lerp(0,400,eo(prog(t,11.2,11.8)));gDelta=prog(t,11.2,11.3)*(1-prog(t,11.9,12.2));}
+    if(t>=12.8){girl=lerp(400,1200,eo(prog(t,12.8,14.2)));}
+    $('nR').textContent=AR(dad);$('nL').textContent=AR(girl);
+    $('dR').style.opacity=dDelta;$('dR').style.transform=`translateY(${(1-dDelta)*-20}px)`;
+    $('dL').style.opacity=gDelta;
+    // card pulses
+    $('cR').style.transform=`scale(${1+(t>7.3&&t<7.7?.06*Math.sin(prog(t,7.3,7.7)*Math.PI):0)}) rotate(${t>7.3&&t<7.9?Math.sin(t*60)*2:0}deg)`;
+    const gp=(t>11.2&&t<11.7)||(t>12.8&&t<14.2)?.05*Math.abs(Math.sin(t*10)):0;
+    $('cL').style.transform=`scale(${1+gp})`;
+    $('crL').style.opacity=t>=14.2?1:0;$('crL').style.transform=`rotate(${Math.sin(t*6)*10}deg)`;
+    // phone
+    let which='board',a=T.s2[0];
+    if(t>=T.s3[0]){which='bonus';a=T.s3[0];} if(t>=T.s4[0]){which='score';a=T.s4[0];}
+    const im=$('phimg');if(im.getAttribute('data-w')!==which){im.setAttribute('data-w',which);im.src=SRC[which];}
+    const pp=eo(prog(t,a,a+.35));const side=(which==='bonus')?-1:1;
+    $('phone').style.transform=`translateX(${(1-pp)*side*500}px) scale(${.9+.1*pp})`;
+    const [z,tx,ty]=cam(which,t);
+    $('stage').style.transform=`translate(${tx}px,${ty}px) scale(${z})`;
+    // ring
+    const rg=$('ringB');
+    if(which==='board'){rg.style.display=t>7.0?'block':'none';rg.style.left=(437-69)+'px';rg.style.top=(337-35)+'px';rg.style.width='138px';rg.style.height='70px';rg.style.opacity=.6+.4*Math.sin(t*16);}
+    else if(which==='bonus'){rg.style.display=t>9.9?'block':'none';rg.style.left='20px';rg.style.top=(765-32)+'px';rg.style.width='560px';rg.style.height='64px';rg.style.opacity=.6+.4*Math.sin(t*16);}
+    else rg.style.display='none';
+    // phone overlay words
+    const pT=$('pTrap'),pM=$('pMinus'),pS=$('pSteal'),pW=$('pWin');
+    popEl(pT,t,7.2,.35,'50% 50%','rotate(-8deg)');if(!(t>=7.2&&t<9.0))pT.style.opacity=0;
+    const mp=prog(t,7.3,8.0);pM.style.opacity=(t>=7.3&&t<8.6)?1-prog(t,8.2,8.6):0;pM.style.transform=`translateY(${-eo(mp)*60}px) scale(${.5+.5*eb(prog(t,7.3,7.6))})`;
+    popEl(pS,t,10.0,.35,'50% 50%','rotate(6deg)');if(!(t>=10.0&&t<11.9))pS.style.opacity=0;
+    popEl(pW,t,13.5,.45,'50% 50%','rotate(-5deg)');if(!(t>=13.5&&t<16.5))pW.style.opacity=0;
+    // chat rows
+    const sched=[['D',0,0,0],['G',0,0,0]];
+    const L=[['rD','tD','أنا أعرف كل شي!',0,0],];
+    const lines=[
+      ['rD','tD','فخ؟! لا لا لا! 😱',7.0,9.0,8.61],
+      ['rG','tG','هههه! الحين أسرق السؤال منك!',9.5,11.9,11.58],
+      ['rG','tG','فزت يا بابا! 🏆',12.6,13.9,13.39],
+      ['rD','tD','مرة ثانية! 😤',14.0,16.5,15.56]];
+    ['rD','rG'].forEach(r=>{$(r).style.opacity=0;});
+    lines.forEach(([r,tx,txt,a,b,sp])=>{
+      if(t>=a&&t<b){const e=$(r);$(tx).textContent=txt;
+        const o=eo(prog(t,a,a+.3))*(1-prog(t,b-.2,b));
+        const p=prog(t,a,a+.4);e.style.opacity=o;
+        e.style.transformOrigin=(r==='rD')?'100% 50%':'0% 50%';
+        e.style.transform=`scale(${.2+.8*eb(p)})`;
+        e.querySelector('.ava').style.transform=(t<sp)?`scale(${1+.08*Math.abs(Math.sin((t-a)*13))})`:'scale(1)';}
+    });
+  }
+  // ---------- END
+  if(scene($('s6'),t,T.s5[0],T.s5[1],.12,.05)){
+    const lp=prog(t,16.7,17.05);
+    $('s6logo').style.transform=`scale(${1+(1-eo(lp))*.8})`;
+    $('s6a').style.opacity=0;
+    popEl($('s6a'),t,17.15,.45,'50% 50%');
+    $('s6a').style.transform+=` rotate(${t<18?Math.sin(t*20)*2:0}deg)`;
+    slideUp($('s6b'),t,19.2,.35,30);
+    [['p1',20.2],['p2',21.0],['p3',21.9]].forEach(([id,a])=>{
+      const e=$(id);const p=eb(prog(t,a,a+.4));e.style.opacity=prog(t,a,a+.15);
+      e.style.transform=`scale(${.3+.7*p*(1+(t>a+.5?0.02*Math.sin(t*7):0))})`;});
+    const r=$('rE');const q=prog(t,23.0,23.4);r.style.opacity=q>0?1:0;r.style.transformOrigin='100% 50%';
+    r.style.transform=`scale(${.2+.8*eb(q)})`;
+    r.querySelector('.ava').style.transform=(t>23&&t<25.2)?`scale(${1+.08*Math.abs(Math.sin((t-23)*13))})`:'scale(1)';
+  }
+  // confetti
+  const on=(t>12.6&&t<19.5);
+  cf.style.display=on?'block':'none';
+  confs.forEach(c=>{
+    const b=BURSTS[c.w];const t0=b+c.t0;const dt=t-t0;
+    if(dt<0||dt>2.6){c.el.style.opacity=0;return;}
+    const x=c.x+c.vx*dt;
+    const y=(c.burst?1500:-60)+(c.burst?(-c.v*dt+520*dt*dt):(c.v*dt*0.6+60*dt*dt));
+    c.el.style.opacity=clamp(1-prog(dt,1.9,2.6));
+    c.el.style.transform=`translate(${x}px,${y}px) rotate(${c.r+c.rv*dt}deg)`;
+  });
+  // flashes
+  const fl=[[6.6,.25],[7.2,.5],[9.2,.25],[12.2,.25],[12.6,.3],[16.7,.35]];
+  let fo=0;fl.forEach(([a,s])=>{const d=t-a;if(d>=0&&d<.25)fo=Math.max(fo,s*(1-d/.25));});
+  $('flash').style.opacity=fo;
+  $('vign').style.opacity=.85+Math.sin(t*2)*.1;
+};
+document.fonts.ready.then(()=>{window.READY=true;});
+Promise.all(Object.values(imgs).map(i=>i.decode&&i.decode().catch(()=>{}))).then(()=>{window.IMGS=true;});
+</script>
+</body>
+</html>
