@@ -35,7 +35,7 @@ else:
         assert a[2] <= b[1]-0.05, f"overlap {a} {b}"
     print(ends)
     filt.append("".join(labels)+f"amix=inputs={len(LINES)}:normalize=0:dropout_transition=0,volume=1.9,alimiter=limit=0.95[vo]")
-    filt.append("[vo]asplit=2[vo1][vo2]")
+    filt.append("[vo]apad=whole_dur=43.5,asplit=2[vo1][vo2]")
     filt.append("[0:a][vo1]sidechaincompress=threshold=0.02:ratio=9:attack=15:release=300:makeup=1[duck]")
     filt.append("[duck][vo2]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[out]")
     subprocess.check_call(["ffmpeg","-y","-v","error","-i",os.path.join(HERE,"audio.wav")]+inputs+["-filter_complex",";".join(filt),"-map","[out]","-ar","44100",os.path.join(HERE,"audio_vo.wav")])
