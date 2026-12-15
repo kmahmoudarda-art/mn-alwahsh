@@ -2,7 +2,7 @@
 Cue times match scene.html. Output: audio.wav (44.1 kHz stereo, 30 s)."""
 import numpy as np, wave, sys
 SR = 44100
-DUR = 32.0
+DUR = 34.0
 N = int(SR * DUR)
 L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(11)
