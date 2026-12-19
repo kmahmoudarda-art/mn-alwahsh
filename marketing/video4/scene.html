@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&display=swap');
+@font-face{font-family:'HelpMe';src:url('../assets/HelpMe.ttf');}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:'Cairo',sans-serif;color:#fff}
+.layer{position:absolute;inset:0;opacity:0}
+.abs{position:absolute;left:0;right:0;text-align:center}
+.t{font-weight:900;text-shadow:0 6px 0 rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.8);-webkit-text-stroke:2px rgba(0,0,0,.55);paint-order:stroke fill}
+.red{color:#ff2a2a}.gold{color:#ffcf3d}.green{color:#35e57a}
+.logo{font-family:'HelpMe',cursive;color:#d40000;text-shadow:0 0 22px #ff1a1a,0 0 60px #a00000,0 8px 0 #300;line-height:.95}
+.pill{display:inline-block;border-radius:80px;padding:18px 54px;font-weight:900}
+#vign{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 35%,rgba(0,0,0,.78) 100%);z-index:0}
+#tint{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(255,0,0,.0),rgba(255,0,0,.45));opacity:0}
+#flash{position:absolute;inset:0;background:#ffd23d;opacity:0;z-index:50;mix-blend-mode:screen}
+.conf{position:absolute;width:22px;height:34px;border-radius:4px}
+#qcard{position:absolute;left:80px;width:920px;top:390px;height:400px;border-radius:44px;background:rgba(10,0,0,.72);border:6px solid #ffcf3d;box-shadow:0 0 60px rgba(255,200,40,.35);display:flex;align-items:center;justify-content:center;text-align:center;padding:0 40px;font-weight:900;line-height:1.3}
+.opt{position:absolute;left:100px;width:880px;height:106px;border-radius:60px;background:linear-gradient(#2a0000,#120000);border:4px solid #ff4a4a;font-size:62px;font-weight:900;display:flex;align-items:center;padding:0 36px;gap:26px;opacity:0}
+.opt .lt{width:70px;height:70px;border-radius:50%;background:#ff2a2a;display:flex;align-items:center;justify-content:center;font-size:44px;flex:none}
+.opt .tx{flex:1;text-align:right}
+.ring{position:absolute;left:390px;top:1230px}
+.phone{position:absolute;top:810px;width:390px;height:580px;border-radius:44px;border:6px solid #e01010;box-shadow:0 0 60px rgba(255,0,0,.55),0 0 0 10px #0b0000,0 24px 60px rgba(0,0,0,.8);overflow:hidden;background:#000}
+.phone img{position:absolute;left:0;top:0;width:390px;height:auto}
+</style>
+</head>
+<body>
+<div id="vign"></div><div id="tint"></div>
+
+<!-- HOOK -->
+<div class="layer" id="s1">
+  <div class="abs t gold" style="top:300px;font-size:68px">⚡ تحدّي سريع</div>
+  <div class="abs t" id="h1" style="top:480px;font-size:190px;line-height:1.1">٣ أسئلة..</div>
+  <div class="abs t" id="h2" style="top:760px;font-size:112px;line-height:1.2;white-space:nowrap">كم تجيب <span class="red">صح؟</span> 🔥</div>
+  <div class="abs" id="h3" style="top:1000px;font-size:150px;letter-spacing:30px">
+    <span class="pill t" style="background:#a00;padding:10px 40px;margin:0 6px;border:4px solid #ff6a6a">١</span><span class="pill t" style="background:#a00;padding:10px 40px;margin:0 6px;border:4px solid #ff6a6a">٢</span><span class="pill t" style="background:#600;padding:10px 40px;margin:0 6px;border:4px solid #ff6a6a">☠️</span></div>
+  <div class="abs logo" id="h4" style="top:1330px;font-size:150px">من الوحش</div>
+</div>
+
+<!-- ROUND -->
+<div class="layer" id="rd">
+  <div class="abs t" id="badge" style="top:270px;font-size:60px"></div>
+  <div id="qcard"><span id="qtxt"></span></div>
+  <div class="abs" id="stamp" style="top:610px;font-size:130px;font-weight:900;color:#ff1d1d;text-shadow:0 0 40px #f00,0 8px 0 #400;-webkit-text-stroke:3px #fff;paint-order:stroke fill;display:none;z-index:5">☠️ فخ!</div>
+  <div class="opt" id="o0"><div class="lt">أ</div><div class="tx"></div><span class="mk" style="font-size:56px"></span></div>
+  <div class="opt" id="o1"><div class="lt">ب</div><div class="tx"></div><span class="mk" style="font-size:56px"></span></div>
+  <div class="opt" id="o2"><div class="lt">ج</div><div class="tx"></div><span class="mk" style="font-size:56px"></span></div>
+  <svg class="ring" id="ring" width="300" height="300" viewBox="0 0 300 300">
+    <circle cx="150" cy="150" r="124" fill="rgba(0,0,0,.6)" stroke="rgba(255,255,255,.15)" stroke-width="16"/>
+    <circle id="ringArc" cx="150" cy="150" r="124" fill="none" stroke="#ff2a2a" stroke-width="16" stroke-linecap="round" transform="rotate(-90 150 150)" stroke-dasharray="779" stroke-dashoffset="0"/>
+  </svg>
+  <div class="abs t" id="cn" style="top:1268px;font-size:170px;left:390px;width:300px;right:auto;line-height:1.2">٣</div>
+  <div class="abs t green" id="ans" style="top:1240px;font-size:104px;line-height:1.2;padding:0 30px"></div>
+  <div class="abs t" id="note" style="top:1440px;font-size:52px;padding:0 50px"></div>
+</div>
+
+<!-- BRIDGE -->
+<div class="layer" id="s3">
+  <div class="abs logo" id="b_logo" style="top:250px;font-size:175px">من<br>الوحش</div>
+  <div class="abs t" id="b_a" style="top:700px;font-size:76px">هذي بس عيّنة! 😉</div>
+  <div class="phone" id="ph1" style="left:100px"><img src="../assets/board.png" id="ph1i"></div>
+  <div class="phone" id="ph2" style="left:590px"><img src="../assets/categories.png" id="ph2i"></div>
+  <div class="abs t gold" id="b_b" style="top:1405px;font-size:74px;line-height:1.25;padding:0 30px">في اللعبة أكثر من<br>١٥٠ ألف سؤال! 🔥</div>
+</div>
+
+<!-- END -->
+<div class="layer" id="s6">
+  <div class="abs logo" id="e_logo" style="top:250px;font-size:190px">من<br>الوحش</div>
+  <div class="abs t gold" id="e_a" style="top:660px;font-size:70px">أكثر من ١٥٠ ألف سؤال! 🔥</div>
+  <div class="abs t" id="e_b" style="top:765px;font-size:54px">العبوا الحين على:</div>
+  <div class="abs" id="p1" style="top:850px"><span class="pill t" style="background:linear-gradient(#e00000,#900000);font-size:44px;width:880px;white-space:nowrap;padding:20px;border:3px solid #ff6a6a">🍎 آيفون · App Store</span></div>
+  <div class="abs" id="p2" style="top:980px"><span class="pill t" style="background:linear-gradient(#e00000,#900000);font-size:44px;width:880px;white-space:nowrap;padding:20px;border:3px solid #ff6a6a">🤖 أندرويد · Google Play</span></div>
+  <div class="abs" id="p3" style="top:1110px"><span class="pill t" style="background:linear-gradient(#222,#000);font-size:44px;width:880px;white-space:nowrap;padding:20px;border:3px solid #ff6a6a">🌐 المتصفح · mnalwahsh.com</span></div>
+  <div class="abs t" id="e_c" style="top:1260px;font-size:54px">الرابط في أول تعليق 👇</div>
+  <div class="abs" id="e_d" style="top:1370px"><span class="pill t" style="background:linear-gradient(#ffcf3d,#e09a00);color:#2a0000;-webkit-text-stroke:0;text-shadow:none;font-size:56px;white-space:nowrap;padding:18px 40px;border:4px solid #fff">اكتب نتيجتك بالتعليقات 👇</span></div>
+</div>
+
+<div id="confetti"></div>
+<div id="flash"></div>
+
+<script>
+const clamp=x=>Math.min(1,Math.max(0,x));
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);
+const AR=n=>String(Math.round(n)).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const COLS=['#ff2a2a','#ffcf3d','#35e57a','#4aa3ff','#fff','#ff7ad9'];
+const confs=[];
+for(let i=0;i<70;i++){confs.push({x:rnd()*1080,v:300+rnd()*700,vx:(rnd()-.5)*500,r:rnd()*720,rv:(rnd()-.5)*900,c:COLS[(rnd()*COLS.length)|0],t0:rnd()*0.25});}
+const cf=$('confetti');
+confs.forEach(c=>{const d=document.createElement('div');d.className='conf';d.style.background=c.c;cf.appendChild(d);c.el=d;});
+
+function scene(el,t,a,b,fin=.15,fout=.15){let o=0;if(t>=a&&t<b){o=clamp(Math.min(prog(t,a,a+fin),1-prog(t,b-fout,b)));}el.style.opacity=o;el.style.display=o>0?'block':'none';return o>0;}
+function pop(el,t,a,dur=.4,extra=''){const p=prog(t,a,a+dur);el.style.opacity=p>0?Math.min(1,p*3):0;el.style.transform=`scale(${.2+.8*eb(p)}) ${extra}`;}
+function slideUp(el,t,a,dur=.4,px=60){const p=eo(prog(t,a,a+dur));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*px}px)`;}
+
+// timeline constants (must match lines.json)
+const ROUNDS=[
+ {t0:2.7,tq:2.9,qd:1.82,tc:5.1,tr:7.9,end:10.5,n:'١',q:'ما هي عاصمة تركيا؟',qs:112,opts:['إسطنبول','أنقرة','إزمير'],ans:1,note:'كثيرين يجاوبون إسطنبول 😅',trap:false},
+ {t0:10.5,tq:10.7,qd:3.11,tc:14.3,tr:17.1,end:19.9,n:'٢',q:'ما هو أكبر كوكب<br>في المجموعة الشمسية؟',qs:84,opts:['المشتري','زحل','نبتون'],ans:0,note:'🪐 أكبر من كل الكواكب الثانية',trap:false},
+ {t0:19.9,tq:20.1,qd:3.24,tc:23.8,tr:26.6,end:30.2,n:'٣',q:'من رسم لوحة<br>الموناليزا؟',qs:100,opts:['بيكاسو','مايكل أنجلو','ليوناردو دا فينشي'],ans:2,note:'🎨 اللوحة الأشهر في العالم',trap:true},
+];
+const CD=[0,.96,1.80], CDEND=2.62;
+const T_B=30.2,T_E=36.3,DUR=43.5;
+const DING=[8.0-0.1,17.1+0.1,26.6+0.1]; // reveal times: see ROUNDS.tr
+
+window.renderAt=function(t){
+  // HOOK
+  if(scene($('s1'),t,0,2.7,.01,.12)){
+    pop($('h1'),t,0,.3);$('h1').style.opacity=1;
+    slideUp($('h2'),t,.15,.35,40);$('h2').style.opacity=1;
+    pop($('h3'),t,.7,.4);$('h4').style.opacity=prog(t,1.0,1.4);
+  }
+  // ROUND
+  let inR=false,cur=null;
+  ROUNDS.forEach(r=>{if(t>=r.t0&&t<r.end){cur=r;}});
+  $('tint').style.opacity=0;
+  if(cur){
+    const r=cur;
+    scene($('rd'),t,r.t0,r.end,.12,.12);
+    inR=true;
+    const lt=t-r.t0;
+    $('badge').innerHTML=(r.trap?'☠️ فخ! — ':'')+'السؤال '+r.n+' من ٣ &nbsp;'+['١','٢','٣'].map((_,i)=>i<ROUNDS.indexOf(r)?'🟢':i===ROUNDS.indexOf(r)?'🟡':'⚪').join('');
+    $('badge').style.color=r.trap?'#ff4a4a':'#ffcf3d';
+    $('qtxt').innerHTML=r.q;$('qtxt').style.fontSize=r.qs+'px';
+    $('qcard').style.borderColor=r.trap?'#ff2a2a':'#ffcf3d';
+    $('qcard').style.boxShadow=r.trap?'0 0 80px rgba(255,0,0,.7)':'0 0 60px rgba(255,200,40,.35)';
+    const qp=eb(prog(t,r.t0,r.t0+.4));
+    $('qcard').style.transform=`scale(${.3+.7*qp})`;$('qcard').style.opacity=prog(t,r.t0,r.t0+.15);
+    $('badge').style.opacity=prog(t,r.t0,r.t0+.2);
+    if(r.trap){$('tint').style.opacity=.55+.25*Math.sin(t*6);
+      const sp=prog(t,r.t0+.3,r.t0+.55);$('stamp').style.display=sp>0&&t<r.t0+1.4?'block':'none';
+      $('stamp').style.transform=`rotate(-8deg) scale(${1+(1-eo(sp))*2})`;$('stamp').style.opacity=sp>0?1:0;
+      $('stamp').style.top='440px';$('stamp').style.fontSize='210px';
+    } else $('stamp').style.display='none';
+    // options
+    const to=r.tq+r.qd; const revealed=t>=r.tr;
+    for(let i=0;i<3;i++){
+      const o=$('o'+i);o.querySelector('.tx').textContent=r.opts[i];
+      const p=eb(prog(t,to+i*.12,to+i*.12+.35));
+      let op=prog(t,to+i*.12,to+i*.12+.15);
+      let sc=.6+.4*p, bg='linear-gradient(#2a0000,#120000)', bd='#ff4a4a', mk='';
+      o.style.top=(830+i*124)+'px';
+      if(revealed){
+        if(i===r.ans){bg='linear-gradient(#0a7a3a,#045022)';bd='#35e57a';mk='✅';sc*=1+.06*Math.sin(Math.min(1,prog(t,r.tr,r.tr+.5))*Math.PI);}
+        else{op*=.3;mk='❌';}
+      }
+      o.style.opacity=op;o.style.transform=`translateY(${(1-clamp(p))*40}px) scale(${sc})`;o.style.background=bg;o.style.borderColor=bd;o.querySelector('.mk').textContent=mk;
+    }
+    // countdown
+    const inCd=t>=r.tc-.05&&t<r.tr;
+    const ct=t-r.tc;
+    $('ring').style.display=$('cn').style.display=inCd?'block':'none';
+    if(inCd){
+      const k=prog(ct,0,CDEND);
+      $('ringArc').style.strokeDashoffset=String(779*k);
+      $('ringArc').style.stroke=k>.66?'#ff2a2a':(k>.33?'#ffcf3d':'#35e57a');
+      const idx=ct<CD[1]?0:(ct<CD[2]?1:2);
+      $('cn').textContent=AR(3-idx);
+      const since=ct-CD[idx];
+      $('cn').style.transform=`scale(${1+.4*Math.pow(1-clamp(since/.35),2)})`;
+      $('ring').style.opacity=$('cn').style.opacity=prog(ct,-.05,.12);
+      $('ring').style.transform=`scale(${1+.05*Math.pow(1-clamp(since/.25),2)})`;
+    }
+    // reveal
+    const rv=t>=r.tr;
+    $('ans').style.display=rv?'block':'none';$('note').style.display=rv?'block':'none';
+    if(rv){
+      $('ans').textContent='✅ '+r.opts[r.ans];
+      $('ans').style.fontSize=(r.opts[r.ans].length>12?84:112)+'px';
+      pop($('ans'),t,r.tr,.45);
+      slideUp($('note'),t,r.tr+.35,.4,30);$('note').textContent=r.note;
+    }
+    // shake at end of countdown
+    const sh=(t>r.tc+2.0&&t<r.tr)?Math.sin(t*90)*5:0;
+    $('qcard').style.transform+=` translateX(${sh}px)`;
+  } else {$('rd').style.display='none';$('rd').style.opacity=0;}
+
+  // BRIDGE
+  if(scene($('s3'),t,T_B,T_E,.15,.15)){
+    const lp=prog(t,T_B,T_B+.4);
+    $('b_logo').style.opacity=lp>0?1:0;$('b_logo').style.transform=`scale(${1+(1-eo(lp))*1.5})`;
+    pop($('b_a'),t,T_B+.35,.4);
+    const p1=eo(prog(t,T_B+.5,T_B+.95)),p2=eo(prog(t,T_B+1.7,T_B+2.15));
+    $('ph1').style.opacity=p1;$('ph1').style.transform=`translateX(${(1-p1)*300}px) rotate(-4deg)`;
+    $('ph2').style.opacity=p2;$('ph2').style.transform=`translateX(${(1-p2)*-300}px) rotate(4deg)`;
+    $('ph1i').style.transform=`translateY(${-20-90*prog(t,T_B+.5,T_E)}px)`;
+    $('ph2i').style.transform=`translateY(${-230-60*prog(t,T_B+1.7,T_E)}px)`;
+    slideUp($('b_b'),t,T_B+3.6,.45,40);
+    $('b_a').style.opacity=prog(t,T_B+.35,T_B+.6)*(1-prog(t,T_B+3.4,T_B+3.7)*0);
+  }
+  // END
+  if(scene($('s6'),t,T_E,DUR+.1,.12,.05)){
+    const lp=prog(t,T_E,T_E+.4);
+    $('e_logo').style.transform=`scale(${1+(1-eo(lp))*.8})`;
+    slideUp($('e_a'),t,T_E+.4,.35,40);slideUp($('e_b'),t,T_E+.8,.3,30);
+    [['p1',T_E+1.4],['p2',T_E+1.7],['p3',T_E+2.0]].forEach(([id,a])=>{
+      const e=$(id);const p=eb(prog(t,a,a+.4));e.style.opacity=prog(t,a,a+.15);
+      e.style.transform=`scale(${.3+.7*p*(1+0.02*Math.sin(t*7))})`;});
+    slideUp($('e_c'),t,T_E+2.7,.35,30);
+    pop($('e_d'),t,T_E+3.4,.45,`rotate(${Math.sin(t*5)*1.2}deg)`);
+  }
+  // confetti on each reveal
+  let cfo=false;
+  ROUNDS.forEach(r=>{const dt0=t-r.tr;
+    if(dt0>=0&&dt0<2.2){cfo=true;confs.forEach((c,i)=>{const dt=t-(r.tr+c.t0);if(dt<0){c.el.style.opacity=0;return;}
+      const x=540+(c.x-540)*.6+c.vx*dt;const y=1250-c.v*dt+520*dt*dt;
+      c.el.style.opacity=clamp(1-prog(dt,1.4,2.0));c.el.style.transform=`translate(${x}px,${y}px) rotate(${c.r+c.rv*dt}deg)`;});}});
+  if(!cfo)confs.forEach(c=>c.el.style.opacity=0);
+  // flashes
+  const fl=[[0,.0],[2.7,.5],[10.5,.5],[19.9,.5],[7.9,.45],[17.1,.45],[26.6,.5],[T_B,.4],[T_E,.4]];
+  let fo=0;fl.forEach(([a,s])=>{const d=t-a;if(d>=0&&d<.25)fo=Math.max(fo,s*(1-d/.25));});
+  $('flash').style.opacity=fo;
+  $('vign').style.opacity=.85+Math.sin(t*2)*.1;
+};
+document.fonts.ready.then(()=>{window.READY=true;});
+const ims=[...document.images];
+Promise.all(ims.map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>{window.IMGS=true;});
+</script>
+</body>
+</html>
