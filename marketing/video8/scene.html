@@ -30,18 +30,18 @@ html,body{width:1920px;height:1080px;background:transparent;overflow:hidden;font
  <div class="pill t" id="p1" style="top:350px">🍎 آيفون · آب ستور</div>
  <div class="pill t" id="p2" style="top:500px">🤖 أندرويد · جوجل بلاي</div>
  <div class="pill t" id="p3" style="top:650px;background:linear-gradient(#222,#000)">🌐 المتصفح · mnalwahsh.com</div>
- <div class="a t" id="foot2" style="left:0;width:1920px;text-align:center;top:790px;font-size:58px;color:#ffcf3d">شو بتتوقع عيلتك تستهين فيك؟ 😏</div>
+ <div class="a t" id="foot2" style="left:0;width:1920px;text-align:center;top:790px;font-size:58px;color:#ffcf3d">شو بتتوقع عيلتك بتستهين فيك؟ 😏</div>
  <div class="a t" id="foot" style="left:0;width:1920px;text-align:center;top:910px;font-size:58px;color:#fff">الرابط في أول تعليق 👇</div>
 </div>
 <script>
 const clamp=x=>Math.min(1,Math.max(0,x)),prog=(t,a,b)=>clamp((t-a)/(b-a)),$=id=>document.getElementById(id);
 const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 const CAPS=[
- {a:.3,b:4.7,words:[['الكل'],['يستهين'],['بالجدة..'],['😏']]},
- {a:5.2,b:9.8,words:[['سؤال'],['صعب..'],['محد'],['عارف!'],['🤔']]},
- {a:10.2,b:14.8,words:[['الجدة'],['تجاوب!!','shake'],['😱']]},
- {a:15.2,b:19.8,words:[["600"],['نقطة'],['في'],['ثانية!'],['🏆']]},
- {a:20.2,b:24.8,words:[['الجدة'],['هي'],['الوحش!','gr'],['👵🔥']]}
+ {a:.3,b:4.7,words:[['الكل'],['بستهين'],['بستّي..'],['😏']]},
+ {a:5.2,b:9.8,words:[['سؤال'],['صعب..'],['محدا'],['بعرف!'],['🤔']]},
+ {a:10.2,b:14.8,words:[['ستّي'],['بتجاوب!!','shake'],['😱']]},
+ {a:15.2,b:19.8,words:[["600"],['نقطة'],['بثانية!'],['🏆']]},
+ {a:20.2,b:24.8,words:[['ستّي'],['هي'],['الوحش!','gr'],['👵🔥']]}
 ];
 const caps=$('caps');
 CAPS.forEach(c=>{const d=document.createElement('div');d.className='cap t';c.words.forEach(w=>{const s=document.createElement('span');s.className='w '+(w[1]||'');if(w[1]=='stamp')s.className='w r';s.textContent=w[0];d.appendChild(s);w.el=s;});caps.appendChild(d);c.el=d;if(c.fs)d.style.fontSize=c.fs+'px';});
