@@ -425,6 +425,11 @@ export default function SoloGame() {
     songFails.current = 0;
     submittedRef.current = !!s.submitted;
     sessionIdRef.current = s.sid || null;
+    if (!s.sid && !s.run.gameOver && !s.run.finished) {
+      // The original insert never landed (offline / failed): count this run now.
+      insertGameSession({ game_name: 'solo', team1_name: user ? displayNameFor(user) : 'ضيف', team2_name: null, categories: s.run.mode === 'pick' ? (s.run.categories || []) : ['كل الفئات'] })
+        .then((id) => { sessionIdRef.current = id; saveNow(); });
+    }
     const r = { ...newRun({ mode: 'pick' }), ...s.run }; // saves from before modes behave like 'pick', ×1
     runRef.current = r;
     liveRun.current = true;
@@ -1012,6 +1017,9 @@ export default function SoloGame() {
               {hero && <img src={hero} alt="" style={{ width: '100%', maxHeight: 'min(240px, 36vh)', objectFit: 'contain', borderRadius: 10, marginBottom: 10 }} />}
               {question.itunes_id && (
                 <SongPlayer key={question.id ?? question.itunes_id} itunesId={question.itunes_id} solo onStarted={() => setSongStarted(true)} onFailed={onSongFailed} onSkip={onSongSkip} skipsLeft={songSkips} />
+              )}
+              {question.category && (
+                <p style={{ fontWeight: 900, fontSize: 13, textAlign: 'center', color: '#8B0000', marginBottom: 6 }}>{question.category}</p>
               )}
               <p className="solo-q" style={{ fontWeight: 800, fontSize: 20, lineHeight: 1.75, textAlign: 'right' }}>{question.question}</p>
             </div>
