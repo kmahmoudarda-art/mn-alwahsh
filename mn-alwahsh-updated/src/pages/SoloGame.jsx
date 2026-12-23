@@ -57,18 +57,6 @@ function saveHistory(u, set) {
   try { localStorage.setItem(historyKey(u), JSON.stringify([...set].slice(-HISTORY_CAP))); } catch { /* storage full or blocked */ }
 }
 
-// Category+tier pairs that have no questions never get retried (kept for a day on this device).
-const DEAD_KEY = 'mn_alwahsh_v3_solo_dead';
-function loadDead() {
-  try {
-    const d = JSON.parse(localStorage.getItem(DEAD_KEY) || 'null');
-    return d && Date.now() - d.t < 24 * 3600 * 1000 ? new Set(d.list) : new Set();
-  } catch { return new Set(); }
-}
-function saveDead(set) {
-  try { localStorage.setItem(DEAD_KEY, JSON.stringify({ t: Date.now(), list: [...set] })); } catch { /* storage full */ }
-}
-
 function loadSave() {
   try { return JSON.parse(localStorage.getItem(SAVE_KEY) || 'null'); } catch { return null; }
 }
@@ -77,7 +65,9 @@ function writeSave(data) {
 }
 
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
-const qKey = (q) => `${q.source_table}:${q.id ?? q.question}`;
+// q.id is NOT unique (category|points|slot, and slot is only A/B), so identify a question by its
+// content. The answer and media are included because every song/flag row shares the same text.
+const qKey = (q) => `${q.source_table}:${q.question}|${q.options?.[q.correct]}|${q.image_url || q.itunes_id || ''}`;
 const validQuestion = (q) =>
   q && q.question && q.options && q.correct &&
   Object.values(q.options).filter(Boolean).length >= 3 && q.options[q.correct];
@@ -191,7 +181,7 @@ export default function SoloGame() {
 
   const seen = useRef(new Set());       // questions shown in THIS run
   const history = useRef(null);         // questions shown in every run on this device (see loadHistory)
-  const deadCombos = useRef(loadDead());
+  const deadCombos = useRef(new Set()); // category|points that returned nothing; memory only (a failed request looks the same as an empty category)
   const nextRef = useRef(null);         // the next question, fetched while the player answers this one: { points, promise }
   const [slowLoad, setSlowLoad] = useState(false);
   const songSwapped = useRef(false);
@@ -305,13 +295,17 @@ export default function SoloGame() {
     // First pass skips everything this player has ever seen in solo; only if that
     // finds nothing do we allow repeats from older runs (never within this run).
     for (const strict of [true, false]) {
+      // the strict pass gets only half the time, so the pass that allows repeats always runs
+      const until = strict ? (Date.now() + deadline) / 2 : deadline;
       for (let i = 0; i < 25; i++) {
-        if (Date.now() > deadline) return null;
+        if (Date.now() > until) break;
         const avail = cats.filter(c => !deadCombos.current.has(`${c}|${points}`));
         if (!avail.length) break;
         const cat = pick(avail);
-        const q = await fetchQuestion(cat, points);
-        if (!q) { deadCombos.current.add(`${cat}|${points}`); saveDead(deadCombos.current); continue; }
+        let q;
+        try { q = await fetchQuestion(cat, points); }
+        catch { await new Promise(r => setTimeout(r, 500)); continue; } // one dropped request: try again
+        if (!q) { deadCombos.current.add(`${cat}|${points}`); continue; }
         const k = qKey(q);
         if (!validQuestion(q) || seen.current.has(k) || (strict && hist.has(k))) continue;
         if (q.itunes_id && songFails.current >= 2) continue; // clips keep failing: serve other questions
@@ -351,7 +345,7 @@ export default function SoloGame() {
       }
       if (!found) found = await findQuestion(points, Date.now() + 25000);
       if (tok !== loadTok.current) return;
-      if (!found) { setLoadError(true); setLoading(false); return; }
+      if (!found) { deadCombos.current.clear(); setLoadError(true); setLoading(false); return; } // so «إعادة المحاولة» really retries
       if (!history.current) history.current = loadHistory(user);
       const k = qKey(found.q);
       seen.current.add(k); history.current.add(k); saveHistory(user, history.current);
