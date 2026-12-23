@@ -392,6 +392,12 @@ async function markQuestionUsed(row, table) {
   } else {
     return;
   }
+  // slot is only A/B (about 30 rows each), so without the text one question marked them all used.
+  if (id == null) {
+    const col = row.question != null ? 'question' : 'questions';
+    if (row[col] != null) filter += `&${col}=eq.${encodeURIComponent(row[col])}`;
+    if (row.image_url) filter += `&image_url=eq.${encodeURIComponent(row.image_url)}`;
+  }
   await fetch(`${SUPABASE_URL}/rest/v1/${table}?${filter}`, {
     method: 'PATCH',
     headers: { ...BASE_HEADERS, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
