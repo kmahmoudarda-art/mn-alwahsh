@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff;font-family:'Cairo',sans-serif}
+#root{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fff;overflow:hidden;direction:rtl}
+#hdr{position:absolute;left:0;right:0;top:0;height:170px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;border-bottom:6px solid #CC0000;background:#fff;box-shadow:0 4px 24px rgba(204,0,0,.15)}
+#hdr .cat{font-weight:800;color:#CC0000;font-size:50px;line-height:1.3}
+#hdr .pts{font-family:'Tajawal';color:#666;font-size:36px;font-weight:700;line-height:1.2}
+#timer{position:absolute;left:50%;top:15px;width:136px;height:136px;margin-left:-68px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:58px;border-radius:50%}
+#timer svg{position:absolute;inset:0;width:100%;height:100%}
+#hdrL{display:flex;align-items:center;gap:16px}
+.x{width:84px;height:84px;border-radius:50%;background:#f5f5f5;border:2px solid #e0e0e0;display:flex;align-items:center;justify-content:center}
+#card{position:absolute;left:90px;right:90px;top:230px;height:200px;border-radius:40px;background:#fff;box-shadow:0 4px 24px rgba(0,0,0,.4)}
+#card .in{position:absolute;inset:0;border-radius:40px;overflow:hidden;background:#fff}
+#bar{height:14px;background:#e5e5e5}
+#nm{font-size:48px;font-weight:800;color:#555;padding:14px 44px 0;line-height:1.4}
+#nm i{font-style:normal;font-size:30px;margin-right:14px;color:#CC0000}
+#sc{position:absolute;left:50px;top:40px;font-size:110px;font-weight:900;line-height:1.3;color:#8B0000;direction:ltr;transform-origin:50% 60%}
+#crown{position:absolute;right:140px;top:-92px;width:150px;height:118px;opacity:0;transform-origin:50% 100%}
+#qwrap{position:absolute;left:0;right:0;top:470px;height:290px;display:flex;align-items:center;justify-content:center;padding:0 60px}
+#q{font-weight:800;color:#1a1a1a;font-size:76px;line-height:1.55;text-align:center;direction:rtl}
+#opts{position:absolute;left:50px;right:50px;top:800px;display:flex;flex-direction:column;gap:24px}
+.opt{position:relative;height:150px;border-radius:30px;padding:0 44px;font-size:76px;font-weight:800;display:flex;align-items:center;justify-content:flex-start;gap:30px;direction:rtl;background:#f8f8f8;border:4px solid #e0e0e0;color:#1a1a1a;opacity:0}
+.opt .k{font-weight:800;flex-shrink:0;color:hsl(45 90% 42%);min-width:140px}
+.opt .v{flex:1;direction:ltr;text-align:right;unicode-bidi:isolate}
+.badge{position:absolute;left:36px;top:50%;width:100px;height:100px;margin-top:-50px;opacity:0;transform-origin:50% 50%}
+#conf{position:absolute;inset:0;pointer-events:none}
+#conf div{position:absolute;left:0;top:0;width:18px;height:28px;border-radius:4px}
+#fly{direction:ltr;unicode-bidi:isolate;position:absolute;left:0;top:0;font-weight:900;font-size:110px;color:#15a34a;text-shadow:0 0 28px rgba(34,197,94,.7),0 4px 0 #fff,0 0 4px #fff;opacity:0;white-space:nowrap}
+</style></head><body>
+<div id="root">
+ <div id="hdr">
+  <div><p class="cat">علوم وفضاء</p><p class="pts">600 نقطة</p></div>
+  <div id="timer"><svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="20" fill="none" stroke="#e5e5e5" stroke-width="3"/><circle id="ring" cx="23" cy="23" r="20" fill="none" stroke="#4ade80" stroke-width="4" stroke-linecap="round" transform="rotate(-90 23 23)"/></svg><span id="tnum">15</span></div>
+  <div id="hdrL"><p style="font-weight:800;font-size:46px;color:#1a1a1a">العائلة</p><div class="x"><svg width="34" height="34" viewBox="0 0 14 14"><path d="M2 2L12 12M12 2L2 12" stroke="#bbb" stroke-width="2" stroke-linecap="round"/></svg></div></div>
+ </div>
+ <div id="card"><svg id="crown" viewBox="0 0 56 44"><path d="M4 38L2 12L16 24L28 4L40 24L54 12L52 38Z" fill="#facc15" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round"/><circle cx="2" cy="11" r="3.5" fill="#fde047"/><circle cx="28" cy="4" r="3.5" fill="#fde047"/><circle cx="54" cy="11" r="3.5" fill="#fde047"/></svg>
+  <div class="in"><div id="bar"></div><p id="nm">العائلة <i>● دورهم</i></p><span id="sc">0</span></div></div>
+ <div id="qwrap"><p id="q">كم سنة أرضية تقريباً يستغرق نبتون ليدور حول الشمس؟</p></div>
+ <div id="opts">
+  <div class="opt" id="o0"><span class="k">أ.</span><span class="v">84</span><svg class="badge" id="b0" viewBox="0 0 38 38"><circle cx="19" cy="19" r="18" fill="#ef4444" stroke="#fff" stroke-width="2.5"/><path d="M12 12L26 26M26 12L12 26" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg></div>
+  <div class="opt" id="o1"><span class="k">ب.</span><span class="v">165</span><svg class="badge" id="b1" viewBox="0 0 38 38"><circle cx="19" cy="19" r="18" fill="#22c55e" stroke="#fff" stroke-width="2.5"/><path d="M10 20L17 27L28 12" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="opt" id="o2"><span class="k">ج.</span><span class="v">30</span></div>
+  <div class="opt" id="o3"><span class="k">د.</span><span class="v">12</span></div>
+ </div>
+ <div id="conf"></div>
+ <div id="fly">+600</div>
+</div>
+<script>
+const $=id=>document.getElementById(id),clamp=x=>Math.min(1,Math.max(0,x)),prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const eo=x=>1-Math.pow(1-x,3);
+const MODE=location.hash.replace('#','')||'q';
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const COLS=['#ff3b3b','#ffcf3d','#22c55e','#1a6fff','#ff7ad9','#ff9f1a'];
+const P=[];for(let i=0;i<90;i++){const d=document.createElement('div');d.style.background=COLS[i%6];$('conf').appendChild(d);
+ const ang=-Math.PI/2+(rnd()-.5)*2.6,sp=400+rnd()*700;P.push({d,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp,r0:rnd()*360,rv:(rnd()-.5)*900,x0:540+(rnd()-.5)*300,y0:1000,dl:rnd()*.25});}
+const opt=['o0','o1','o2','o3'];
+window.renderAt=function(t){
+ const rev=MODE==='r';
+ const rem=rev?8:Math.max(0,15-t);
+ const col=rem<=5?'#f87171':rem<=10?'#facc15':'#4ade80';
+ // green->yellow: blend continuously
+ $('ring').setAttribute('stroke',col);
+ const C=2*Math.PI*20;$('ring').setAttribute('stroke-dasharray',C);$('ring').setAttribute('stroke-dashoffset',C*(1-rem/15));
+ $('tnum').textContent=Math.ceil(rem-1e-6);$('tnum').style.color=col;
+ const ph=rev?1:(t%1);$('timer').style.transform=`scale(${1+.08*Math.max(0,1-ph/.15)})`;
+ $('timer').style.background=col+'15';
+ const qa=eo(prog(rev?99:t,0.1,0.65));
+ $('qwrap').style.opacity=rev?1:qa;$('qwrap').style.transform=rev?'none':`translateY(${(1-qa)*36}px)`;
+ opt.forEach((id,i)=>{const e=$(id);const s=rev?1:eb(prog(t,1.0+i*.5,1.6+i*.5));
+  e.style.opacity=rev?1:clamp(s*1.4);e.style.transform=rev?'':`translateX(${(1-s)*-120}px) scale(${.92+.08*s})`;});
+ // card glow
+ const k=.5+.5*Math.sin(t*2*Math.PI/1.6);
+ $('card').style.boxShadow=`0 0 0 ${5+k}px ${k>.5?'#FF2222':'#CC0000'}, 0 ${8+4*k}px ${48+16*k}px rgba(204,0,0,${.35+.15*k})`;
+ $('bar').style.background='linear-gradient(90deg,#8B0000,#FF0000,#CC0000,#FF0000,#8B0000)';$('bar').style.backgroundSize='300% 100%';
+ $('bar').style.backgroundPosition=`${200-400*((t/2.5)%1)}% center`;
+ let score=0;
+ if(rev){
+  const o0=$('o0'),o1=$('o1');
+  if(t>=.3){const a=t-.3,sh=a<.55?Math.sin(a*60)*22*(1-a/.55):0;
+   o0.style.background='rgba(239,68,68,0.12)';o0.style.border='4px solid #ef4444';o0.style.color='#991b1b';o0.querySelector('.k').style.color='rgb(185,28,28)';o0.querySelector('.k').textContent='أ. ✗';
+   o0.style.transform=`translateX(${sh}px)`;o0.style.boxShadow=`0 0 ${30*Math.max(0,1-a/.8)}px rgba(239,68,68,.7)`;
+   const bs=eb(prog(t,.3,.6));$('b0').style.opacity=clamp(bs*2);$('b0').style.transform=`scale(${bs}) rotate(${(1-bs)*-40}deg)`;
+   ['o2','o3'].forEach(i=>{const e=$(i);const d=prog(t,.3,.6);e.style.color=`rgb(${26+110*d},${26+110*d},${26+110*d})`;});
+  }
+  if(t>=.9){const a=t-.9,g=.5+.5*Math.sin(a*7);
+   o1.style.background='rgba(34,197,94,0.15)';o1.style.border='4px solid #22c55e';o1.style.color='#15803d';o1.querySelector('.k').style.color='#CC0000';
+   o1.style.boxShadow=`0 0 ${30+44*g}px rgba(34,197,94,${.45+.25*g}), 0 0 ${80*g}px rgba(34,197,94,.35)`;
+   o1.style.transform=`scale(${1+.04*Math.sin(prog(a,0,.5)*Math.PI)})`;
+   const bs=eb(prog(t,.9,1.25));$('b1').style.opacity=clamp(bs*2);$('b1').style.transform=`scale(${bs})`;
+  }
+  // +600 fly from ب to card score
+  const f=$('fly'),fa=prog(t,1.15,1.9);
+  if(fa>0&&fa<1){const x0=540,y0=1050,x1=200,y1=330;const kk=fa*fa*(3-2*fa);
+   const cx=(x0+x1)/2+120,cy=Math.min(y0,y1)+250;const bx=(1-kk)*(1-kk)*x0+2*(1-kk)*kk*cx+kk*kk*x1,by=(1-kk)*(1-kk)*y0+2*(1-kk)*kk*cy+kk*kk*y1;
+   f.style.opacity=fa<.1?fa/.1:fa>.9?(1-fa)/.1:1;
+   f.style.transform=`translate(${bx-150}px,${by-70}px) scale(${1.4-.5*kk})`;}
+  else f.style.opacity=0;
+  score=Math.round(600*eo(prog(t,1.8,2.35)));
+  const hit=t>=1.9?Math.max(0,1-(t-1.9)/.45):0;
+  $('sc').style.transform=`scale(${1+.35*hit})`;$('sc').style.color=hit>0?'#15a34a':'#8B0000';
+  const cr=$('crown'),cs=prog(t,2.2,2.75);
+  if(cs>0){const b=eb(cs);cr.style.opacity=clamp(cs*4);cr.style.transform=`translateY(${(1-b)*-80}px) rotate(${-12*(1-b)+Math.sin(t*3)*2}deg) scale(${.4+.6*b})`;}else cr.style.opacity=0;
+  P.forEach(p=>{const a=t-1.0-p.dl;if(a<0||a>2.0){p.d.style.opacity=0;return;}
+   const x=p.x0+p.vx*a,y=p.y0+p.vy*a+900*a*a;p.d.style.opacity=a>1.5?(2.0-a)/.5:1;
+   p.d.style.transform=`translate(${x}px,${y}px) rotate(${p.r0+p.rv*a}deg) scaleY(${Math.abs(Math.cos(a*9+p.r0))})`;});
+ }else{P.forEach(p=>p.d.style.opacity=0);}
+ $('sc').textContent=score;
+};
+document.fonts.ready.then(()=>{window.READY=true});
+</script></body></html>
