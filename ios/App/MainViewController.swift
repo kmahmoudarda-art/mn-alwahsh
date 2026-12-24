@@ -31,6 +31,11 @@ final class MainViewController: UIViewController, WKNavigationDelegate {
         setupSplash()
         setupOffline()
 
+        // iOS can't block screenshots; the page is told, and the solo game replaces the question.
+        NotificationCenter.default.addObserver(
+            self, selector: #selector(screenshotTaken),
+            name: UIApplication.userDidTakeScreenshotNotification, object: nil)
+
         webView.load(URLRequest(url: siteURL))
     }
 
@@ -124,6 +129,10 @@ final class MainViewController: UIViewController, WKNavigationDelegate {
             retryButton.widthAnchor.constraint(equalToConstant: 180),
             retryButton.heightAnchor.constraint(equalToConstant: 46),
         ])
+    }
+
+    @objc private func screenshotTaken() {
+        webView.evaluateJavaScript("window.dispatchEvent(new Event('mn:screenshot'))", completionHandler: nil)
     }
 
     @objc private func retryTapped() {
