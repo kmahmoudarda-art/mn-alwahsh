@@ -175,6 +175,8 @@ export default function SoloGame() {
   const [doubled, setDoubled] = useState(false);
   const [friendKey, setFriendKey] = useState(null);
   const helpsOnQ = useRef(0);
+  const carryRef = useRef(undefined); // what the question being loaded inherits (see carryFrom)
+  const [swapNotice, setSwapNotice] = useState(null); // why the question on screen was just replaced
 
   const [submitInfo, setSubmitInfo] = useState(null);
   const [board, setBoard] = useState(null);
@@ -197,23 +199,28 @@ export default function SoloGame() {
   const liveRun = useRef(false);        // a run is on screen, so auto-save may write
 
   // ── auto-save ───────────────────────────────────────────────────────
-  // The run AND the question on screen (with the helps already used on it) are
-  // saved after every change, so leaving, refreshing or a killed app brings the
-  // player back to the same question — nothing is lost and nothing can be rerolled.
+  // The run AND the helps and time already used on the question on screen are
+  // saved after every change. Coming back after a refresh or a killed app keeps
+  // them, but on a new question (see swapQuestion).
   const latest = useRef({});
-  latest.current = { run, question, removed, twoMode, firstWrong, doubled, friendKey, answered, loading, songStarted };
+  latest.current = { run, question, removed, twoMode, firstWrong, doubled, friendKey, answered, loading, loadError, songStarted };
   const timeUsedNow = () => {
     const T = timerRef.current;
     return T.used + (T.startedAt ? (Date.now() - T.startedAt) / 1000 : 0);
   };
+  // What a replacement question inherits, so swapping never refills the clock or refunds a help.
+  const carryFrom = (q) => ({
+    helps: q.helps || 0, doubled: !!q.doubled, timeUsed: q.timeUsed || 0,
+    twoMode: !!q.twoMode && !q.firstWrong, removedCount: q.removed?.length || 0, friend: !!q.friendKey,
+  });
   const saveNow = useCallback(() => {
     if (!liveRun.current) return;
     const L = latest.current;
     let qs = null;
     if (L.question && !L.answered) {
       qs = { question: L.question, removed: L.removed, twoMode: L.twoMode, firstWrong: L.firstWrong, doubled: L.doubled, friendKey: L.friendKey, helps: helpsOnQ.current, songStarted: L.songStarted, timeUsed: timeUsedNow() };
-    } else if (L.loading) {
-      qs = { carry: { helps: helpsOnQ.current, doubled: L.doubled } };
+    } else if (L.loading || L.loadError) {
+      qs = { carry: { ...carryRef.current, helps: helpsOnQ.current, timeUsed: timeUsedNow() } };
     }
     writeSave({ run: L.run, seen: [...seen.current].slice(-400), qs, submitted: submittedRef.current, sid: sessionIdRef.current });
   }, []);
@@ -330,9 +337,11 @@ export default function SoloGame() {
     setQuestion(null); setSelected(null); setAnswered(false); setOutcome(null);
     setRemoved([]); setTwoMode(false); setFirstWrong(null); setDoubled(!!carry?.doubled); setFriendKey(null);
     // a swapped question keeps the help cost / double already committed on the old one
-    helpsOnQ.current = carry?.helps || 0; songSwapped.current = false;
-    timerRef.current = { used: 0, startedAt: null };
-    setTimeLeft(QUESTION_SECONDS); setSongStarted(false); setTimedOut(false);
+    helpsOnQ.current = carry?.helps || 0; songSwapped.current = false; setSwapNotice(null);
+    const used = Math.min(QUESTION_SECONDS, Number(carry?.timeUsed) || 0);
+    timerRef.current = { used, startedAt: null };
+    carryRef.current = carry;
+    setTimeLeft(QUESTION_SECONDS - used); setSongStarted(false); setTimedOut(false);
     const points = tierPoints(level);
     try {
       let found = null;
@@ -350,6 +359,12 @@ export default function SoloGame() {
       const k = qKey(found.q);
       seen.current.add(k); history.current.add(k); saveHistory(user, history.current);
       setQuestion({ ...found.q, category: found.cat });
+      // re-apply the helps that were already paid for on the replaced question
+      const keys = Object.keys(found.q.options).filter(key => found.q.options[key]);
+      const gone = keys.filter(key => key !== found.q.correct).sort(() => Math.random() - 0.5).slice(0, carry?.removedCount || 0);
+      setRemoved(gone);
+      setTwoMode(!!carry?.twoMode);
+      if (carry?.friend) setFriendKey(friendSuggestion(found.q.correct, keys.filter(key => !gone.includes(key))));
       setLoading(false);
       startPrefetch(level + 1);
     } catch {
@@ -432,20 +447,10 @@ export default function SoloGame() {
     if (r.boxPending) { setBoxResult(null); setView('box'); return; }
     setView('play');
     const qs = s.qs;
-    if (qs?.question) {
-      // Same question, same helps: leaving and coming back costs nothing and can't be used to reroll.
-      helpsOnQ.current = qs.helps || 0;
-      setQuestion(qs.question); setRemoved(qs.removed || []); setTwoMode(!!qs.twoMode); setFirstWrong(qs.firstWrong || null);
-      setDoubled(!!qs.doubled); setFriendKey(qs.friendKey || null);
-      setSelected(null); setAnswered(false); setOutcome(null); setLoading(false); setLoadError(false);
-      // the clock only runs while the question is on screen, so leaving and coming back doesn't cost time
-      timerRef.current = { used: Math.min(QUESTION_SECONDS, Number(qs.timeUsed) || 0), startedAt: null };
-      setTimeLeft(Math.max(0, QUESTION_SECONDS - timerRef.current.used)); setSongStarted(!!qs.songStarted); setTimedOut(false);
-      if (qs.question.image_url) fetchAndCacheImage(qs.question.image_url).catch(() => {});
-      startPrefetch(r.level + 1);
-      return;
-    }
-    loadQuestion(r.level, qs?.carry);
+    // The question the player left is never shown again (they may have looked it up).
+    loadQuestion(r.level, qs?.question ? carryFrom(qs) : qs?.carry).then(() => {
+      if (qs?.question) setSwapNotice('left');
+    });
   };
 
   // ── answering ───────────────────────────────────────────────────────
@@ -501,6 +506,30 @@ export default function SoloGame() {
       if (T.startedAt) { T.used += (Date.now() - T.startedAt) / 1000; T.startedAt = null; }
     };
   }, [timerActive, question]);
+
+  // Anti-cheating: a question that was screenshotted or left behind is replaced.
+  const swapQuestion = (reason) => {
+    const L = latest.current;
+    if (!liveRun.current || view !== 'play' || !L.question || L.answered || L.loading) return;
+    const carry = carryFrom({ ...L, helps: helpsOnQ.current, timeUsed: timeUsedNow() });
+    loadQuestion(runRef.current.level, carry).then(() => setSwapNotice(reason));
+  };
+  const swapRef = useRef(swapQuestion);
+  swapRef.current = swapQuestion;
+  useEffect(() => {
+    let left = false;
+    const onVis = () => {
+      if (document.visibilityState === 'hidden') left = true;
+      else if (left) { left = false; swapRef.current('left'); }
+    };
+    const onShot = () => swapRef.current('screenshot'); // sent by the iPhone app
+    document.addEventListener('visibilitychange', onVis);
+    window.addEventListener('mn:screenshot', onShot);
+    return () => {
+      document.removeEventListener('visibilitychange', onVis);
+      window.removeEventListener('mn:screenshot', onShot);
+    };
+  }, []);
 
   const onPick = (key) => {
     if (answered || removed.includes(key) || key === firstWrong || !question) return;
@@ -975,7 +1004,7 @@ export default function SoloGame() {
       {loadError && !loading && (
         <div style={{ ...card, textAlign: 'center' }}>
           <p style={{ marginBottom: 10 }}>تعذّر تحميل سؤال. تحقّق من اتصالك ثم أعد المحاولة.</p>
-          <motion.button {...tap} style={redBtn} onClick={() => loadQuestion(run.level)}>إعادة المحاولة</motion.button>
+          <motion.button {...tap} style={redBtn} onClick={() => loadQuestion(run.level, carryRef.current)}>إعادة المحاولة</motion.button>
         </div>
       )}
 
@@ -1011,6 +1040,11 @@ export default function SoloGame() {
               {hero && <img src={hero} alt="" style={{ width: '100%', maxHeight: 'min(240px, 36vh)', objectFit: 'contain', borderRadius: 10, marginBottom: 10 }} />}
               {question.itunes_id && (
                 <SongPlayer key={question.id ?? question.itunes_id} itunesId={question.itunes_id} solo onStarted={() => setSongStarted(true)} onFailed={onSongFailed} onSkip={onSongSkip} skipsLeft={songSkips} />
+              )}
+              {swapNotice && !answered && (
+                <p role="status" style={{ fontWeight: 800, fontSize: 13, textAlign: 'center', color: '#8B0000', marginBottom: 6 }}>
+                  {swapNotice === 'screenshot' ? '📸 تم تبديل السؤال لأنك صوّرت الشاشة' : '🔄 تم تبديل السؤال لأنك خرجت من اللعبة'}
+                </p>
               )}
               {question.category && (
                 <p style={{ fontWeight: 900, fontSize: 13, textAlign: 'center', color: '#8B0000', marginBottom: 6 }}>{question.category}</p>
