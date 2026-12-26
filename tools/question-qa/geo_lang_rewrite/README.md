@@ -74,3 +74,7 @@ Backup: `../backups/insects_before_rewrite.json`. Files prefixed `round9_`.
 ## Round 12: فلسطين
 - Rebuilt to 60/60/60: kept the old questions that pass the validator, removed wrong or ambiguous ones (e.g. "highest peak = Mount Gerizim", "Dome of the Rock stands on the Mount of Olives"), cut the repetitive "city X is in which country?" items to three, and added new verified questions (dates, institutions, places, culture, sport). The kept old questions were not all individually fact-checked.
 - Backup of the old rows: `tools/question-qa/backups/arab_countries_before_rewrite.json` (already in the repo).
+
+## Round 13: IQ 600 tier made harder
+- A 600-point IQ question was reported as easy (e.g. n²+1 sequences, handshakes, sum 1..100). Kept 6 genuinely hard 600s (last digits of big powers, cats puzzle, clock hands, average speed, divisors of 36) and replaced the other 54 with computed-answer questions: second-order recurrences, cubic and alternating sequences, modular powers, trailing zeros, inclusion–exclusion counting, permutations with repeats, probability, work-rate and clock-angle puzzles. 60/60/60 kept, all validator-clean.
+- Script: `round13_iq_hard.py` (dry run by default; `--apply` writes). Backup: `../backups/iq_before_hard.json`.
