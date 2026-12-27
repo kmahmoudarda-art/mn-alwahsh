@@ -41,6 +41,7 @@ export const HELP_COST_RATE = 0.25;
 export const DOUBLE_MULT = 2;
 
 // End-of-run bonuses (only when all 90 levels are finished).
+export const COMPLETION_BONUS = 5000; // flat reward for finishing all levels
 export const MAX_HELP_BONUS = 4000;   // −400 per help used in the run
 export const HELP_BONUS_STEP = 400;
 export const MAX_LOSS_BONUS = 5000;   // −1000 per question lost in the run
@@ -156,10 +157,10 @@ export function lossBonus(run) {
 export function finalScore(run) {
   const base = baseScore(run);
   if (!run.finished) return base;
-  return base + helpBonus(run) + lossBonus(run);
+  return base + COMPLETION_BONUS + helpBonus(run) + lossBonus(run);
 }
 
-export const MAX_SCORE = 30 * 200 + 30 * 400 + 30 * 600 + MAX_HELP_BONUS + MAX_LOSS_BONUS + TOTAL_LEVELS * QUESTION_SECONDS;
+export const MAX_SCORE = 30 * 200 + 30 * 400 + 30 * 600 + COMPLETION_BONUS + MAX_HELP_BONUS + MAX_LOSS_BONUS + TOTAL_LEVELS * QUESTION_SECONDS;
 
 // Use a lifeline. Returns the updated run, or the same run if it was already
 // used. `helpsOnThisQuestion` is the cost (in points) charged to the current
