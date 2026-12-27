@@ -67,7 +67,8 @@ function writeSave(data) {
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
 // q.id is NOT unique (category|points|slot, and slot is only A/B), so identify a question by its
 // content. The answer and media are included because every song/flag row shares the same text.
-const qKey = (q) => `${q.source_table}:${q.question}|${q.options?.[q.correct]}|${q.image_url || q.itunes_id || ''}`;
+const qKey = (q) => `${q.source_table}:${q.question}|${q.options?.[q.correct]}|${q.image_url || q.itunes_id || q.audio_url || ''}`;
+const hasClip = (q) => !!(q?.itunes_id || q?.audio_url);
 const validQuestion = (q) =>
   q && q.question && q.options && q.correct &&
   Object.values(q.options).filter(Boolean).length >= 3 && q.options[q.correct];
@@ -315,7 +316,7 @@ export default function SoloGame() {
         if (!q) { deadCombos.current.add(`${cat}|${points}`); continue; }
         const k = qKey(q);
         if (!validQuestion(q) || seen.current.has(k) || (strict && hist.has(k))) continue;
-        if (q.itunes_id && songFails.current >= 2) continue; // clips keep failing: serve other questions
+        if (hasClip(q) && songFails.current >= 2) continue; // clips keep failing: serve other questions
         // Wait only briefly for the picture: a slow image host must not stall the next question.
         if (q.image_url) await Promise.race([fetchAndCacheImage(q.image_url), new Promise(r => setTimeout(r, 1200))]);
         return { q, cat };
@@ -479,7 +480,7 @@ export default function SoloGame() {
   // freezes while answered, hidden or left. Time running out is a wrong answer.
   const timeUpRef = useRef(() => {});
   timeUpRef.current = () => resolve(false, { timeUp: true });
-  const timerActive = view === 'play' && !!question && !loading && !answered && (!question.itunes_id || songStarted);
+  const timerActive = view === 'play' && !!question && !loading && !answered && (!hasClip(question) || songStarted);
   useEffect(() => {
     if (!timerActive) return undefined;
     const T = timerRef.current;
@@ -1030,15 +1031,15 @@ export default function SoloGame() {
                 هذا السؤال بـ {Math.round(points * modeMultiplier(run))} نقطة (×{modeMultiplier(run)})
               </div>
             )}
-            <QuestionTimer secondsLeft={timeLeft} total={QUESTION_SECONDS} waiting={!!question.itunes_id && !songStarted && !answered} />
+            <QuestionTimer secondsLeft={timeLeft} total={QUESTION_SECONDS} waiting={hasClip(question) && !songStarted && !answered} />
             {/* parchment: the only light surface on the page, so the question is what you read first */}
             <div className="solo-parch" style={{
               background: 'linear-gradient(180deg, #F3EAD7, #E4D7BA)', color: '#1d1410', borderRadius: 14, padding: 16,
               border: `2px solid ${tier.color}`, boxShadow: `0 0 0 3px #0A0305, 0 10px 30px rgba(0,0,0,0.5), 0 0 24px ${tier.glow}`,
             }}>
               {hero && <img src={hero} alt="" style={{ width: '100%', maxHeight: 'min(240px, 36vh)', objectFit: 'contain', borderRadius: 10, marginBottom: 10 }} />}
-              {question.itunes_id && (
-                <SongPlayer key={question.id ?? question.itunes_id} itunesId={question.itunes_id} solo onStarted={() => setSongStarted(true)} onFailed={onSongFailed} onSkip={onSongSkip} skipsLeft={songSkips} />
+              {hasClip(question) && (
+                <SongPlayer key={question.audio_url || (question.id ?? question.itunes_id)} itunesId={question.itunes_id} audioUrl={question.audio_url} solo onStarted={() => setSongStarted(true)} onFailed={onSongFailed} onSkip={onSongSkip} skipsLeft={songSkips} />
               )}
               {swapNotice && !answered && (
                 <p role="status" style={{ fontWeight: 800, fontSize: 13, textAlign: 'center', color: '#8B0000', marginBottom: 6 }}>

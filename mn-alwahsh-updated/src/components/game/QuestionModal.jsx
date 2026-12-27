@@ -796,7 +796,7 @@ export default function QuestionModal({
             {(() => {
               const isFanan = question.source_table === 'Fanan';
               const isLogo = question.source_table === 'logo1';
-              const hasSong = !!question.itunes_id;
+              const hasSong = !!(question.itunes_id || question.audio_url);
               const hasImage = !hasSong && question.image_url && question.image_url !== '';
               const rawHeroUrl = hasImage
                 ? isFanan ? (singerPhotoUrl || question.image_url) : question.image_url
@@ -1108,8 +1108,9 @@ export default function QuestionModal({
                     padding:'10px 16px', overflow:'hidden',
                   }}>
                     {hasSong && (
-                      <SongPlayer key={question.id ?? question.itunes_id}
+                      <SongPlayer key={question.audio_url || (question.id ?? question.itunes_id)}
                         itunesId={question.itunes_id}
+                        audioUrl={question.audio_url}
                         onStarted={onSongStarted} />
                     )}
                     <p style={{ fontFamily:'var(--font-cairo)', fontWeight:800,

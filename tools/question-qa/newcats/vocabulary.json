@@ -1,0 +1,2165 @@
+{
+ "category": "Vocabulary",
+ "rows": [
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"dangerous\"?",
+   "o": [
+    "safe",
+    "sharp",
+    "wild",
+    "loud"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"heavy\"?",
+   "o": [
+    "light",
+    "large",
+    "thick",
+    "round"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"clean\"?",
+   "o": [
+    "dirty",
+    "fresh",
+    "bright",
+    "neat"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"first\"?",
+   "o": [
+    "last",
+    "next",
+    "second",
+    "best"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"cheap\"?",
+   "o": [
+    "expensive",
+    "useful",
+    "modern",
+    "popular"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"wet\"?",
+   "o": [
+    "dry",
+    "cool",
+    "soft",
+    "clear"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"strong\"?",
+   "o": [
+    "weak",
+    "short",
+    "slim",
+    "slow"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"open\"?",
+   "o": [
+    "closed",
+    "broken",
+    "wide",
+    "empty"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"difficult\"?",
+   "o": [
+    "easy",
+    "busy",
+    "quick",
+    "funny"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"young\"?",
+   "o": [
+    "old",
+    "tall",
+    "big",
+    "rich"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"push\"?",
+   "o": [
+    "pull",
+    "carry",
+    "throw",
+    "hold"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"buy\"?",
+   "o": [
+    "sell",
+    "pay",
+    "spend",
+    "order"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"win\"?",
+   "o": [
+    "lose",
+    "play",
+    "score",
+    "stop"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"always\"?",
+   "o": [
+    "never",
+    "often",
+    "usually",
+    "sometimes"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"above\"?",
+   "o": [
+    "below",
+    "behind",
+    "beside",
+    "between"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means the opposite of \"arrive\"?",
+   "o": [
+    "leave",
+    "enter",
+    "reach",
+    "stay"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"end\"?",
+   "o": [
+    "finish",
+    "change",
+    "wait",
+    "continue"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"glad\"?",
+   "o": [
+    "happy",
+    "tired",
+    "angry",
+    "sorry"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"large\"?",
+   "o": [
+    "big",
+    "long",
+    "high",
+    "deep"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"reply\"?",
+   "o": [
+    "answer",
+    "ask",
+    "call",
+    "listen"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"shut\"?",
+   "o": [
+    "close",
+    "lock",
+    "cover",
+    "hide"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"choose\"?",
+   "o": [
+    "pick",
+    "keep",
+    "take",
+    "find"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"jump\"?",
+   "o": [
+    "leap",
+    "crawl",
+    "swim",
+    "climb"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word has the same meaning as \"ill\"?",
+   "o": [
+    "sick",
+    "weak",
+    "sad",
+    "shy"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "A person who cooks food in a restaurant is a ___.",
+   "o": [
+    "chef",
+    "waiter",
+    "customer",
+    "cashier"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "A person who flies a plane is a ___.",
+   "o": [
+    "pilot",
+    "sailor",
+    "driver",
+    "passenger"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "A person who helps you when your teeth hurt is a ___.",
+   "o": [
+    "dentist",
+    "barber",
+    "baker",
+    "tailor"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "A person who makes bread and cakes is a ___.",
+   "o": [
+    "baker",
+    "butcher",
+    "farmer",
+    "grocer"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "A person whose job is to save people from burning buildings is a ___.",
+   "o": [
+    "firefighter",
+    "police officer",
+    "gardener",
+    "mechanic"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "A person who repairs cars is a ___.",
+   "o": [
+    "mechanic",
+    "plumber",
+    "painter",
+    "carpenter"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "You can see old and historical objects in a ___.",
+   "o": [
+    "museum",
+    "bakery",
+    "pharmacy",
+    "bank"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "You can buy medicine at a ___.",
+   "o": [
+    "pharmacy",
+    "cinema",
+    "stadium",
+    "bakery"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "You wait for a train at a ___.",
+   "o": [
+    "station",
+    "harbour",
+    "garage",
+    "runway"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "You sleep in the ___.",
+   "o": [
+    "bedroom",
+    "kitchen",
+    "garage",
+    "balcony"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "You wear ___ on your feet.",
+   "o": [
+    "shoes",
+    "gloves",
+    "scarves",
+    "belts"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "You wear ___ on your hands in winter.",
+   "o": [
+    "gloves",
+    "socks",
+    "boots",
+    "hats"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "We use our ___ to smell flowers.",
+   "o": [
+    "nose",
+    "ears",
+    "elbows",
+    "knees"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which animal is known for its very long neck?",
+   "o": [
+    "giraffe",
+    "zebra",
+    "rhino",
+    "hippo"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which animal gives us wool?",
+   "o": [
+    "sheep",
+    "horse",
+    "duck",
+    "rabbit"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which of these is a fruit?",
+   "o": [
+    "peach",
+    "carrot",
+    "onion",
+    "potato"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which of these is a vegetable?",
+   "o": [
+    "cucumber",
+    "strawberry",
+    "banana",
+    "cherry"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which meal do people usually eat in the morning?",
+   "o": [
+    "breakfast",
+    "dinner",
+    "supper",
+    "dessert"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which month comes right before September?",
+   "o": [
+    "August",
+    "October",
+    "July",
+    "June"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which day comes just before Friday?",
+   "o": [
+    "Thursday",
+    "Saturday",
+    "Wednesday",
+    "Tuesday"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "The season after winter is ___.",
+   "o": [
+    "spring",
+    "summer",
+    "autumn",
+    "monsoon"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Your father's brother is your ___.",
+   "o": [
+    "uncle",
+    "cousin",
+    "nephew",
+    "grandfather"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Your mother's mother is your ___.",
+   "o": [
+    "grandmother",
+    "aunt",
+    "niece",
+    "sister"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "I am very ___; I need a glass of water.",
+   "o": [
+    "thirsty",
+    "sleepy",
+    "lazy",
+    "proud"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "It is raining, so take your ___.",
+   "o": [
+    "umbrella",
+    "sunglasses",
+    "swimsuit",
+    "sandals"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Please ___ the light; it is dark in here.",
+   "o": [
+    "turn on",
+    "turn off",
+    "put on",
+    "take off"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "I ___ my teeth twice a day.",
+   "o": [
+    "brush",
+    "comb",
+    "wash up",
+    "sweep"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "She ___ her homework every evening.",
+   "o": [
+    "does",
+    "makes",
+    "works",
+    "plays"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Can you ___ me the salt, please?",
+   "o": [
+    "pass",
+    "say",
+    "go",
+    "look"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "We ___ TV after dinner.",
+   "o": [
+    "watch",
+    "look",
+    "stare",
+    "glance"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "The sun rises in the ___.",
+   "o": [
+    "east",
+    "west",
+    "north",
+    "south"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which colour do you get by mixing blue and yellow?",
+   "o": [
+    "green",
+    "purple",
+    "orange",
+    "brown"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which word means a place with sand and very little rain?",
+   "o": [
+    "desert",
+    "forest",
+    "valley",
+    "island"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which object tells you the time?",
+   "o": [
+    "clock",
+    "ruler",
+    "mirror",
+    "ladder"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "Which object do you use to cut paper?",
+   "o": [
+    "scissors",
+    "hammer",
+    "spoon",
+    "brush"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "What do you call the part of a house where you cook?",
+   "o": [
+    "kitchen",
+    "bathroom",
+    "hallway",
+    "attic"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"purchase\"?",
+   "o": [
+    "buy",
+    "sell",
+    "lend",
+    "rent"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"assist\"?",
+   "o": [
+    "help",
+    "watch",
+    "follow",
+    "order"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"frightened\"?",
+   "o": [
+    "scared",
+    "bored",
+    "proud",
+    "calm"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"exhausted\"?",
+   "o": [
+    "very tired",
+    "very angry",
+    "very scared",
+    "very bored"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"essential\"?",
+   "o": [
+    "necessary",
+    "optional",
+    "ordinary",
+    "temporary"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"annual\"?",
+   "o": [
+    "yearly",
+    "monthly",
+    "weekly",
+    "daily"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"attempt\"?",
+   "o": [
+    "try",
+    "fail",
+    "win",
+    "quit"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"postpone\"?",
+   "o": [
+    "put off",
+    "call on",
+    "give in",
+    "take over"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"rapidly\"?",
+   "o": [
+    "quickly",
+    "quietly",
+    "rarely",
+    "roughly"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"rude\"?",
+   "o": [
+    "impolite",
+    "unlucky",
+    "unclear",
+    "unfair"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"wealthy\"?",
+   "o": [
+    "rich",
+    "healthy",
+    "wise",
+    "famous"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"reduce\"?",
+   "o": [
+    "decrease",
+    "remove",
+    "increase",
+    "replace"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"purpose\"?",
+   "o": [
+    "aim",
+    "method",
+    "result",
+    "doubt"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"vanish\"?",
+   "o": [
+    "disappear",
+    "arrive",
+    "expand",
+    "collapse"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"sufficient\"?",
+   "o": [
+    "enough",
+    "extra",
+    "equal",
+    "empty"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is closest in meaning to \"amazed\"?",
+   "o": [
+    "astonished",
+    "annoyed",
+    "ashamed",
+    "amused"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"increase\"?",
+   "o": [
+    "decrease",
+    "improve",
+    "include",
+    "invent"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"noisy\"?",
+   "o": [
+    "silent",
+    "crowded",
+    "messy",
+    "colourful"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"victory\"?",
+   "o": [
+    "defeat",
+    "battle",
+    "effort",
+    "prize"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"temporary\"?",
+   "o": [
+    "permanent",
+    "sudden",
+    "recent",
+    "modern"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"shallow\"?",
+   "o": [
+    "deep",
+    "wide",
+    "flat",
+    "narrow"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"accept\"?",
+   "o": [
+    "refuse",
+    "receive",
+    "admit",
+    "expect"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"permit\"?",
+   "o": [
+    "forbid",
+    "suggest",
+    "offer",
+    "allow"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"guilty\"?",
+   "o": [
+    "innocent",
+    "honest",
+    "harmless",
+    "careless"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"expand\"?",
+   "o": [
+    "shrink",
+    "stretch",
+    "spread",
+    "extend"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"optimistic\"?",
+   "o": [
+    "pessimistic",
+    "realistic",
+    "enthusiastic",
+    "energetic"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"rough\"?",
+   "o": [
+    "smooth",
+    "hard",
+    "thick",
+    "sharp"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word is the opposite of \"borrow\"?",
+   "o": [
+    "lend",
+    "owe",
+    "keep",
+    "earn"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means to say you are sorry?",
+   "o": [
+    "apologize",
+    "complain",
+    "congratulate",
+    "promise"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means to say that something is good about someone's work?",
+   "o": [
+    "praise",
+    "blame",
+    "warn",
+    "doubt"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means a person who lives next to you?",
+   "o": [
+    "neighbour",
+    "stranger",
+    "relative",
+    "colleague"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means a person you work with?",
+   "o": [
+    "colleague",
+    "customer",
+    "landlord",
+    "tenant"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means money you get back after returning an item?",
+   "o": [
+    "refund",
+    "salary",
+    "discount",
+    "fee"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means money paid regularly to an employee?",
+   "o": [
+    "salary",
+    "fine",
+    "fee",
+    "loan"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means a list of food in a restaurant?",
+   "o": [
+    "menu",
+    "bill",
+    "recipe",
+    "receipt"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means instructions for cooking a dish?",
+   "o": [
+    "recipe",
+    "receipt",
+    "menu",
+    "leaflet"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "The paper that proves you paid for something is a ___.",
+   "o": [
+    "receipt",
+    "recipe",
+    "invitation",
+    "brochure"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "A doctor writes a ___ so you can get medicine.",
+   "o": [
+    "prescription",
+    "subscription",
+    "description",
+    "reservation"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "I would like to ___ a table for two tonight.",
+   "o": [
+    "reserve",
+    "deserve",
+    "preserve",
+    "observe"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "The flight was ___ because of the thick fog.",
+   "o": [
+    "cancelled",
+    "invented",
+    "delivered",
+    "borrowed"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "You should ___ money if you want to buy a house.",
+   "o": [
+    "save",
+    "spend",
+    "waste",
+    "owe"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "She has a lot of ___; she worked there for ten years.",
+   "o": [
+    "experience",
+    "experiment",
+    "expense",
+    "expert"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "We must protect the ___ from pollution.",
+   "o": [
+    "environment",
+    "government",
+    "equipment",
+    "apartment"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "The teacher asked us to ___ attention.",
+   "o": [
+    "pay",
+    "give",
+    "make",
+    "do"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "I need to ___ a decision before Monday.",
+   "o": [
+    "make",
+    "do",
+    "build",
+    "create"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "He ___ a mistake in the last question.",
+   "o": [
+    "made",
+    "did",
+    "took",
+    "gave"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Please ___ me a favour and open the window.",
+   "o": [
+    "do",
+    "make",
+    "give",
+    "take"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "She ___ up smoking last year to protect her health.",
+   "o": [
+    "gave",
+    "took",
+    "made",
+    "got"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "I ran ___ an old friend at the market yesterday.",
+   "o": [
+    "into",
+    "on",
+    "up",
+    "off"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Could you look ___ my cat while I am away?",
+   "o": [
+    "after",
+    "into",
+    "up",
+    "over to"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "We have run ___ of milk, so I will buy some.",
+   "o": [
+    "out",
+    "off",
+    "away",
+    "down"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "He takes ___ his father; they look very alike.",
+   "o": [
+    "after",
+    "over",
+    "off",
+    "up"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "I am looking forward to ___ you next week.",
+   "o": [
+    "seeing",
+    "see",
+    "saw",
+    "seen"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means the place where planes take off and land?",
+   "o": [
+    "runway",
+    "platform",
+    "motorway",
+    "pavement"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word means a journey across the sea by ship?",
+   "o": [
+    "voyage",
+    "flight",
+    "ride",
+    "stroll"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "A very strong wind with heavy rain is a ___.",
+   "o": [
+    "storm",
+    "drought",
+    "frost",
+    "breeze"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "A long period with no rain is a ___.",
+   "o": [
+    "drought",
+    "flood",
+    "blizzard",
+    "shower"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "The people watching a play are the ___.",
+   "o": [
+    "audience",
+    "cast",
+    "crew",
+    "choir"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "A story about a real person's life written by someone else is a ___.",
+   "o": [
+    "biography",
+    "novel",
+    "fable",
+    "diary"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "Which word describes someone who always arrives on time?",
+   "o": [
+    "punctual",
+    "patient",
+    "polite",
+    "private"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"showing great attention to detail and very careful\"?",
+   "o": [
+    "scrupulous",
+    "careless",
+    "impulsive",
+    "indifferent"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"using very few words\"?",
+   "o": [
+    "terse",
+    "verbose",
+    "fluent",
+    "eloquent"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"lasting for a very short time\"?",
+   "o": [
+    "transient",
+    "perpetual",
+    "durable",
+    "chronic"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"present or found everywhere\"?",
+   "o": [
+    "pervasive",
+    "elusive",
+    "sporadic",
+    "obscure"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"eager to learn or ask questions\"?",
+   "o": [
+    "inquisitive",
+    "acquisitive",
+    "repetitive",
+    "sensitive"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"refusing to change one's opinion or behaviour\"?",
+   "o": [
+    "obstinate",
+    "compliant",
+    "hesitant",
+    "docile"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"extremely harmful\" or \"causing great damage\"?",
+   "o": [
+    "detrimental",
+    "beneficial",
+    "trivial",
+    "incidental"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"able to adapt or be used for many purposes\"?",
+   "o": [
+    "versatile",
+    "volatile",
+    "fragmented",
+    "rigid"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"to make a bad situation less severe\"?",
+   "o": [
+    "alleviate",
+    "aggravate",
+    "elevate",
+    "allocate"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"to support a statement with evidence\"?",
+   "o": [
+    "corroborate",
+    "contradict",
+    "speculate",
+    "insinuate"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"to officially end a law or agreement\"?",
+   "o": [
+    "revoke",
+    "evoke",
+    "provoke",
+    "invoke"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"unwilling to do something\"?",
+   "o": [
+    "reluctant",
+    "redundant",
+    "relentless",
+    "reverent"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"not needed because it repeats something\"?",
+   "o": [
+    "redundant",
+    "abundant",
+    "reluctant",
+    "dominant"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"having or showing great knowledge from study\"?",
+   "o": [
+    "erudite",
+    "naive",
+    "shrewd",
+    "crude"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"kind and willing to forgive; not severe\"?",
+   "o": [
+    "lenient",
+    "strict",
+    "latent",
+    "solemn"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"a strong feeling of dislike or hatred\"?",
+   "o": [
+    "animosity",
+    "amnesty",
+    "empathy",
+    "apathy"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"lack of interest or concern\"?",
+   "o": [
+    "apathy",
+    "empathy",
+    "sympathy",
+    "antipathy"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"a short saying that expresses a general truth\"?",
+   "o": [
+    "proverb",
+    "pronoun",
+    "prologue",
+    "preface"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"to secretly listen to a private conversation\"?",
+   "o": [
+    "eavesdrop",
+    "overlook",
+    "oversee",
+    "outwit"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"happening at irregular times\"?",
+   "o": [
+    "sporadic",
+    "periodic",
+    "constant",
+    "seasonal"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"very dry, with little rain\"?",
+   "o": [
+    "arid",
+    "humid",
+    "fertile",
+    "temperate"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"impossible to avoid\"?",
+   "o": [
+    "inevitable",
+    "invisible",
+    "invaluable",
+    "inflexible"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"friendly and pleasant to talk to\"?",
+   "o": [
+    "affable",
+    "aloof",
+    "brusque",
+    "sullen"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"giving a lot of information clearly in a few words\"?",
+   "o": [
+    "succinct",
+    "lengthy",
+    "vague",
+    "rambling"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"to criticize someone severely\"?",
+   "o": [
+    "rebuke",
+    "commend",
+    "console",
+    "appease"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word means \"open to more than one interpretation\"?",
+   "o": [
+    "equivocal",
+    "explicit",
+    "literal",
+    "definite"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"meagre\"?",
+   "o": [
+    "scanty",
+    "plentiful",
+    "generous",
+    "sturdy"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"astute\"?",
+   "o": [
+    "shrewd",
+    "foolish",
+    "gentle",
+    "gloomy"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"lethargic\"?",
+   "o": [
+    "sluggish",
+    "lively",
+    "furious",
+    "fearless"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"serene\"?",
+   "o": [
+    "tranquil",
+    "hectic",
+    "solemn",
+    "timid"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"augment\"?",
+   "o": [
+    "enlarge",
+    "diminish",
+    "arrange",
+    "question"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"hinder\"?",
+   "o": [
+    "obstruct",
+    "hasten",
+    "promote",
+    "observe"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"plausible\"?",
+   "o": [
+    "believable",
+    "doubtless",
+    "absurd",
+    "admirable"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"novice\"?",
+   "o": [
+    "beginner",
+    "expert",
+    "author",
+    "referee"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"lucrative\"?",
+   "o": [
+    "profitable",
+    "costly",
+    "wasteful",
+    "luxurious"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"wary\"?",
+   "o": [
+    "cautious",
+    "weary",
+    "hostile",
+    "curious"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"gratify\"?",
+   "o": [
+    "please",
+    "thank",
+    "forgive",
+    "reward"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"ominous\"?",
+   "o": [
+    "threatening",
+    "promising",
+    "mysterious",
+    "enormous"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"placate\"?",
+   "o": [
+    "soothe",
+    "provoke",
+    "replace",
+    "mislead"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is closest in meaning to \"feasible\"?",
+   "o": [
+    "practicable",
+    "forbidden",
+    "fashionable",
+    "profitable"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"trivial\"?",
+   "o": [
+    "momentous",
+    "petty",
+    "minor",
+    "slight"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"arrogant\"?",
+   "o": [
+    "humble",
+    "haughty",
+    "boastful",
+    "conceited"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"exonerate\"?",
+   "o": [
+    "incriminate",
+    "acquit",
+    "vindicate",
+    "pardon"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"affluent\"?",
+   "o": [
+    "impoverished",
+    "prosperous",
+    "influential",
+    "fluent"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"hostile\"?",
+   "o": [
+    "amicable",
+    "aggressive",
+    "indignant",
+    "defensive"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"obscure\" (unknown)?",
+   "o": [
+    "renowned",
+    "hidden",
+    "vague",
+    "remote"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"vigilant\"?",
+   "o": [
+    "heedless",
+    "alert",
+    "wary",
+    "watchful"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"condemn\"?",
+   "o": [
+    "commend",
+    "censure",
+    "denounce",
+    "convict"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "Which word is the opposite of \"tedious\"?",
+   "o": [
+    "engrossing",
+    "monotonous",
+    "tiresome",
+    "dreary"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "The new evidence ___ his story, so nobody believed him anymore.",
+   "o": [
+    "undermined",
+    "underlined",
+    "underwent",
+    "undertook"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "The committee reached a ___: every member agreed.",
+   "o": [
+    "consensus",
+    "census",
+    "dilemma",
+    "deadlock"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "The medicine had no ___ effects, so she felt completely fine.",
+   "o": [
+    "adverse",
+    "averse",
+    "diverse",
+    "inverse"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "He is ___ to loud noise and always avoids it.",
+   "o": [
+    "averse",
+    "adverse",
+    "immune",
+    "indifferent"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "The hotel offers a free breakfast to ___ its rooms.",
+   "o": [
+    "complement",
+    "compliment",
+    "comply",
+    "implement"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "\"To hit the nail on the head\" means to ___.",
+   "o": [
+    "be exactly right",
+    "work very hard",
+    "make things worse",
+    "lose your temper"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "\"To be on cloud nine\" means to be ___.",
+   "o": [
+    "extremely happy",
+    "very confused",
+    "badly injured",
+    "completely lost"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "\"To call it a day\" means to ___.",
+   "o": [
+    "stop working",
+    "wake up early",
+    "plan a holiday",
+    "set a date"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "\"To cut corners\" means to ___.",
+   "o": [
+    "save effort carelessly",
+    "drive very fast",
+    "trim some paper",
+    "take a walk"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "\"To pull someone's leg\" means to ___.",
+   "o": [
+    "joke with them",
+    "make them fall",
+    "help them walk",
+    "ask for help"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "\"To break the ice\" means to ___.",
+   "o": [
+    "ease social tension",
+    "damage something valuable",
+    "start an argument",
+    "reveal a secret"
+   ],
+   "image": null,
+   "credit": null
+  }
+ ]
+}

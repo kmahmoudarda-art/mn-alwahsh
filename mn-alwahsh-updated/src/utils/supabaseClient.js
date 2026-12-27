@@ -547,6 +547,9 @@ function normalizeRow(row, sourceTable) {
   const rowId = row.id ?? row.question_id ?? row.ID ?? row.rowid
     ?? (row.slot ? `${row.category}|${row.points}|${row.slot}` : null);
 
+  // Sound questions keep their clip's address in image_url.
+  const isSound = /\.(mp3|m4a)(\?|$)/i.test(row.image_url || '');
+
   return {
     id: rowId,
     source_table: sourceTable || TABLE_MAIN,
@@ -555,7 +558,8 @@ function normalizeRow(row, sourceTable) {
     correct: keys[correctPos],
     explanation: row.explanation || '',
     points: row.points,
-    image_url: row.image_url || null,
+    image_url: isSound ? null : (row.image_url || null),
+    audio_url: isSound ? row.image_url : null,
     itunes_id: row.itunes_id || null,
   };
 }
