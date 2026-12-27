@@ -11,7 +11,7 @@ let r = E.newRun({ mode: 'pick', traps: [], hearts: 0 });
 for (let i = 0; i < 90; i++) r = E.resolveQuestion(r, { correct: true }).run;
 assert.ok(r.finished);
 assert.equal(E.finalScore(r), E.MAX_SCORE - 90 * 30); // the perfect run in these tests answers with no time left
-assert.equal(E.MAX_SCORE, 36000 + 9000 + 90 * 30);
+assert.equal(E.MAX_SCORE, 36000 + 5000 + 9000 + 90 * 30);
 assert.equal(E.levelsCompleted(r), 90);
 
 // 200 loss: back 3 (floored at 0), points of those levels removed
@@ -61,7 +61,7 @@ assert.equal(d.helpsUsed, 0);
 assert.equal(E.resolveQuestion(d, { correct: true, doubled: true }).outcome.earned, 400);
 // bonuses shrink with helps and losses, never negative
 let b = { ...E.newRun({ mode: 'pick', traps: [], hearts: 0 }), finished: true, levelPoints: [], helpsUsed: 99, losses: 99 };
-assert.equal(E.finalScore(b), 0);
+assert.equal(E.finalScore(b), 5000); // only the completion bonus is left
 // ── Mystery box ──
 r = E.newRun({ mode: 'pick', traps: [], hearts: 0 });
 for (let i = 0; i < 9; i++) r = E.resolveQuestion(r, { correct: true }).run;

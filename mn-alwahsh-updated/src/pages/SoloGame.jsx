@@ -26,7 +26,7 @@ import { setScreenSecure } from '../utils/nativeBridge';
 import SoloBackdrop from '../components/solo/SoloBackdrop';
 import { springs, TIER, STAGGER, ease } from '../components/solo/soloMotion';
 import {
-  TOTAL_LEVELS, MAX_SCORE, DOUBLE_MULT, HELP_COST_RATE,
+  TOTAL_LEVELS, MAX_SCORE, COMPLETION_BONUS, DOUBLE_MULT, HELP_COST_RATE,
   newRun, tierPoints, resolveQuestion, applyLifeline,
   baseScore, levelSum, helpBonus, lossBonus, finalScore, levelsCompleted,
   canUseLifeline, isTrap, openBox, QUESTION_SECONDS, withdrawRun, HEARTS_MAX, HEARTS_CAP, HEART_EVERY, BOX_EVERY, friendSuggestion, FRIEND_ACCURACY,
@@ -695,7 +695,7 @@ export default function SoloGame() {
           <p>⏱️ لكل سؤال 30 ثانية: إذا انتهى الوقت يُحتسب خطأً، وكل ثانية متبقية عند الإجابة الصحيحة تضيف نقطة.</p>
           <p>☠️ في كل 30 مرحلة سؤال فخ واحد: خطؤه يخصم نقاطاً فقط دون رجوع، ولا تعمل فيه وسائل المساعدة.</p>
           <p>🎁 بعد كل {BOX_EVERY} مراحل صندوق مفاجأة: تفتحه أو تتخطاه دون أن ترى ما بداخله.</p>
-          <p>⭐ بعد المرحلة {TOTAL_LEVELS}: مكافأة بلا مساعدات ومكافأة بلا خسارات. أعلى نتيجة بلا صناديق {MAX_SCORE.toLocaleString('en')} (وفي نمط «كل الفئات» نقاط المراحل ×{ALL_CATEGORIES_MULT}).</p>
+          <p>⭐ بعد المرحلة {TOTAL_LEVELS}: {COMPLETION_BONUS.toLocaleString('en')} نقطة إضافية لإكمال التحدّي، مع مكافأة بلا مساعدات ومكافأة بلا خسارات. أعلى نتيجة بلا صناديق {MAX_SCORE.toLocaleString('en')} (وفي نمط «كل الفئات» نقاط المراحل ×{ALL_CATEGORIES_MULT}).</p>
         </div>
       </div>
       </div>
@@ -911,7 +911,7 @@ export default function SoloGame() {
     const lines = [
       ['نقاط المراحل', levelSum(run)],
       ...(run.bonusPoints !== 0 ? [['صناديق المفاجأة', run.bonusPoints]] : []),
-      ...(run.finished ? [[`مكافأة بلا مساعدات (استخدمت ${run.helpsUsed})`, helpBonus(run)], [`مكافأة بلا خسارات (خسرت ${run.losses})`, lossBonus(run)]] : []),
+      ...(run.finished ? [['مكافأة إكمال المراحل كلها', COMPLETION_BONUS], [`مكافأة بلا مساعدات (استخدمت ${run.helpsUsed})`, helpBonus(run)], [`مكافأة بلا خسارات (خسرت ${run.losses})`, lossBonus(run)]] : []),
     ];
     return shell(
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingTop: 26 }}>
