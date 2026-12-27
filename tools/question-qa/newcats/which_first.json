@@ -1,0 +1,2345 @@
+{
+ "category": "أيها حدث أولاً؟",
+ "rows": [
+  {
+   "points": 200,
+   "q": "اختبر ذاكرتك الزمنية: قارن تواريخ هذه الهيئات والمنظمات، فأيها تأسس قبل غيره؟",
+   "o": [
+    "الاتحاد الدولي لكرة القدم",
+    "منظمة أطباء بلا حدود",
+    "منظمة التجارة العالمية",
+    "الوكالة الدولية للطاقة الذرية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1904 الاتحاد الدولي لكرة القدم [FIFA: DBpedia]; 1971 منظمة أطباء بلا حدود [Médecins Sans Frontières: DBpedia]; 1995 منظمة التجارة العالمية [World Trade Organization: DBpedia]; 1957 الوكالة الدولية للطاقة الذرية [International Atomic Energy Agency: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "من بين هذه الأفلام، أيها عُرض أخيراً؟",
+   "o": [
+    "فيلم حورية البحر",
+    "فيلم بينوكيو",
+    "فيلم سندريلا",
+    "فيلم بياض الثلج"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1989 فيلم حورية البحر [The Little Mermaid (1989 film): DBpedia]; 1940 فيلم بينوكيو [Pinocchio (1940 film): DBpedia]; 1950 فيلم سندريلا [Cinderella (1950 film): DBpedia]; 1937 فيلم بياض الثلج [Snow White and the Seven Dwarfs (1937 film): DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "تأمّل هذه المحطات التاريخية: أيها وقع قبل البقية؟",
+   "o": [
+    "تأسيس مدينة القيروان",
+    "وصول دا غاما للهند",
+    "وصول كولومبوس لأمريكا",
+    "تأسيس مدينة القاهرة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "670 تأسيس مدينة القيروان [Kairouan: DBpedia]; 1498 وصول دا غاما للهند [Vasco da Gama: web search]; 1492 وصول كولومبوس لأمريكا [Voyages of Christopher Columbus: DBpedia]; 969 تأسيس مدينة القاهرة [Cairo: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "أيّ هذه الهيئات والمنظمات تأسس بعد البقية؟",
+   "o": [
+    "حلف شمال الأطلسي",
+    "اللجنة الأولمبية الدولية",
+    "منظمة الإنتربول",
+    "الاتحاد البريدي العالمي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1949 حلف شمال الأطلسي [NATO: DBpedia]; 1894 اللجنة الأولمبية الدولية [International Olympic Committee: DBpedia]; 1923 منظمة الإنتربول [Interpol: DBpedia]; 1874 الاتحاد البريدي العالمي [Universal Postal Union: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه الهيئات والمنظمات، فأيها تأسس أخيراً؟",
+   "o": [
+    "مجلس التعاون الخليجي",
+    "اللجنة الدولية للصليب الأحمر",
+    "الاتحاد البريدي العالمي",
+    "جامعة الدول العربية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1981 مجلس التعاون الخليجي [Gulf Cooperation Council: DBpedia]; 1863 اللجنة الدولية للصليب الأحمر [International Committee of the Red Cross: DBpedia]; 1874 الاتحاد البريدي العالمي [Universal Postal Union: DBpedia]; 1945 جامعة الدول العربية [Arab League: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "أيّ هذه الاكتشافات والسوابق تم أخيراً؟",
+   "o": [
+    "استنساخ النعجة دوللي",
+    "فتح مقبرة توت",
+    "العثور على حجر رشيد",
+    "بلوغ القطب الجنوبي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1996 استنساخ النعجة دوللي [Dolly (sheep): DBpedia]; 1922 فتح مقبرة توت [Discovery of the tomb of Tutankhamun: DBpedia]; 1799 العثور على حجر رشيد [Rosetta Stone: DBpedia]; 1911 بلوغ القطب الجنوبي [Amundsen's South Pole expedition: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "تأمّل هذه المعالم: أيها افتُتح أخيراً؟",
+   "o": [
+    "جسر البوابة الذهبية",
+    "مترو باريس",
+    "قناة السويس",
+    "ساعة بيغ بن"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1937 جسر البوابة الذهبية [Golden Gate Bridge: DBpedia]; 1900 مترو باريس [Paris Métro: DBpedia]; 1869 قناة السويس [Suez Canal: DBpedia]; 1859 ساعة بيغ بن [Big Ben: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "في سباق الزمن: بين هذه الإنجازات، ما الذي تحقق قبل غيره؟",
+   "o": [
+    "هبوط أبولو 11",
+    "رحلة أرتميس الأولى",
+    "إطلاق تلسكوب جيمس ويب",
+    "هبوط فيلة على مذنب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1969 هبوط أبولو 11 [Apollo 11: DBpedia]; 2022 رحلة أرتميس الأولى [Artemis I: Wikidata]; 2021 إطلاق تلسكوب جيمس ويب [James Webb Space Telescope: DBpedia]; 2014 هبوط فيلة على مذنب [Philae (spacecraft): Wikidata]"
+  },
+  {
+   "points": 200,
+   "q": "تحدّي التسلسل: تأمّل هذه الأفلام: أيها عُرض قبل غيره؟",
+   "o": [
+    "فيلم ستيمبوت ويلي",
+    "فيلم العودة للمستقبل",
+    "فيلم علاء الدين",
+    "فيلم وحدي بالمنزل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1928 فيلم ستيمبوت ويلي [Steamboat Willie: DBpedia]; 1985 فيلم العودة للمستقبل [Back to the Future: DBpedia]; 1992 فيلم علاء الدين [Aladdin (1992 Disney film): DBpedia]; 1990 فيلم وحدي بالمنزل [Home Alone: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه المعالم، فأيها افتُتح بعد البقية؟",
+   "o": [
+    "نفق سيكان",
+    "برج سبيس نيدل",
+    "جسر البوابة الذهبية",
+    "قناة بنما"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1988 نفق سيكان [Seikan Tunnel: DBpedia]; 1962 برج سبيس نيدل [Space Needle: DBpedia]; 1937 جسر البوابة الذهبية [Golden Gate Bridge: DBpedia]; 1914 قناة بنما [Panama Canal: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "في سباق الزمن: قارن تواريخ هذه المؤلفات، فأيها نُشر بعد البقية؟",
+   "o": [
+    "ساحر أوز العجيب",
+    "كتاب المبادئ لنيوتن",
+    "كتاب أصل الأنواع",
+    "رواية الفرسان الثلاثة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1900 ساحر أوز العجيب [The Wonderful Wizard of Oz: DBpedia]; 1687 كتاب المبادئ لنيوتن [Philosophiæ Naturalis Principia Mathematica: DBpedia]; 1859 كتاب أصل الأنواع [On the Origin of Species: DBpedia]; 1844 رواية الفرسان الثلاثة [The Three Musketeers: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "تأمّل هذه الأسماء التجارية: أيها انطلق أولاً؟",
+   "o": [
+    "شركة بوينغ",
+    "تطبيق واتساب",
+    "موقع فيسبوك",
+    "موقع يوتيوب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1916 شركة بوينغ [Boeing: DBpedia]; 2009 تطبيق واتساب [WhatsApp: DBpedia]; 2004 موقع فيسبوك [Facebook: DBpedia]; 2005 موقع يوتيوب [YouTube: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "فكّر جيداً: قارن تواريخ هذه المبتكرات، فأيها ظهر قبل البقية؟",
+   "o": [
+    "منطاد الهواء الساخن",
+    "جهاز آيباد",
+    "شعاع الليزر",
+    "مكالمة الهاتف المحمول"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1783 منطاد الهواء الساخن [Montgolfier brothers: web search]; 2010 جهاز آيباد [IPad (1st generation): DBpedia]; 1960 شعاع الليزر [Laser: DBpedia]; 1973 مكالمة الهاتف المحمول [History of mobile phones: web search]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه المحطات التاريخية، فأيها وقع قبل غيره؟",
+   "o": [
+    "فتح القسطنطينية",
+    "بدء الحرب العظمى",
+    "غرق سفينة تيتانيك",
+    "معركة واترلو"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1453 فتح القسطنطينية [Fall of Constantinople: DBpedia]; 1914 بدء الحرب العظمى [World War I: DBpedia]; 1912 غرق سفينة تيتانيك [Sinking of the Titanic: DBpedia]; 1815 معركة واترلو [Battle of Waterloo: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "أيّ هذه الصروح العلمية تأسس أولاً؟",
+   "o": [
+    "الجامع الأزهر",
+    "جامعة برينستون",
+    "جامعة ييل",
+    "جامعة هارفارد"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "970 الجامع الأزهر [Al-Azhar Mosque: DBpedia]; 1746 جامعة برينستون [Princeton University: DBpedia]; 1701 جامعة ييل [Yale University: DBpedia]; 1636 جامعة هارفارد [Harvard University: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "فكّر جيداً: تأمّل هذه الهيئات والمنظمات: أيها تأسس قبل غيره؟",
+   "o": [
+    "الاتحاد البريدي العالمي",
+    "الصندوق العالمي للطبيعة",
+    "منظمة أطباء بلا حدود",
+    "وكالة الفضاء الأوروبية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1874 الاتحاد البريدي العالمي [Universal Postal Union: DBpedia]; 1961 الصندوق العالمي للطبيعة [World Wide Fund for Nature: DBpedia]; 1971 منظمة أطباء بلا حدود [Médecins Sans Frontières: DBpedia]; 1975 وكالة الفضاء الأوروبية [European Space Agency: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "من بين هذه المؤلفات، أيها نُشر أولاً؟",
+   "o": [
+    "رواية الحديقة السرية",
+    "أول أجزاء هاري بوتر",
+    "رواية العجوز والبحر",
+    "رواية مزرعة الحيوان"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1911 رواية الحديقة السرية [The Secret Garden: DBpedia]; 1997 أول أجزاء هاري بوتر [Harry Potter and the Philosopher's Stone: DBpedia]; 1952 رواية العجوز والبحر [The Old Man and the Sea: DBpedia]; 1945 رواية مزرعة الحيوان [Animal Farm: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه الاكتشافات والسوابق، فأيها تم بعد البقية؟",
+   "o": [
+    "ولادة أول طفل أنابيب",
+    "اكتشاف كوكب نبتون",
+    "كشف تركيب الحمض النووي",
+    "اكتشاف كوكب أورانوس"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1978 ولادة أول طفل أنابيب [Louise Brown: DBpedia]; 1846 اكتشاف كوكب نبتون [Discovery of Neptune: DBpedia]; 1953 كشف تركيب الحمض النووي [Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid: DBpedia]; 1781 اكتشاف كوكب أورانوس [Uranus: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "من بين هذه الإنجازات، أيها تحقق أخيراً؟",
+   "o": [
+    "وصول كاسيني لزحل",
+    "رحلة أول عربي للفضاء",
+    "إطلاق محطة مير",
+    "إطلاق سبوتنيك الأول"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2004 وصول كاسيني لزحل [Cassini–Huygens: web search]; 1985 رحلة أول عربي للفضاء [Sultan bin Salman Al Saud: web search]; 1986 إطلاق محطة مير [Mir: DBpedia]; 1957 إطلاق سبوتنيك الأول [Sputnik 1: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "لعشاق التواريخ: بين هذه الأسماء التجارية، ما الذي انطلق بعد غيره؟",
+   "o": [
+    "تطبيق إنستغرام",
+    "شركة إنتل",
+    "شركة ديزني",
+    "شركة نوكيا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2010 تطبيق إنستغرام [Instagram: DBpedia]; 1968 شركة إنتل [Intel: DBpedia]; 1923 شركة ديزني [The Walt Disney Company: DBpedia]; 1865 شركة نوكيا [Nokia: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "في سباق الزمن: لو رتّبنا هذه المؤلفات زمنياً، فأيها نُشر بعد غيره؟",
+   "o": [
+    "رواية الأمير الصغير",
+    "رواية موبي ديك",
+    "أليس في العجائب",
+    "مغامرات توم سوير"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1943 رواية الأمير الصغير [The Little Prince: DBpedia]; 1851 رواية موبي ديك [Moby-Dick: DBpedia]; 1865 أليس في العجائب [Alice's Adventures in Wonderland: DBpedia]; 1876 مغامرات توم سوير [The Adventures of Tom Sawyer: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "اختبر ذاكرتك الزمنية: لو رتّبنا هذه المبتكرات زمنياً، فأيها ظهر قبل البقية؟",
+   "o": [
+    "أقراص الأسبرين",
+    "الدارة المتكاملة",
+    "ألياف النايلون",
+    "الترانزستور"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1899 أقراص الأسبرين [History of aspirin: web search]; 1958 الدارة المتكاملة [Invention of the integrated circuit: web search]; 1935 ألياف النايلون [Nylon: DBpedia]; 1947 الترانزستور [History of the transistor: web search]"
+  },
+  {
+   "points": 200,
+   "q": "في سباق الزمن: تأمّل هذه الهيئات والمنظمات: أيها تأسس أولاً؟",
+   "o": [
+    "الاتحاد الدولي للاتصالات",
+    "عصبة الأمم",
+    "منظمة التعاون الإسلامي",
+    "وكالة الفضاء الأوروبية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1865 الاتحاد الدولي للاتصالات [International Telecommunication Union: DBpedia]; 1920 عصبة الأمم [League of Nations: DBpedia]; 1969 منظمة التعاون الإسلامي [Organisation of Islamic Cooperation: DBpedia]; 1975 وكالة الفضاء الأوروبية [European Space Agency: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "على خط الزمن: لو رتّبنا هذه الأفلام زمنياً، فأيها عُرض قبل البقية؟",
+   "o": [
+    "فيلم بياض الثلج",
+    "فيلم الحديقة الجوراسية",
+    "فيلم كتاب الأدغال",
+    "فيلم حكاية لعبة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1937 فيلم بياض الثلج [Snow White and the Seven Dwarfs (1937 film): DBpedia]; 1993 فيلم الحديقة الجوراسية [Jurassic Park (film): DBpedia]; 1967 فيلم كتاب الأدغال [The Jungle Book (1967 film): DBpedia]; 1995 فيلم حكاية لعبة [Toy Story: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه المبتكرات، فأيها ظهر بعد البقية؟",
+   "o": [
+    "بنطال الجينز",
+    "منطاد الهواء الساخن",
+    "البارومتر الزئبقي",
+    "البطارية الكهربائية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1873 بنطال الجينز [Jeans: web search]; 1783 منطاد الهواء الساخن [Montgolfier brothers: web search]; 1643 البارومتر الزئبقي [Barometer: DBpedia]; 1800 البطارية الكهربائية [Voltaic pile: Wikidata]"
+  },
+  {
+   "points": 200,
+   "q": "اختبر ذاكرتك الزمنية: من بين هذه المبتكرات، أيها ظهر قبل غيره؟",
+   "o": [
+    "السينماتوغراف",
+    "البنسلين",
+    "جهاز آيبود",
+    "القرص المضغوط"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1895 السينماتوغراف [Cinematograph: DBpedia]; 1928 البنسلين [Penicillin: DBpedia]; 2001 جهاز آيبود [IPod: DBpedia]; 1982 القرص المضغوط [Compact disc: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "بين هذه الأسماء التجارية، ما الذي انطلق أخيراً؟",
+   "o": [
+    "طيران الإمارات",
+    "شركة إيكيا",
+    "متجر تيفاني",
+    "شركة سوني"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1985 طيران الإمارات [Emirates (airline): DBpedia]; 1943 شركة إيكيا [IKEA: DBpedia]; 1837 متجر تيفاني [Tiffany & Co.: DBpedia]; 1946 شركة سوني [Sony: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "بين هذه المبتكرات، ما الذي ظهر أخيراً؟",
+   "o": [
+    "الفونوغراف",
+    "الدراجة الخشبية",
+    "سماعة الطبيب",
+    "لقاح الجدري"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1877 الفونوغراف [Phonograph: DBpedia]; 1817 الدراجة الخشبية [Dandy horse: DBpedia]; 1816 سماعة الطبيب [Stethoscope: DBpedia]; 1796 لقاح الجدري [Smallpox vaccine: web search]"
+  },
+  {
+   "points": 200,
+   "q": "في سباق الزمن: أيّ هذه المعالم افتُتح بعد غيره؟",
+   "o": [
+    "نفق المانش",
+    "جسر بروكلين",
+    "برج سبيس نيدل",
+    "مجسم الأتوميوم"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1994 نفق المانش [Channel Tunnel: DBpedia]; 1883 جسر بروكلين [Brooklyn Bridge: DBpedia]; 1962 برج سبيس نيدل [Space Needle: DBpedia]; 1958 مجسم الأتوميوم [Atomium: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "من بين هذه المؤلفات، أيها نُشر قبل البقية؟",
+   "o": [
+    "رواية دون كيخوته",
+    "رواية مزرعة الحيوان",
+    "رواية دراكولا",
+    "رواية الحرب والسلام"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1605 رواية دون كيخوته [Don Quixote: DBpedia]; 1945 رواية مزرعة الحيوان [Animal Farm: DBpedia]; 1897 رواية دراكولا [Dracula: DBpedia]; 1869 رواية الحرب والسلام [War and Peace: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "في سباق الزمن: بين هذه الأسماء التجارية، ما الذي انطلق قبل البقية؟",
+   "o": [
+    "شركة إيكيا",
+    "موقع فيسبوك",
+    "منصة تويتر",
+    "شركة إنتل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1943 شركة إيكيا [IKEA: DBpedia]; 2004 موقع فيسبوك [Facebook: DBpedia]; 2006 منصة تويتر [Twitter: DBpedia]; 1968 شركة إنتل [Intel: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "فكّر جيداً: بين هذه الأسماء التجارية، ما الذي انطلق أولاً؟",
+   "o": [
+    "شركة ديزني",
+    "محرك غوغل",
+    "مقاهي ستاربكس",
+    "موقع فيسبوك"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1923 شركة ديزني [The Walt Disney Company: DBpedia]; 1998 محرك غوغل [Google: DBpedia]; 1971 مقاهي ستاربكس [Starbucks: DBpedia]; 2004 موقع فيسبوك [Facebook: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "اختبر ذاكرتك الزمنية: بين هذه المعالم، ما الذي افتُتح قبل البقية؟",
+   "o": [
+    "برج إيفل",
+    "مترو دبي",
+    "جسر ميو المعلق",
+    "مترو القاهرة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1889 برج إيفل [Eiffel Tower: DBpedia]; 2009 مترو دبي [Dubai Metro: DBpedia]; 2004 جسر ميو المعلق [Millau Viaduct: DBpedia]; 1987 مترو القاهرة [Cairo Metro: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه الاكتشافات والسوابق، فأيها تم قبل البقية؟",
+   "o": [
+    "العثور على حجر رشيد",
+    "أول زراعة كلية ناجحة",
+    "اكتشاف كوكب بلوتو",
+    "كشف تركيب الحمض النووي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1799 العثور على حجر رشيد [Rosetta Stone: DBpedia]; 1954 أول زراعة كلية ناجحة [Kidney transplantation: web search]; 1930 اكتشاف كوكب بلوتو [Pluto: DBpedia]; 1953 كشف تركيب الحمض النووي [Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "اختبر ذاكرتك الزمنية: بين هذه الأفلام، ما الذي عُرض أولاً؟",
+   "o": [
+    "فيلم صوت الموسيقى",
+    "فيلم الأسد الملك",
+    "فيلم خلطبيطة بالصلصة",
+    "فيلم قلباً وقالباً"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1965 فيلم صوت الموسيقى [The Sound of Music (film): DBpedia]; 1994 فيلم الأسد الملك [The Lion King: DBpedia]; 2007 فيلم خلطبيطة بالصلصة [Ratatouille (film): DBpedia]; 2015 فيلم قلباً وقالباً [Inside Out (2015 film): DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "على خط الزمن: أيّ هذه المعالم افتُتح أولاً؟",
+   "o": [
+    "مترو لندن",
+    "هرم اللوفر",
+    "مبنى إمباير ستيت",
+    "جسر البرج"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1863 مترو لندن [London Underground: DBpedia]; 1989 هرم اللوفر [Louvre Pyramid: DBpedia]; 1931 مبنى إمباير ستيت [Empire State Building: DBpedia]; 1894 جسر البرج [Tower Bridge: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "لعشاق التواريخ: بين هذه المؤلفات، ما الذي نُشر أولاً؟",
+   "o": [
+    "رواية الحرب والسلام",
+    "رواية الخيميائي",
+    "رواية العجوز والبحر",
+    "ساحر أوز العجيب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1869 رواية الحرب والسلام [War and Peace: DBpedia]; 1988 رواية الخيميائي [The Alchemist (novel): DBpedia]; 1952 رواية العجوز والبحر [The Old Man and the Sea: DBpedia]; 1900 ساحر أوز العجيب [The Wonderful Wizard of Oz: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "تحدّي التسلسل: أيّ هذه المبتكرات ظهر قبل غيره؟",
+   "o": [
+    "فرن المايكروويف",
+    "مكالمة الهاتف المحمول",
+    "رمز الاستجابة السريعة",
+    "هاتف آيفون"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1945 فرن المايكروويف [Microwave oven: Wikidata]; 1973 مكالمة الهاتف المحمول [History of mobile phones: web search]; 1994 رمز الاستجابة السريعة [QR code: DBpedia]; 2007 هاتف آيفون [IPhone (1st generation): DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "لو رتّبنا هذه الاكتشافات والسوابق زمنياً، فأيها تم قبل غيره؟",
+   "o": [
+    "وصف هوك للخلية",
+    "اكتشاف الإلكترون",
+    "رصد الأمواج الثقالية",
+    "اكتشاف كوكب أورانوس"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1665 وصف هوك للخلية [Micrographia: DBpedia]; 1897 اكتشاف الإلكترون [Electron: DBpedia]; 2015 رصد الأمواج الثقالية [First observation of gravitational waves: DBpedia]; 1781 اكتشاف كوكب أورانوس [Uranus: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "لعشاق التواريخ: قارن تواريخ هذه الإنجازات، فأيها تحقق أولاً؟",
+   "o": [
+    "أول سير فضائي",
+    "هبوط مركبة كيوريوسيتي",
+    "رحلة أول عربي للفضاء",
+    "إطلاق مسبار الأمل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1965 أول سير فضائي [Voskhod 2: DBpedia]; 2012 هبوط مركبة كيوريوسيتي [Curiosity (rover): DBpedia]; 1985 رحلة أول عربي للفضاء [Sultan bin Salman Al Saud: web search]; 2020 إطلاق مسبار الأمل [Emirates Mars Mission: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه المحطات التاريخية، فأيها وقع بعد غيره؟",
+   "o": [
+    "تأسيس سانت بطرسبرغ",
+    "سقوط بغداد للمغول",
+    "معركة ليبانتو",
+    "تأسيس مدينة القاهرة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1703 تأسيس سانت بطرسبرغ [Saint Petersburg: DBpedia]; 1258 سقوط بغداد للمغول [Siege of Baghdad (1258): DBpedia]; 1571 معركة ليبانتو [Battle of Lepanto: DBpedia]; 969 تأسيس مدينة القاهرة [Cairo: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "بين هذه المحطات التاريخية، ما الذي وقع أولاً؟",
+   "o": [
+    "وثيقة الماغنا كارتا",
+    "معركة ليبانتو",
+    "حريق لندن الكبير",
+    "سقوط جدار برلين"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1215 وثيقة الماغنا كارتا [Magna Carta: DBpedia]; 1571 معركة ليبانتو [Battle of Lepanto: DBpedia]; 1666 حريق لندن الكبير [Great Fire of London: DBpedia]; 1989 سقوط جدار برلين [Fall of the Berlin Wall: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "لعشاق التواريخ: من بين هذه المعالم، أيها افتُتح قبل البقية؟",
+   "o": [
+    "جسر ميناء سيدني",
+    "مترو دبي",
+    "برج سبيس نيدل",
+    "برج سي إن"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1932 جسر ميناء سيدني [Sydney Harbour Bridge: DBpedia]; 2009 مترو دبي [Dubai Metro: DBpedia]; 1962 برج سبيس نيدل [Space Needle: DBpedia]; 1976 برج سي إن [CN Tower: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "فكّر جيداً: قارن تواريخ هذه الأفلام، فأيها عُرض قبل البقية؟",
+   "o": [
+    "فيلم بينوكيو",
+    "فيلم حكاية لعبة",
+    "فيلم إي تي",
+    "فيلم العودة للمستقبل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1940 فيلم بينوكيو [Pinocchio (1940 film): DBpedia]; 1995 فيلم حكاية لعبة [Toy Story: DBpedia]; 1982 فيلم إي تي [E.T. the Extra-Terrestrial: DBpedia]; 1985 فيلم العودة للمستقبل [Back to the Future: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "اختبر ذاكرتك الزمنية: أيّ هذه المؤلفات نُشر أخيراً؟",
+   "o": [
+    "رواية فرانكنشتاين",
+    "رحلات جاليفر",
+    "رواية دون كيخوته",
+    "رواية روبنسون كروزو"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1818 رواية فرانكنشتاين [Frankenstein: DBpedia]; 1726 رحلات جاليفر [Gulliver's Travels: DBpedia]; 1605 رواية دون كيخوته [Don Quixote: DBpedia]; 1719 رواية روبنسون كروزو [Robinson Crusoe: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "فكّر جيداً: تأمّل هذه الأسماء التجارية: أيها انطلق قبل غيره؟",
+   "o": [
+    "شركة سوني",
+    "تطبيق إنستغرام",
+    "موقع يوتيوب",
+    "متجر أمازون"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1946 شركة سوني [Sony: DBpedia]; 2010 تطبيق إنستغرام [Instagram: DBpedia]; 2005 موقع يوتيوب [YouTube: DBpedia]; 1994 متجر أمازون [Amazon (company): DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "بين هذه الأفلام، ما الذي عُرض بعد البقية؟",
+   "o": [
+    "فيلم الفك المفترس",
+    "فيلم ساحر أوز",
+    "فيلم بامبي",
+    "فيلم ستيمبوت ويلي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1975 فيلم الفك المفترس [Jaws (film): DBpedia]; 1939 فيلم ساحر أوز [The Wizard of Oz: DBpedia]; 1942 فيلم بامبي [Bambi: DBpedia]; 1928 فيلم ستيمبوت ويلي [Steamboat Willie: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "في سباق الزمن: من بين هذه المعالم، أيها افتُتح أولاً؟",
+   "o": [
+    "قوس غيتواي",
+    "نفق سيكان",
+    "جسر الملك فهد",
+    "نفق غوتهارد الأساسي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1965 قوس غيتواي [Gateway Arch: DBpedia]; 1988 نفق سيكان [Seikan Tunnel: DBpedia]; 1986 جسر الملك فهد [King Fahd Causeway: DBpedia]; 2016 نفق غوتهارد الأساسي [Gotthard Base Tunnel: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "على خط الزمن: تأمّل هذه المحطات التاريخية: أيها وقع بعد غيره؟",
+   "o": [
+    "حريق لندن الكبير",
+    "وصول دا غاما للهند",
+    "معركة عين جالوت",
+    "سقوط بغداد للمغول"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1666 حريق لندن الكبير [Great Fire of London: DBpedia]; 1498 وصول دا غاما للهند [Vasco da Gama: web search]; 1260 معركة عين جالوت [Battle of Ain Jalut: DBpedia]; 1258 سقوط بغداد للمغول [Siege of Baghdad (1258): DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "فكّر جيداً: بين هذه المبتكرات، ما الذي ظهر قبل البقية؟",
+   "o": [
+    "البطارية الكهربائية",
+    "مكيف الهواء",
+    "الطائرة",
+    "الهاتف"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1800 البطارية الكهربائية [Voltaic pile: Wikidata]; 1902 مكيف الهواء [Air conditioning: DBpedia]; 1903 الطائرة [Wright Flyer: DBpedia]; 1876 الهاتف [Invention of the telephone: Wikidata]"
+  },
+  {
+   "points": 200,
+   "q": "تحدّي التسلسل: بين هذه المبتكرات، ما الذي ظهر أخيراً؟",
+   "o": [
+    "التصوير الداغيري",
+    "التلسكوب",
+    "لقاح الجدري",
+    "البارومتر الزئبقي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1839 التصوير الداغيري [Daguerreotype: DBpedia]; 1608 التلسكوب [History of the telescope: web search]; 1796 لقاح الجدري [Smallpox vaccine: web search]; 1643 البارومتر الزئبقي [Barometer: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "أيّ هذه الصروح العلمية تأسس بعد البقية؟",
+   "o": [
+    "جامعة القاهرة",
+    "جامعة هارفارد",
+    "معهد ماساتشوستس للتقنية",
+    "جامعة كامبريدج"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1908 جامعة القاهرة [Cairo University: DBpedia]; 1636 جامعة هارفارد [Harvard University: DBpedia]; 1861 معهد ماساتشوستس للتقنية [Massachusetts Institute of Technology: DBpedia]; 1209 جامعة كامبريدج [University of Cambridge: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "تأمّل هذه المبتكرات: أيها ظهر بعد غيره؟",
+   "o": [
+    "مكالمة الهاتف المحمول",
+    "سيارة بنز",
+    "أقراص الأسبرين",
+    "منطاد الهواء الساخن"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1973 مكالمة الهاتف المحمول [History of mobile phones: web search]; 1886 سيارة بنز [Benz Patent-Motorwagen: DBpedia]; 1899 أقراص الأسبرين [History of aspirin: web search]; 1783 منطاد الهواء الساخن [Montgolfier brothers: web search]"
+  },
+  {
+   "points": 200,
+   "q": "على خط الزمن: أيّ هذه الأفلام عُرض أخيراً؟",
+   "o": [
+    "فيلم ملكة الثلج",
+    "فيلم الأسد الملك",
+    "فيلم حورية البحر",
+    "فيلم ساحر أوز"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2013 فيلم ملكة الثلج [Frozen (2013 film): DBpedia]; 1994 فيلم الأسد الملك [The Lion King: DBpedia]; 1989 فيلم حورية البحر [The Little Mermaid (1989 film): DBpedia]; 1939 فيلم ساحر أوز [The Wizard of Oz: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "تأمّل هذه الصروح العلمية: أيها تأسس قبل غيره؟",
+   "o": [
+    "جامعة كامبريدج",
+    "جامعة شيكاغو",
+    "جامعة ييل",
+    "جامعة الإمارات"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1209 جامعة كامبريدج [University of Cambridge: DBpedia]; 1890 جامعة شيكاغو [University of Chicago: DBpedia]; 1701 جامعة ييل [Yale University: DBpedia]; 1976 جامعة الإمارات [United Arab Emirates University: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "على خط الزمن: قارن تواريخ هذه المحطات التاريخية، فأيها وقع أخيراً؟",
+   "o": [
+    "معركة هاستينغز",
+    "تأسيس مدينة القيروان",
+    "تأسيس مدينة القاهرة",
+    "تأسيس مدينة بغداد"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1066 معركة هاستينغز [Battle of Hastings: DBpedia]; 670 تأسيس مدينة القيروان [Kairouan: DBpedia]; 969 تأسيس مدينة القاهرة [Cairo: DBpedia]; 762 تأسيس مدينة بغداد [Baghdad: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "لعشاق التواريخ: بين هذه الأسماء التجارية، ما الذي انطلق بعد البقية؟",
+   "o": [
+    "شركة مايكروسوفت",
+    "شركة سامسونج",
+    "متجر تيفاني",
+    "شركة تويوتا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1975 شركة مايكروسوفت [Microsoft: DBpedia]; 1938 شركة سامسونج [Samsung: DBpedia]; 1837 متجر تيفاني [Tiffany & Co.: DBpedia]; 1937 شركة تويوتا [Toyota: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "قارن تواريخ هذه المحطات التاريخية، فأيها وقع قبل البقية؟",
+   "o": [
+    "معركة ليبانتو",
+    "تأسيس سانت بطرسبرغ",
+    "استسلام اليابان",
+    "غرق سفينة تيتانيك"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1571 معركة ليبانتو [Battle of Lepanto: DBpedia]; 1703 تأسيس سانت بطرسبرغ [Saint Petersburg: DBpedia]; 1945 استسلام اليابان [World War II: Wikidata]; 1912 غرق سفينة تيتانيك [Sinking of the Titanic: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "تأمّل هذه المعالم: أيها افتُتح بعد البقية؟",
+   "o": [
+    "سد هوفر",
+    "مترو باريس",
+    "قناة بنما",
+    "تمثال الحرية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1936 سد هوفر [Hoover Dam: DBpedia]; 1900 مترو باريس [Paris Métro: DBpedia]; 1914 قناة بنما [Panama Canal: DBpedia]; 1886 تمثال الحرية [Statue of Liberty: DBpedia]"
+  },
+  {
+   "points": 200,
+   "q": "لو رتّبنا هذه المؤلفات زمنياً، فأيها نُشر أولاً؟",
+   "o": [
+    "رواية روبنسون كروزو",
+    "رواية الخيميائي",
+    "رواية الأمير الصغير",
+    "قصص ويني الدبدوب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1719 رواية روبنسون كروزو [Robinson Crusoe: DBpedia]; 1988 رواية الخيميائي [The Alchemist (novel): DBpedia]; 1943 رواية الأمير الصغير [The Little Prince: DBpedia]; 1926 قصص ويني الدبدوب [Winnie-the-Pooh (book): DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه الأفلام: أيها عُرض أولاً؟",
+   "o": [
+    "فيلم وحدي بالمنزل",
+    "فيلم البحث عن نيمو",
+    "فيلم قلباً وقالباً",
+    "فيلم ملكة الثلج"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1990 فيلم وحدي بالمنزل [Home Alone: DBpedia]; 2003 فيلم البحث عن نيمو [Finding Nemo: DBpedia]; 2015 فيلم قلباً وقالباً [Inside Out (2015 film): DBpedia]; 2013 فيلم ملكة الثلج [Frozen (2013 film): DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه الإنجازات، ما الذي تحقق بعد غيره؟",
+   "o": [
+    "إطلاق محطة مير",
+    "إطلاق سبوتنيك الأول",
+    "رحلة فالنتينا تيريشكوفا",
+    "هبوط فايكنغ المريخي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1986 إطلاق محطة مير [Mir: DBpedia]; 1957 إطلاق سبوتنيك الأول [Sputnik 1: DBpedia]; 1963 رحلة فالنتينا تيريشكوفا [Vostok 6: DBpedia]; 1976 هبوط فايكنغ المريخي [Viking 1: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه المبتكرات: أيها ظهر أخيراً؟",
+   "o": [
+    "دبوس الأمان",
+    "التلسكوب",
+    "سماعة الطبيب",
+    "التصوير الداغيري"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1849 دبوس الأمان [Safety pin: DBpedia]; 1608 التلسكوب [History of the telescope: web search]; 1816 سماعة الطبيب [Stethoscope: DBpedia]; 1839 التصوير الداغيري [Daguerreotype: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "لعشاق التواريخ: بين هذه الإنجازات، ما الذي تحقق قبل غيره؟",
+   "o": [
+    "رحلة يوري غاغارين",
+    "وصول كاسيني لزحل",
+    "بدء بناء المحطة الدولية",
+    "هبوط فايكنغ المريخي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1961 رحلة يوري غاغارين [Vostok 1: DBpedia]; 2004 وصول كاسيني لزحل [Cassini–Huygens: web search]; 1998 بدء بناء المحطة الدولية [International Space Station: DBpedia]; 1976 هبوط فايكنغ المريخي [Viking 1: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه المعالم: أيها افتُتح بعد غيره؟",
+   "o": [
+    "برج خليفة",
+    "برج إيفل",
+    "جسر الملك فهد",
+    "نفق المانش"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2010 برج خليفة [Burj Khalifa: DBpedia]; 1889 برج إيفل [Eiffel Tower: DBpedia]; 1986 جسر الملك فهد [King Fahd Causeway: DBpedia]; 1994 نفق المانش [Channel Tunnel: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "قارن تواريخ هذه الصروح العلمية، فأيها تأسس بعد البقية؟",
+   "o": [
+    "جامعة الإمارات",
+    "الجامعة الأردنية",
+    "جامعة ييل",
+    "الجامع الأزهر"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1976 جامعة الإمارات [United Arab Emirates University: DBpedia]; 1962 الجامعة الأردنية [University of Jordan: DBpedia]; 1701 جامعة ييل [Yale University: DBpedia]; 970 الجامع الأزهر [Al-Azhar Mosque: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "قارن تواريخ هذه الأفلام، فأيها عُرض بعد البقية؟",
+   "o": [
+    "فيلم شريك",
+    "فيلم وحدي بالمنزل",
+    "فيلم حورية البحر",
+    "فيلم ماري بوبينز"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2001 فيلم شريك [Shrek: DBpedia]; 1990 فيلم وحدي بالمنزل [Home Alone: DBpedia]; 1989 فيلم حورية البحر [The Little Mermaid (1989 film): DBpedia]; 1964 فيلم ماري بوبينز [Mary Poppins (film): DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه المعالم افتُتح أولاً؟",
+   "o": [
+    "السد العالي",
+    "عجلة عين لندن",
+    "برج خليفة",
+    "سد إيتايبو"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1970 السد العالي [Aswan Dam: DBpedia]; 2000 عجلة عين لندن [London Eye: DBpedia]; 2010 برج خليفة [Burj Khalifa: DBpedia]; 1984 سد إيتايبو [Itaipu Dam: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه المعالم: أيها افتُتح قبل غيره؟",
+   "o": [
+    "مجسم الأتوميوم",
+    "برج خليفة",
+    "مترو دبي",
+    "السد العالي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1958 مجسم الأتوميوم [Atomium: DBpedia]; 2010 برج خليفة [Burj Khalifa: DBpedia]; 2009 مترو دبي [Dubai Metro: DBpedia]; 1970 السد العالي [Aswan Dam: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه الأفلام، ما الذي عُرض بعد غيره؟",
+   "o": [
+    "فيلم الفك المفترس",
+    "فيلم بامبي",
+    "فيلم بياض الثلج",
+    "فيلم صوت الموسيقى"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1975 فيلم الفك المفترس [Jaws (film): DBpedia]; 1942 فيلم بامبي [Bambi: DBpedia]; 1937 فيلم بياض الثلج [Snow White and the Seven Dwarfs (1937 film): DBpedia]; 1965 فيلم صوت الموسيقى [The Sound of Music (film): DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه الاكتشافات والسوابق: أيها تم بعد البقية؟",
+   "o": [
+    "اكتشاف كوكب بلوتو",
+    "اكتشاف كوكب نبتون",
+    "اكتشاف فصائل الدم",
+    "اكتشاف هرمون الأنسولين"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1930 اكتشاف كوكب بلوتو [Pluto: DBpedia]; 1846 اكتشاف كوكب نبتون [Discovery of Neptune: DBpedia]; 1901 اكتشاف فصائل الدم [ABO blood group system: web search]; 1921 اكتشاف هرمون الأنسولين [Insulin: web search]"
+  },
+  {
+   "points": 400,
+   "q": "قارن تواريخ هذه الإنجازات، فأيها تحقق قبل البقية؟",
+   "o": [
+    "هبوط مسبار باثفايندر",
+    "رحلة أرتميس الأولى",
+    "مرور نيوهورايزنز ببلوتو",
+    "هبوط فيلة على مذنب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1997 هبوط مسبار باثفايندر [Mars Pathfinder: DBpedia]; 2022 رحلة أرتميس الأولى [Artemis I: Wikidata]; 2015 مرور نيوهورايزنز ببلوتو [New Horizons: web search]; 2014 هبوط فيلة على مذنب [Philae (spacecraft): Wikidata]"
+  },
+  {
+   "points": 400,
+   "q": "لو رتّبنا هذه الأسماء التجارية زمنياً، فأيها انطلق بعد البقية؟",
+   "o": [
+    "شركة سامسونج",
+    "شركة نينتندو",
+    "شركة فورد",
+    "شركة ديزني"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1938 شركة سامسونج [Samsung: DBpedia]; 1889 شركة نينتندو [Nintendo: DBpedia]; 1903 شركة فورد [Ford Motor Company: DBpedia]; 1923 شركة ديزني [The Walt Disney Company: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه الأفلام عُرض أولاً؟",
+   "o": [
+    "فيلم كتاب الأدغال",
+    "فيلم البحث عن نيمو",
+    "فيلم الأسد الملك",
+    "فيلم حرب النجوم"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1967 فيلم كتاب الأدغال [The Jungle Book (1967 film): DBpedia]; 2003 فيلم البحث عن نيمو [Finding Nemo: DBpedia]; 1994 فيلم الأسد الملك [The Lion King: DBpedia]; 1977 فيلم حرب النجوم [Star Wars (film): DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه الهيئات والمنظمات: أيها تأسس بعد غيره؟",
+   "o": [
+    "منظمة التعاون الإسلامي",
+    "منظمة أوبك",
+    "منظمة العمل الدولية",
+    "منظمة الصحة العالمية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1969 منظمة التعاون الإسلامي [Organisation of Islamic Cooperation: DBpedia]; 1960 منظمة أوبك [OPEC: DBpedia]; 1919 منظمة العمل الدولية [International Labour Organization: DBpedia]; 1948 منظمة الصحة العالمية [World Health Organization: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "اختبر ذاكرتك الزمنية: أيّ هذه المبتكرات ظهر قبل البقية؟",
+   "o": [
+    "المعالج الدقيق",
+    "جهاز آيبود",
+    "القرص المضغوط",
+    "رمز الاستجابة السريعة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1971 المعالج الدقيق [Intel 4004: DBpedia]; 2001 جهاز آيبود [IPod: DBpedia]; 1982 القرص المضغوط [Compact disc: DBpedia]; 1994 رمز الاستجابة السريعة [QR code: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "لو رتّبنا هذه الهيئات والمنظمات زمنياً، فأيها تأسس بعد غيره؟",
+   "o": [
+    "منظمة أوبك",
+    "منظمة الإنتربول",
+    "منظمة العمل الدولية",
+    "منظمة الصحة العالمية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1960 منظمة أوبك [OPEC: DBpedia]; 1923 منظمة الإنتربول [Interpol: DBpedia]; 1919 منظمة العمل الدولية [International Labour Organization: DBpedia]; 1948 منظمة الصحة العالمية [World Health Organization: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه البدايات الرياضية سُجِّل بعد البقية؟",
+   "o": [
+    "أول مونديال للرجبي",
+    "أولمبياد أثينا الحديث",
+    "بطولة ويمبلدون الأولى",
+    "أول كأس للخليج"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1987 أول مونديال للرجبي [1987 Rugby World Cup: DBpedia]; 1896 أولمبياد أثينا الحديث [1896 Summer Olympics: DBpedia]; 1877 بطولة ويمبلدون الأولى [1877 Wimbledon Championship: DBpedia]; 1970 أول كأس للخليج [1st Arabian Gulf Cup: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه المؤلفات نُشر بعد البقية؟",
+   "o": [
+    "رواية أوليفر تويست",
+    "رواية دون كيخوته",
+    "رواية فرانكنشتاين",
+    "كتاب المبادئ لنيوتن"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1838 رواية أوليفر تويست [Oliver Twist: DBpedia]; 1605 رواية دون كيخوته [Don Quixote: DBpedia]; 1818 رواية فرانكنشتاين [Frankenstein: DBpedia]; 1687 كتاب المبادئ لنيوتن [Philosophiæ Naturalis Principia Mathematica: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه المحطات التاريخية: أيها وقع أخيراً؟",
+   "o": [
+    "تتويج نابليون إمبراطوراً",
+    "تأسيس سانت بطرسبرغ",
+    "تأسيس مدينة القاهرة",
+    "إعلان استقلال أمريكا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1804 تتويج نابليون إمبراطوراً [Coronation of Napoleon: DBpedia]; 1703 تأسيس سانت بطرسبرغ [Saint Petersburg: DBpedia]; 969 تأسيس مدينة القاهرة [Cairo: DBpedia]; 1776 إعلان استقلال أمريكا [United States Declaration of Independence: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه الهيئات والمنظمات، ما الذي تأسس أولاً؟",
+   "o": [
+    "اللجنة الدولية للصليب الأحمر",
+    "مجلس التعاون الخليجي",
+    "الاتحاد البريدي العالمي",
+    "الوكالة الدولية للطاقة الذرية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1863 اللجنة الدولية للصليب الأحمر [International Committee of the Red Cross: DBpedia]; 1981 مجلس التعاون الخليجي [Gulf Cooperation Council: DBpedia]; 1874 الاتحاد البريدي العالمي [Universal Postal Union: DBpedia]; 1957 الوكالة الدولية للطاقة الذرية [International Atomic Energy Agency: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه الاكتشافات والسوابق، ما الذي تم قبل البقية؟",
+   "o": [
+    "بلوغ القطب الجنوبي",
+    "ولادة أول طفل أنابيب",
+    "استنساخ النعجة دوللي",
+    "اكتشاف هرمون الأنسولين"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1911 بلوغ القطب الجنوبي [Amundsen's South Pole expedition: DBpedia]; 1978 ولادة أول طفل أنابيب [Louise Brown: DBpedia]; 1996 استنساخ النعجة دوللي [Dolly (sheep): DBpedia]; 1921 اكتشاف هرمون الأنسولين [Insulin: web search]"
+  },
+  {
+   "points": 400,
+   "q": "قارن تواريخ هذه المؤلفات، فأيها نُشر قبل البقية؟",
+   "o": [
+    "رواية كبرياء وهوى",
+    "رواية أوليفر تويست",
+    "رواية الفرسان الثلاثة",
+    "رواية موبي ديك"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1813 رواية كبرياء وهوى [Pride and Prejudice: DBpedia]; 1838 رواية أوليفر تويست [Oliver Twist: DBpedia]; 1844 رواية الفرسان الثلاثة [The Three Musketeers: DBpedia]; 1851 رواية موبي ديك [Moby-Dick: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه الصروح العلمية: أيها تأسس بعد البقية؟",
+   "o": [
+    "جامعة الكويت",
+    "معهد ماساتشوستس للتقنية",
+    "جامعة برينستون",
+    "جامعة الملك سعود"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1966 جامعة الكويت [Kuwait University: DBpedia]; 1861 معهد ماساتشوستس للتقنية [Massachusetts Institute of Technology: DBpedia]; 1746 جامعة برينستون [Princeton University: DBpedia]; 1957 جامعة الملك سعود [King Saud University: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه الأسماء التجارية، ما الذي انطلق قبل غيره؟",
+   "o": [
+    "مشروب كوكاكولا",
+    "شركة تويوتا",
+    "موقع يوتيوب",
+    "شركة فورد"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1886 مشروب كوكاكولا [Coca-Cola: DBpedia]; 1937 شركة تويوتا [Toyota: DBpedia]; 2005 موقع يوتيوب [YouTube: DBpedia]; 1903 شركة فورد [Ford Motor Company: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه البدايات الرياضية، ما الذي سُجِّل بعد البقية؟",
+   "o": [
+    "كأس العالم الأول",
+    "طواف فرنسا الأول",
+    "ابتكار الكرة الطائرة",
+    "كوبا أمريكا الأولى"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1930 كأس العالم الأول [1930 FIFA World Cup: DBpedia]; 1903 طواف فرنسا الأول [1903 Tour de France: DBpedia]; 1895 ابتكار الكرة الطائرة [Volleyball: DBpedia]; 1916 كوبا أمريكا الأولى [1916 South American Championship: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه الأسماء التجارية انطلق بعد غيره؟",
+   "o": [
+    "محرك غوغل",
+    "طيران الإمارات",
+    "شركة إنتل",
+    "شركة فورد"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1998 محرك غوغل [Google: DBpedia]; 1985 طيران الإمارات [Emirates (airline): DBpedia]; 1968 شركة إنتل [Intel: DBpedia]; 1903 شركة فورد [Ford Motor Company: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه المعالم افتُتح قبل البقية؟",
+   "o": [
+    "هرم اللوفر",
+    "نفق غوتهارد الأساسي",
+    "جسر ميو المعلق",
+    "فندق برج العرب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1989 هرم اللوفر [Louvre Pyramid: DBpedia]; 2016 نفق غوتهارد الأساسي [Gotthard Base Tunnel: DBpedia]; 2004 جسر ميو المعلق [Millau Viaduct: DBpedia]; 1999 فندق برج العرب [Burj Al Arab: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه المؤلفات، ما الذي نُشر قبل غيره؟",
+   "o": [
+    "كتاب أصل الأنواع",
+    "رواية الهوبيت",
+    "رواية جزيرة الكنز",
+    "رواية الحرب والسلام"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1859 كتاب أصل الأنواع [On the Origin of Species: DBpedia]; 1937 رواية الهوبيت [The Hobbit: DBpedia]; 1883 رواية جزيرة الكنز [Treasure Island: DBpedia]; 1869 رواية الحرب والسلام [War and Peace: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه المحطات التاريخية: أيها وقع بعد البقية؟",
+   "o": [
+    "وصول كولومبوس لأمريكا",
+    "تأسيس مدينة القيروان",
+    "تأسيس مدينة بغداد",
+    "فتح القسطنطينية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1492 وصول كولومبوس لأمريكا [Voyages of Christopher Columbus: DBpedia]; 670 تأسيس مدينة القيروان [Kairouan: DBpedia]; 762 تأسيس مدينة بغداد [Baghdad: DBpedia]; 1453 فتح القسطنطينية [Fall of Constantinople: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه المؤلفات: أيها نُشر قبل البقية؟",
+   "o": [
+    "رواية دراكولا",
+    "رواية العجوز والبحر",
+    "قصص ويني الدبدوب",
+    "رواية الحديقة السرية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1897 رواية دراكولا [Dracula: DBpedia]; 1952 رواية العجوز والبحر [The Old Man and the Sea: DBpedia]; 1926 قصص ويني الدبدوب [Winnie-the-Pooh (book): DBpedia]; 1911 رواية الحديقة السرية [The Secret Garden: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "لو رتّبنا هذه المبتكرات زمنياً، فأيها ظهر أخيراً؟",
+   "o": [
+    "الطائرة",
+    "بنطال الجينز",
+    "لقاح الجدري",
+    "سيارة بنز"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1903 الطائرة [Wright Flyer: DBpedia]; 1873 بنطال الجينز [Jeans: web search]; 1796 لقاح الجدري [Smallpox vaccine: web search]; 1886 سيارة بنز [Benz Patent-Motorwagen: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه المعالم، أيها افتُتح بعد البقية؟",
+   "o": [
+    "جسر أكاشي كايكيو",
+    "مترو القاهرة",
+    "جسر الملك فهد",
+    "سد هوفر"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1998 جسر أكاشي كايكيو [Akashi Kaikyō Bridge: DBpedia]; 1987 مترو القاهرة [Cairo Metro: DBpedia]; 1986 جسر الملك فهد [King Fahd Causeway: DBpedia]; 1936 سد هوفر [Hoover Dam: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه المبتكرات: أيها ظهر بعد البقية؟",
+   "o": [
+    "الدارة المتكاملة",
+    "أقراص الأسبرين",
+    "منطاد الهواء الساخن",
+    "فرن المايكروويف"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1958 الدارة المتكاملة [Invention of the integrated circuit: web search]; 1899 أقراص الأسبرين [History of aspirin: web search]; 1783 منطاد الهواء الساخن [Montgolfier brothers: web search]; 1945 فرن المايكروويف [Microwave oven: Wikidata]"
+  },
+  {
+   "points": 400,
+   "q": "لو رتّبنا هذه البدايات الرياضية زمنياً، فأيها سُجِّل قبل البقية؟",
+   "o": [
+    "أول بطولة فورمولا",
+    "انطلاق الدوري الإنجليزي الممتاز",
+    "أول كأس لأمم أوروبا",
+    "أول كأس للعرب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1950 أول بطولة فورمولا [1950 Formula One season: DBpedia]; 1992 انطلاق الدوري الإنجليزي الممتاز [Premier League: DBpedia]; 1960 أول كأس لأمم أوروبا [1960 European Nations' Cup: DBpedia]; 1963 أول كأس للعرب [1963 Arab Cup: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه الهيئات والمنظمات تأسس أولاً؟",
+   "o": [
+    "جامعة الدول العربية",
+    "منظمة التجارة العالمية",
+    "وكالة الفضاء الأوروبية",
+    "الصندوق العالمي للطبيعة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1945 جامعة الدول العربية [Arab League: DBpedia]; 1995 منظمة التجارة العالمية [World Trade Organization: DBpedia]; 1975 وكالة الفضاء الأوروبية [European Space Agency: DBpedia]; 1961 الصندوق العالمي للطبيعة [World Wide Fund for Nature: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه المؤلفات نُشر أخيراً؟",
+   "o": [
+    "رواية العجوز والبحر",
+    "رواية كبرياء وهوى",
+    "رحلات جاليفر",
+    "رواية الهوبيت"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1952 رواية العجوز والبحر [The Old Man and the Sea: DBpedia]; 1813 رواية كبرياء وهوى [Pride and Prejudice: DBpedia]; 1726 رحلات جاليفر [Gulliver's Travels: DBpedia]; 1937 رواية الهوبيت [The Hobbit: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه البدايات الرياضية، أيها سُجِّل قبل البقية؟",
+   "o": [
+    "طواف فرنسا الأول",
+    "أول مونديال للرجبي",
+    "كوبا أمريكا الأولى",
+    "أولى ميداليات المغرب الذهبية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1903 طواف فرنسا الأول [1903 Tour de France: DBpedia]; 1987 أول مونديال للرجبي [1987 Rugby World Cup: DBpedia]; 1916 كوبا أمريكا الأولى [1916 South American Championship: DBpedia]; 1984 أولى ميداليات المغرب الذهبية [Morocco at the 1984 Summer Olympics: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "لو رتّبنا هذه البدايات الرياضية زمنياً، فأيها سُجِّل قبل غيره؟",
+   "o": [
+    "بطولة ويمبلدون الأولى",
+    "ابتكار الكرة الطائرة",
+    "أول كأس لأمم أوروبا",
+    "ابتكار كرة السلة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1877 بطولة ويمبلدون الأولى [1877 Wimbledon Championship: DBpedia]; 1895 ابتكار الكرة الطائرة [Volleyball: DBpedia]; 1960 أول كأس لأمم أوروبا [1960 European Nations' Cup: DBpedia]; 1891 ابتكار كرة السلة [History of basketball: web search]"
+  },
+  {
+   "points": 400,
+   "q": "لعشاق التواريخ: قارن تواريخ هذه المبتكرات، فأيها ظهر قبل البقية؟",
+   "o": [
+    "شعاع الليزر",
+    "هاتف آيفون",
+    "جهاز آيباد",
+    "المعالج الدقيق"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1960 شعاع الليزر [Laser: DBpedia]; 2007 هاتف آيفون [IPhone (1st generation): DBpedia]; 2010 جهاز آيباد [IPad (1st generation): DBpedia]; 1971 المعالج الدقيق [Intel 4004: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه الاكتشافات والسوابق، أيها تم قبل غيره؟",
+   "o": [
+    "عزل بريستلي للأكسجين",
+    "العثور على حجر رشيد",
+    "اكتشاف عنصر الراديوم",
+    "اكتشاف فصائل الدم"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1774 عزل بريستلي للأكسجين [Joseph Priestley: web search]; 1799 العثور على حجر رشيد [Rosetta Stone: DBpedia]; 1898 اكتشاف عنصر الراديوم [Radium: Wikidata]; 1901 اكتشاف فصائل الدم [ABO blood group system: web search]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه المبتكرات، أيها ظهر قبل غيره؟",
+   "o": [
+    "ألياف النايلون",
+    "شعاع الليزر",
+    "فرن المايكروويف",
+    "الترانزستور"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1935 ألياف النايلون [Nylon: DBpedia]; 1960 شعاع الليزر [Laser: DBpedia]; 1945 فرن المايكروويف [Microwave oven: Wikidata]; 1947 الترانزستور [History of the transistor: web search]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه الإنجازات تحقق أخيراً؟",
+   "o": [
+    "إطلاق مسباري فوياجر",
+    "هبوط أبولو 11",
+    "رحلة فالنتينا تيريشكوفا",
+    "إطلاق سبوتنيك الأول"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1977 إطلاق مسباري فوياجر [Voyager program: DBpedia]; 1969 هبوط أبولو 11 [Apollo 11: DBpedia]; 1963 رحلة فالنتينا تيريشكوفا [Vostok 6: DBpedia]; 1957 إطلاق سبوتنيك الأول [Sputnik 1: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه الهيئات والمنظمات: أيها تأسس بعد البقية؟",
+   "o": [
+    "الاتحاد الأوروبي",
+    "وكالة ناسا الفضائية",
+    "مجلس التعاون الخليجي",
+    "حلف شمال الأطلسي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1993 الاتحاد الأوروبي [European Union: DBpedia]; 1958 وكالة ناسا الفضائية [NASA: DBpedia]; 1981 مجلس التعاون الخليجي [Gulf Cooperation Council: DBpedia]; 1949 حلف شمال الأطلسي [NATO: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه المعالم، ما الذي افتُتح قبل غيره؟",
+   "o": [
+    "تمثال الحرية",
+    "جسر ميناء سيدني",
+    "مبنى إمباير ستيت",
+    "جسر البرج"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1886 تمثال الحرية [Statue of Liberty: DBpedia]; 1932 جسر ميناء سيدني [Sydney Harbour Bridge: DBpedia]; 1931 مبنى إمباير ستيت [Empire State Building: DBpedia]; 1894 جسر البرج [Tower Bridge: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "قارن تواريخ هذه المؤلفات، فأيها نُشر أخيراً؟",
+   "o": [
+    "رواية الفرسان الثلاثة",
+    "كتاب المبادئ لنيوتن",
+    "رواية روبنسون كروزو",
+    "رواية فرانكنشتاين"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1844 رواية الفرسان الثلاثة [The Three Musketeers: DBpedia]; 1687 كتاب المبادئ لنيوتن [Philosophiæ Naturalis Principia Mathematica: DBpedia]; 1719 رواية روبنسون كروزو [Robinson Crusoe: DBpedia]; 1818 رواية فرانكنشتاين [Frankenstein: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه الأفلام عُرض قبل البقية؟",
+   "o": [
+    "فيلم سندريلا",
+    "فيلم الحديقة الجوراسية",
+    "فيلم خلطبيطة بالصلصة",
+    "فيلم ماري بوبينز"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1950 فيلم سندريلا [Cinderella (1950 film): DBpedia]; 1993 فيلم الحديقة الجوراسية [Jurassic Park (film): DBpedia]; 2007 فيلم خلطبيطة بالصلصة [Ratatouille (film): DBpedia]; 1964 فيلم ماري بوبينز [Mary Poppins (film): DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "تأمّل هذه الاكتشافات والسوابق: أيها تم أولاً؟",
+   "o": [
+    "أول زراعة كلية ناجحة",
+    "رصد الأمواج الثقالية",
+    "أول زراعة قلب بشري",
+    "اكتمال مشروع الجينوم البشري"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1954 أول زراعة كلية ناجحة [Kidney transplantation: web search]; 2015 رصد الأمواج الثقالية [First observation of gravitational waves: DBpedia]; 1967 أول زراعة قلب بشري [Christiaan Barnard: web search]; 2003 اكتمال مشروع الجينوم البشري [Human Genome Project: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه المحطات التاريخية، ما الذي وقع قبل البقية؟",
+   "o": [
+    "فتح القسطنطينية",
+    "سقوط جدار برلين",
+    "بدء الحرب العظمى",
+    "وصول كولومبوس لأمريكا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1453 فتح القسطنطينية [Fall of Constantinople: DBpedia]; 1989 سقوط جدار برلين [Fall of the Berlin Wall: DBpedia]; 1914 بدء الحرب العظمى [World War I: DBpedia]; 1492 وصول كولومبوس لأمريكا [Voyages of Christopher Columbus: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه المبتكرات ظهر قبل غيره؟",
+   "o": [
+    "البنسلين",
+    "جهاز آيبود",
+    "القرص المضغوط",
+    "فرن المايكروويف"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1928 البنسلين [Penicillin: DBpedia]; 2001 جهاز آيبود [IPod: DBpedia]; 1982 القرص المضغوط [Compact disc: DBpedia]; 1945 فرن المايكروويف [Microwave oven: Wikidata]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه المعالم، أيها افتُتح بعد غيره؟",
+   "o": [
+    "مترو باريس",
+    "مترو لندن",
+    "جسر بروكلين",
+    "ساعة بيغ بن"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1900 مترو باريس [Paris Métro: DBpedia]; 1863 مترو لندن [London Underground: DBpedia]; 1883 جسر بروكلين [Brooklyn Bridge: DBpedia]; 1859 ساعة بيغ بن [Big Ben: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه الأسماء التجارية، أيها انطلق قبل غيره؟",
+   "o": [
+    "شركة نينتندو",
+    "منصة تويتر",
+    "شركة بوينغ",
+    "شركة فورد"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1889 شركة نينتندو [Nintendo: DBpedia]; 2006 منصة تويتر [Twitter: DBpedia]; 1916 شركة بوينغ [Boeing: DBpedia]; 1903 شركة فورد [Ford Motor Company: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه الاكتشافات والسوابق، أيها تم بعد البقية؟",
+   "o": [
+    "رصد بوزون هيغز",
+    "اكتشاف كوكب أورانوس",
+    "وصف هوك للخلية",
+    "اكتمال مشروع الجينوم البشري"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2012 رصد بوزون هيغز [Higgs boson: DBpedia]; 1781 اكتشاف كوكب أورانوس [Uranus: DBpedia]; 1665 وصف هوك للخلية [Micrographia: DBpedia]; 2003 اكتمال مشروع الجينوم البشري [Human Genome Project: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه الأسماء التجارية، أيها انطلق بعد البقية؟",
+   "o": [
+    "تطبيق واتساب",
+    "متجر تيفاني",
+    "شركة تويوتا",
+    "موسوعة ويكيبيديا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2009 تطبيق واتساب [WhatsApp: DBpedia]; 1837 متجر تيفاني [Tiffany & Co.: DBpedia]; 1937 شركة تويوتا [Toyota: DBpedia]; 2001 موسوعة ويكيبيديا [Wikipedia: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "في سباق الزمن: قارن تواريخ هذه الإنجازات، فأيها تحقق قبل البقية؟",
+   "o": [
+    "أول مكوك فضائي",
+    "رحلة أرتميس الأولى",
+    "إطلاق تلسكوب هابل",
+    "هبوط مركبة كيوريوسيتي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1981 أول مكوك فضائي [STS-1: DBpedia]; 2022 رحلة أرتميس الأولى [Artemis I: Wikidata]; 1990 إطلاق تلسكوب هابل [Hubble Space Telescope: DBpedia]; 2012 هبوط مركبة كيوريوسيتي [Curiosity (rover): DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "من بين هذه الهيئات والمنظمات، أيها تأسس أولاً؟",
+   "o": [
+    "الاتحاد الدولي لكرة القدم",
+    "منظمة العمل الدولية",
+    "وكالة ناسا الفضائية",
+    "الاتحاد الأوروبي لكرة القدم"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1904 الاتحاد الدولي لكرة القدم [FIFA: DBpedia]; 1919 منظمة العمل الدولية [International Labour Organization: DBpedia]; 1958 وكالة ناسا الفضائية [NASA: DBpedia]; 1954 الاتحاد الأوروبي لكرة القدم [UEFA: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "بين هذه الأسماء التجارية، ما الذي انطلق أولاً؟",
+   "o": [
+    "متجر تيفاني",
+    "موقع فيسبوك",
+    "شركة إيكيا",
+    "شركة نوكيا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1837 متجر تيفاني [Tiffany & Co.: DBpedia]; 2004 موقع فيسبوك [Facebook: DBpedia]; 1943 شركة إيكيا [IKEA: DBpedia]; 1865 شركة نوكيا [Nokia: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "لو رتّبنا هذه المحطات التاريخية زمنياً، فأيها وقع قبل غيره؟",
+   "o": [
+    "إعلان استقلال أمريكا",
+    "غرق سفينة تيتانيك",
+    "اندلاع الثورة الفرنسية",
+    "استسلام اليابان"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1776 إعلان استقلال أمريكا [United States Declaration of Independence: DBpedia]; 1912 غرق سفينة تيتانيك [Sinking of the Titanic: DBpedia]; 1789 اندلاع الثورة الفرنسية [French Revolution: DBpedia]; 1945 استسلام اليابان [World War II: Wikidata]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه المحطات التاريخية وقع قبل غيره؟",
+   "o": [
+    "اندلاع الثورة الفرنسية",
+    "بدء الحرب العظمى",
+    "سقوط جدار برلين",
+    "معركة واترلو"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1789 اندلاع الثورة الفرنسية [French Revolution: DBpedia]; 1914 بدء الحرب العظمى [World War I: DBpedia]; 1989 سقوط جدار برلين [Fall of the Berlin Wall: DBpedia]; 1815 معركة واترلو [Battle of Waterloo: DBpedia]"
+  },
+  {
+   "points": 400,
+   "q": "أيّ هذه الأفلام عُرض بعد البقية؟",
+   "o": [
+    "فيلم ماري بوبينز",
+    "فيلم سندريلا",
+    "فيلم ساحر أوز",
+    "فيلم ستيمبوت ويلي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1964 فيلم ماري بوبينز [Mary Poppins (film): DBpedia]; 1950 فيلم سندريلا [Cinderella (1950 film): DBpedia]; 1939 فيلم ساحر أوز [The Wizard of Oz: DBpedia]; 1928 فيلم ستيمبوت ويلي [Steamboat Willie: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "أيّ هذه المبتكرات ظهر بعد البقية؟",
+   "o": [
+    "جهاز ووكمان",
+    "المعالج الدقيق",
+    "شعاع الليزر",
+    "مكالمة الهاتف المحمول"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1979 جهاز ووكمان [Walkman: DBpedia]; 1971 المعالج الدقيق [Intel 4004: DBpedia]; 1960 شعاع الليزر [Laser: DBpedia]; 1973 مكالمة الهاتف المحمول [History of mobile phones: web search]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الأمور المتنوعة زمنياً، فأيها حدث قبل البقية؟",
+   "o": [
+    "ساعة بيغ بن",
+    "الاتحاد الدولي للاتصالات",
+    "مترو لندن",
+    "رواية جزيرة الكنز"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1859 ساعة بيغ بن [Big Ben: DBpedia]; 1865 الاتحاد الدولي للاتصالات [International Telecommunication Union: DBpedia]; 1863 مترو لندن [London Underground: DBpedia]; 1883 رواية جزيرة الكنز [Treasure Island: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه المبتكرات زمنياً، فأيها ظهر أولاً؟",
+   "o": [
+    "لقاح الجدري",
+    "التصوير الداغيري",
+    "البطارية الكهربائية",
+    "الدراجة الخشبية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1796 لقاح الجدري [Smallpox vaccine: web search]; 1839 التصوير الداغيري [Daguerreotype: DBpedia]; 1800 البطارية الكهربائية [Voltaic pile: Wikidata]; 1817 الدراجة الخشبية [Dandy horse: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "أيّ هذه الأمور المتنوعة حدث قبل غيره؟",
+   "o": [
+    "شركة نوكيا",
+    "مشروب كوكاكولا",
+    "مغامرات توم سوير",
+    "قناة السويس"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1865 شركة نوكيا [Nokia: DBpedia]; 1886 مشروب كوكاكولا [Coca-Cola: DBpedia]; 1876 مغامرات توم سوير [The Adventures of Tom Sawyer: DBpedia]; 1869 قناة السويس [Suez Canal: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الأمور المتنوعة: أيها حدث قبل غيره؟",
+   "o": [
+    "قناة بنما",
+    "ألياف النايلون",
+    "اكتشاف كوكب بلوتو",
+    "منظمة العمل الدولية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1914 قناة بنما [Panama Canal: DBpedia]; 1935 ألياف النايلون [Nylon: DBpedia]; 1930 اكتشاف كوكب بلوتو [Pluto: DBpedia]; 1919 منظمة العمل الدولية [International Labour Organization: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "أيّ هذه المؤلفات نُشر بعد غيره؟",
+   "o": [
+    "رواية مزرعة الحيوان",
+    "رواية الأمير الصغير",
+    "قصص ويني الدبدوب",
+    "رواية الهوبيت"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1945 رواية مزرعة الحيوان [Animal Farm: DBpedia]; 1943 رواية الأمير الصغير [The Little Prince: DBpedia]; 1926 قصص ويني الدبدوب [Winnie-the-Pooh (book): DBpedia]; 1937 رواية الهوبيت [The Hobbit: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الاكتشافات والسوابق زمنياً، فأيها تم قبل البقية؟",
+   "o": [
+    "اكتشاف الأشعة السينية",
+    "اكتشاف الإلكترون",
+    "اكتشاف عنصر الراديوم",
+    "اكتشاف فصائل الدم"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1895 اكتشاف الأشعة السينية [X-ray: DBpedia]; 1897 اكتشاف الإلكترون [Electron: DBpedia]; 1898 اكتشاف عنصر الراديوم [Radium: Wikidata]; 1901 اكتشاف فصائل الدم [ABO blood group system: web search]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه البدايات الرياضية زمنياً، فأيها سُجِّل أخيراً؟",
+   "o": [
+    "دورة الألعاب الآسيوية",
+    "أول أولمبياد شتوي",
+    "أول بطولة فورمولا",
+    "كأس العالم الأول"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1951 دورة الألعاب الآسيوية [1951 Asian Games: DBpedia]; 1924 أول أولمبياد شتوي [1924 Winter Olympics: DBpedia]; 1950 أول بطولة فورمولا [1950 Formula One season: DBpedia]; 1930 كأس العالم الأول [1930 FIFA World Cup: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "بين هذه المبتكرات، ما الذي ظهر أولاً؟",
+   "o": [
+    "سماعة الطبيب",
+    "دبوس الأمان",
+    "الدراجة الخشبية",
+    "التصوير الداغيري"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1816 سماعة الطبيب [Stethoscope: DBpedia]; 1849 دبوس الأمان [Safety pin: DBpedia]; 1817 الدراجة الخشبية [Dandy horse: DBpedia]; 1839 التصوير الداغيري [Daguerreotype: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الاكتشافات والسوابق زمنياً، فأيها تم أخيراً؟",
+   "o": [
+    "رصد الأمواج الثقالية",
+    "اكتمال مشروع الجينوم البشري",
+    "استنساخ النعجة دوللي",
+    "رصد بوزون هيغز"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2015 رصد الأمواج الثقالية [First observation of gravitational waves: DBpedia]; 2003 اكتمال مشروع الجينوم البشري [Human Genome Project: DBpedia]; 1996 استنساخ النعجة دوللي [Dolly (sheep): DBpedia]; 2012 رصد بوزون هيغز [Higgs boson: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "أيّ هذه الإنجازات تحقق قبل البقية؟",
+   "o": [
+    "محطة ساليوت الأولى",
+    "إطلاق تلسكوب هابل",
+    "رحلة أول عربي للفضاء",
+    "إطلاق مسباري فوياجر"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1971 محطة ساليوت الأولى [Salyut 1: DBpedia]; 1990 إطلاق تلسكوب هابل [Hubble Space Telescope: DBpedia]; 1985 رحلة أول عربي للفضاء [Sultan bin Salman Al Saud: web search]; 1977 إطلاق مسباري فوياجر [Voyager program: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الأمور المتنوعة: أيها حدث أخيراً؟",
+   "o": [
+    "الديناميت",
+    "دبوس الأمان",
+    "رواية البؤساء",
+    "شركة نوكيا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1867 الديناميت [Dynamite: DBpedia]; 1849 دبوس الأمان [Safety pin: DBpedia]; 1862 رواية البؤساء [Les Misérables: DBpedia]; 1865 شركة نوكيا [Nokia: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الهيئات والمنظمات زمنياً، فأيها تأسس قبل غيره؟",
+   "o": [
+    "عصبة الأمم",
+    "منظمة الإنتربول",
+    "جامعة الدول العربية",
+    "منظمة اليونيسف"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1920 عصبة الأمم [League of Nations: DBpedia]; 1923 منظمة الإنتربول [Interpol: DBpedia]; 1945 جامعة الدول العربية [Arab League: DBpedia]; 1946 منظمة اليونيسف [UNICEF: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه المعالم، أيها افتُتح أولاً؟",
+   "o": [
+    "برج سبيس نيدل",
+    "هرم اللوفر",
+    "دار أوبرا سيدني",
+    "قوس غيتواي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1962 برج سبيس نيدل [Space Needle: DBpedia]; 1989 هرم اللوفر [Louvre Pyramid: DBpedia]; 1973 دار أوبرا سيدني [Sydney Opera House: DBpedia]; 1965 قوس غيتواي [Gateway Arch: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه الأفلام، فأيها عُرض قبل غيره؟",
+   "o": [
+    "فيلم علاء الدين",
+    "فيلم شريك",
+    "فيلم الأسد الملك",
+    "فيلم الحديقة الجوراسية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1992 فيلم علاء الدين [Aladdin (1992 Disney film): DBpedia]; 2001 فيلم شريك [Shrek: DBpedia]; 1994 فيلم الأسد الملك [The Lion King: DBpedia]; 1993 فيلم الحديقة الجوراسية [Jurassic Park (film): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه الأمور المتنوعة، فأيها حدث قبل غيره؟",
+   "o": [
+    "عجلة عين لندن",
+    "تطبيق إنستغرام",
+    "موسوعة ويكيبيديا",
+    "إطلاق مسبار الأمل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2000 عجلة عين لندن [London Eye: DBpedia]; 2010 تطبيق إنستغرام [Instagram: DBpedia]; 2001 موسوعة ويكيبيديا [Wikipedia: DBpedia]; 2020 إطلاق مسبار الأمل [Emirates Mars Mission: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه المحطات التاريخية زمنياً، فأيها وقع أخيراً؟",
+   "o": [
+    "معركة عين جالوت",
+    "معركة هاستينغز",
+    "معركة حطين",
+    "وثيقة الماغنا كارتا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1260 معركة عين جالوت [Battle of Ain Jalut: DBpedia]; 1066 معركة هاستينغز [Battle of Hastings: DBpedia]; 1187 معركة حطين [Battle of Hattin: DBpedia]; 1215 وثيقة الماغنا كارتا [Magna Carta: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الأمور المتنوعة: أيها حدث بعد غيره؟",
+   "o": [
+    "أول زراعة قلب بشري",
+    "أول سير فضائي",
+    "أول كأس للعرب",
+    "أول كأس لأمم أفريقيا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1967 أول زراعة قلب بشري [Christiaan Barnard: web search]; 1965 أول سير فضائي [Voskhod 2: DBpedia]; 1963 أول كأس للعرب [1963 Arab Cup: DBpedia]; 1957 أول كأس لأمم أفريقيا [1957 African Cup of Nations: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الأسماء التجارية: أيها انطلق بعد البقية؟",
+   "o": [
+    "موسوعة ويكيبيديا",
+    "متجر أمازون",
+    "شركة أبل",
+    "محرك غوغل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2001 موسوعة ويكيبيديا [Wikipedia: DBpedia]; 1994 متجر أمازون [Amazon (company): DBpedia]; 1976 شركة أبل [Apple Inc.: DBpedia]; 1998 محرك غوغل [Google: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه الهيئات والمنظمات، فأيها تأسس بعد غيره؟",
+   "o": [
+    "الوكالة الدولية للطاقة الذرية",
+    "جامعة الدول العربية",
+    "حلف شمال الأطلسي",
+    "الاتحاد الأوروبي لكرة القدم"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1957 الوكالة الدولية للطاقة الذرية [International Atomic Energy Agency: DBpedia]; 1945 جامعة الدول العربية [Arab League: DBpedia]; 1949 حلف شمال الأطلسي [NATO: DBpedia]; 1954 الاتحاد الأوروبي لكرة القدم [UEFA: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه الهيئات والمنظمات، أيها تأسس قبل غيره؟",
+   "o": [
+    "منظمة اليونيسف",
+    "منظمة الصحة العالمية",
+    "منظمة أوبك",
+    "منظمة التعاون الإسلامي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1946 منظمة اليونيسف [UNICEF: DBpedia]; 1948 منظمة الصحة العالمية [World Health Organization: DBpedia]; 1960 منظمة أوبك [OPEC: DBpedia]; 1969 منظمة التعاون الإسلامي [Organisation of Islamic Cooperation: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه المعالم زمنياً، فأيها افتُتح بعد البقية؟",
+   "o": [
+    "فندق برج العرب",
+    "برج سي إن",
+    "سد إيتايبو",
+    "جسر أكاشي كايكيو"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1999 فندق برج العرب [Burj Al Arab: DBpedia]; 1976 برج سي إن [CN Tower: DBpedia]; 1984 سد إيتايبو [Itaipu Dam: DBpedia]; 1998 جسر أكاشي كايكيو [Akashi Kaikyō Bridge: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الأمور المتنوعة زمنياً، فأيها حدث بعد غيره؟",
+   "o": [
+    "جهاز آيبود",
+    "مكالمة الهاتف المحمول",
+    "شركة مايكروسوفت",
+    "فيلم تيتانيك"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2001 جهاز آيبود [IPod: DBpedia]; 1973 مكالمة الهاتف المحمول [History of mobile phones: web search]; 1975 شركة مايكروسوفت [Microsoft: DBpedia]; 1997 فيلم تيتانيك [Titanic (1997 film): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه المعالم: أيها افتُتح قبل البقية؟",
+   "o": [
+    "مبنى إمباير ستيت",
+    "مجسم الأتوميوم",
+    "جسر ميناء سيدني",
+    "جسر البوابة الذهبية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1931 مبنى إمباير ستيت [Empire State Building: DBpedia]; 1958 مجسم الأتوميوم [Atomium: DBpedia]; 1932 جسر ميناء سيدني [Sydney Harbour Bridge: DBpedia]; 1937 جسر البوابة الذهبية [Golden Gate Bridge: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه الأمور المتنوعة، أيها حدث قبل البقية؟",
+   "o": [
+    "جسر ميو المعلق",
+    "موقع يوتيوب",
+    "منصة تويتر",
+    "رصد بوزون هيغز"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2004 جسر ميو المعلق [Millau Viaduct: DBpedia]; 2005 موقع يوتيوب [YouTube: DBpedia]; 2006 منصة تويتر [Twitter: DBpedia]; 2012 رصد بوزون هيغز [Higgs boson: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "بين هذه المحطات التاريخية، ما الذي وقع قبل غيره؟",
+   "o": [
+    "معركة حطين",
+    "سقوط بغداد للمغول",
+    "وثيقة الماغنا كارتا",
+    "معركة عين جالوت"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1187 معركة حطين [Battle of Hattin: DBpedia]; 1258 سقوط بغداد للمغول [Siege of Baghdad (1258): DBpedia]; 1215 وثيقة الماغنا كارتا [Magna Carta: DBpedia]; 1260 معركة عين جالوت [Battle of Ain Jalut: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه المبتكرات، فأيها ظهر أولاً؟",
+   "o": [
+    "الهاتف",
+    "السينماتوغراف",
+    "سيارة بنز",
+    "الفونوغراف"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1876 الهاتف [Invention of the telephone: Wikidata]; 1895 السينماتوغراف [Cinematograph: DBpedia]; 1886 سيارة بنز [Benz Patent-Motorwagen: DBpedia]; 1877 الفونوغراف [Phonograph: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه الاكتشافات والسوابق، أيها تم بعد غيره؟",
+   "o": [
+    "فتح مقبرة توت",
+    "بلوغ القطب الجنوبي",
+    "اكتشاف الأشعة السينية",
+    "اكتشاف هرمون الأنسولين"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1922 فتح مقبرة توت [Discovery of the tomb of Tutankhamun: DBpedia]; 1911 بلوغ القطب الجنوبي [Amundsen's South Pole expedition: DBpedia]; 1895 اكتشاف الأشعة السينية [X-ray: DBpedia]; 1921 اكتشاف هرمون الأنسولين [Insulin: web search]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الإنجازات: أيها تحقق أخيراً؟",
+   "o": [
+    "هبوط فايكنغ المريخي",
+    "أول سير فضائي",
+    "رحلة يوري غاغارين",
+    "محطة ساليوت الأولى"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1976 هبوط فايكنغ المريخي [Viking 1: DBpedia]; 1965 أول سير فضائي [Voskhod 2: DBpedia]; 1961 رحلة يوري غاغارين [Vostok 1: DBpedia]; 1971 محطة ساليوت الأولى [Salyut 1: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه المؤلفات، أيها نُشر قبل غيره؟",
+   "o": [
+    "أليس في العجائب",
+    "رواية الحرب والسلام",
+    "أول قصة لشيرلوك هولمز",
+    "مغامرات توم سوير"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1865 أليس في العجائب [Alice's Adventures in Wonderland: DBpedia]; 1869 رواية الحرب والسلام [War and Peace: DBpedia]; 1887 أول قصة لشيرلوك هولمز [A Study in Scarlet: DBpedia]; 1876 مغامرات توم سوير [The Adventures of Tom Sawyer: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه الهيئات والمنظمات، أيها تأسس قبل البقية؟",
+   "o": [
+    "الاتحاد الأوروبي لكرة القدم",
+    "وكالة الفضاء الأوروبية",
+    "منظمة أطباء بلا حدود",
+    "وكالة ناسا الفضائية"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1954 الاتحاد الأوروبي لكرة القدم [UEFA: DBpedia]; 1975 وكالة الفضاء الأوروبية [European Space Agency: DBpedia]; 1971 منظمة أطباء بلا حدود [Médecins Sans Frontières: DBpedia]; 1958 وكالة ناسا الفضائية [NASA: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه المبتكرات، أيها ظهر بعد البقية؟",
+   "o": [
+    "المكنسة الكهربائية",
+    "بنطال الجينز",
+    "الفونوغراف",
+    "السينماتوغراف"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1901 المكنسة الكهربائية [Vacuum cleaner: Wikidata]; 1873 بنطال الجينز [Jeans: web search]; 1877 الفونوغراف [Phonograph: DBpedia]; 1895 السينماتوغراف [Cinematograph: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "بين هذه الأسماء التجارية، ما الذي انطلق قبل البقية؟",
+   "o": [
+    "شركة إنتل",
+    "مقاهي ستاربكس",
+    "متجر أمازون",
+    "طيران الإمارات"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1968 شركة إنتل [Intel: DBpedia]; 1971 مقاهي ستاربكس [Starbucks: DBpedia]; 1994 متجر أمازون [Amazon (company): DBpedia]; 1985 طيران الإمارات [Emirates (airline): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه الأسماء التجارية، فأيها انطلق قبل البقية؟",
+   "o": [
+    "شركة ليغو",
+    "شركة إيكيا",
+    "شركة سامسونج",
+    "شركة سوني"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1932 شركة ليغو [The Lego Group: DBpedia]; 1943 شركة إيكيا [IKEA: DBpedia]; 1938 شركة سامسونج [Samsung: DBpedia]; 1946 شركة سوني [Sony: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "بين هذه الأمور المتنوعة، ما الذي حدث بعد البقية؟",
+   "o": [
+    "الجامعة الأمريكية بالقاهرة",
+    "ابتكار كرة السلة",
+    "شركة فورد",
+    "شركة بوينغ"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1919 الجامعة الأمريكية بالقاهرة [The American University in Cairo: DBpedia]; 1891 ابتكار كرة السلة [History of basketball: web search]; 1903 شركة فورد [Ford Motor Company: DBpedia]; 1916 شركة بوينغ [Boeing: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه الأفلام، أيها عُرض أولاً؟",
+   "o": [
+    "فيلم حكاية لعبة",
+    "فيلم قلباً وقالباً",
+    "فيلم أفاتار",
+    "فيلم تيتانيك"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1995 فيلم حكاية لعبة [Toy Story: DBpedia]; 2015 فيلم قلباً وقالباً [Inside Out (2015 film): DBpedia]; 2009 فيلم أفاتار [Avatar (2009 film): DBpedia]; 1997 فيلم تيتانيك [Titanic (1997 film): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الأفلام: أيها عُرض بعد غيره؟",
+   "o": [
+    "فيلم إي تي",
+    "فيلم كتاب الأدغال",
+    "فيلم صوت الموسيقى",
+    "فيلم حرب النجوم"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1982 فيلم إي تي [E.T. the Extra-Terrestrial: DBpedia]; 1967 فيلم كتاب الأدغال [The Jungle Book (1967 film): DBpedia]; 1965 فيلم صوت الموسيقى [The Sound of Music (film): DBpedia]; 1977 فيلم حرب النجوم [Star Wars (film): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الأمور المتنوعة: أيها حدث بعد البقية؟",
+   "o": [
+    "اللجنة الأولمبية الدولية",
+    "الاتحاد البريدي العالمي",
+    "جامعة شيكاغو",
+    "قناة السويس"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1894 اللجنة الأولمبية الدولية [International Olympic Committee: DBpedia]; 1874 الاتحاد البريدي العالمي [Universal Postal Union: DBpedia]; 1890 جامعة شيكاغو [University of Chicago: DBpedia]; 1869 قناة السويس [Suez Canal: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "بين هذه المبتكرات، ما الذي ظهر بعد غيره؟",
+   "o": [
+    "جهاز آيباد",
+    "رمز الاستجابة السريعة",
+    "القرص المضغوط",
+    "هاتف آيفون"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2010 جهاز آيباد [IPad (1st generation): DBpedia]; 1994 رمز الاستجابة السريعة [QR code: DBpedia]; 1982 القرص المضغوط [Compact disc: DBpedia]; 2007 هاتف آيفون [IPhone (1st generation): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه الأسماء التجارية، فأيها انطلق أولاً؟",
+   "o": [
+    "مقاهي ستاربكس",
+    "طيران الإمارات",
+    "شركة مايكروسوفت",
+    "شركة أبل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1971 مقاهي ستاربكس [Starbucks: DBpedia]; 1985 طيران الإمارات [Emirates (airline): DBpedia]; 1975 شركة مايكروسوفت [Microsoft: DBpedia]; 1976 شركة أبل [Apple Inc.: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الإنجازات زمنياً، فأيها تحقق قبل البقية؟",
+   "o": [
+    "إطلاق سبوتنيك الأول",
+    "رحلة فالنتينا تيريشكوفا",
+    "أول مكوك فضائي",
+    "هبوط أبولو 11"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1957 إطلاق سبوتنيك الأول [Sputnik 1: DBpedia]; 1963 رحلة فالنتينا تيريشكوفا [Vostok 6: DBpedia]; 1981 أول مكوك فضائي [STS-1: DBpedia]; 1969 هبوط أبولو 11 [Apollo 11: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه المحطات التاريخية زمنياً، فأيها وقع بعد غيره؟",
+   "o": [
+    "معركة واترلو",
+    "اندلاع الثورة الفرنسية",
+    "تتويج نابليون إمبراطوراً",
+    "إعلان استقلال أمريكا"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1815 معركة واترلو [Battle of Waterloo: DBpedia]; 1789 اندلاع الثورة الفرنسية [French Revolution: DBpedia]; 1804 تتويج نابليون إمبراطوراً [Coronation of Napoleon: DBpedia]; 1776 إعلان استقلال أمريكا [United States Declaration of Independence: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "أيّ هذه المعالم افتُتح بعد البقية؟",
+   "o": [
+    "برج سي إن",
+    "السد العالي",
+    "دار أوبرا سيدني",
+    "قوس غيتواي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1976 برج سي إن [CN Tower: DBpedia]; 1970 السد العالي [Aswan Dam: DBpedia]; 1973 دار أوبرا سيدني [Sydney Opera House: DBpedia]; 1965 قوس غيتواي [Gateway Arch: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "اختبر ذاكرتك الزمنية: تأمّل هذه الأمور المتنوعة: أيها حدث أولاً؟",
+   "o": [
+    "جامعة هارفارد",
+    "حريق لندن الكبير",
+    "وصف هوك للخلية",
+    "البارومتر الزئبقي"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1636 جامعة هارفارد [Harvard University: DBpedia]; 1666 حريق لندن الكبير [Great Fire of London: DBpedia]; 1665 وصف هوك للخلية [Micrographia: DBpedia]; 1643 البارومتر الزئبقي [Barometer: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الأفلام زمنياً، فأيها عُرض قبل البقية؟",
+   "o": [
+    "فيلم خلطبيطة بالصلصة",
+    "فيلم ملكة الثلج",
+    "فيلم أفاتار",
+    "فيلم قلباً وقالباً"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2007 فيلم خلطبيطة بالصلصة [Ratatouille (film): DBpedia]; 2013 فيلم ملكة الثلج [Frozen (2013 film): DBpedia]; 2009 فيلم أفاتار [Avatar (2009 film): DBpedia]; 2015 فيلم قلباً وقالباً [Inside Out (2015 film): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه المعالم، أيها افتُتح أخيراً؟",
+   "o": [
+    "جسر البرج",
+    "جسر بروكلين",
+    "تمثال الحرية",
+    "برج إيفل"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1894 جسر البرج [Tower Bridge: DBpedia]; 1883 جسر بروكلين [Brooklyn Bridge: DBpedia]; 1886 تمثال الحرية [Statue of Liberty: DBpedia]; 1889 برج إيفل [Eiffel Tower: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لعشاق التواريخ: قارن تواريخ هذه الأمور المتنوعة، فأيها حدث أولاً؟",
+   "o": [
+    "مكيف الهواء",
+    "فيلم ستيمبوت ويلي",
+    "كوبا أمريكا الأولى",
+    "جامعة القاهرة"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1902 مكيف الهواء [Air conditioning: DBpedia]; 1928 فيلم ستيمبوت ويلي [Steamboat Willie: DBpedia]; 1916 كوبا أمريكا الأولى [1916 South American Championship: DBpedia]; 1908 جامعة القاهرة [Cairo University: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه الأسماء التجارية، فأيها انطلق أخيراً؟",
+   "o": [
+    "شركة تويوتا",
+    "شركة ديزني",
+    "شركة ليغو",
+    "شركة بوينغ"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1937 شركة تويوتا [Toyota: DBpedia]; 1923 شركة ديزني [The Walt Disney Company: DBpedia]; 1932 شركة ليغو [The Lego Group: DBpedia]; 1916 شركة بوينغ [Boeing: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "بين هذه الإنجازات، ما الذي تحقق بعد البقية؟",
+   "o": [
+    "إطلاق مسبار الأمل",
+    "هبوط فيلة على مذنب",
+    "هبوط مسبار باثفايندر",
+    "مرور نيوهورايزنز ببلوتو"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "2020 إطلاق مسبار الأمل [Emirates Mars Mission: DBpedia]; 2014 هبوط فيلة على مذنب [Philae (spacecraft): Wikidata]; 1997 هبوط مسبار باثفايندر [Mars Pathfinder: DBpedia]; 2015 مرور نيوهورايزنز ببلوتو [New Horizons: web search]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الأمور المتنوعة زمنياً، فأيها حدث أخيراً؟",
+   "o": [
+    "الترانزستور",
+    "سد هوفر",
+    "شركة ديزني",
+    "شركة سوني"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1947 الترانزستور [History of the transistor: web search]; 1936 سد هوفر [Hoover Dam: DBpedia]; 1923 شركة ديزني [The Walt Disney Company: DBpedia]; 1946 شركة سوني [Sony: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه المؤلفات، فأيها نُشر أولاً؟",
+   "o": [
+    "رواية جزيرة الكنز",
+    "رواية الحديقة السرية",
+    "أول قصة لشيرلوك هولمز",
+    "ساحر أوز العجيب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1883 رواية جزيرة الكنز [Treasure Island: DBpedia]; 1911 رواية الحديقة السرية [The Secret Garden: DBpedia]; 1887 أول قصة لشيرلوك هولمز [A Study in Scarlet: DBpedia]; 1900 ساحر أوز العجيب [The Wonderful Wizard of Oz: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه المؤلفات، أيها نُشر بعد البقية؟",
+   "o": [
+    "رواية البؤساء",
+    "كتاب أصل الأنواع",
+    "رواية موبي ديك",
+    "رواية أوليفر تويست"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1862 رواية البؤساء [Les Misérables: DBpedia]; 1859 كتاب أصل الأنواع [On the Origin of Species: DBpedia]; 1851 رواية موبي ديك [Moby-Dick: DBpedia]; 1838 رواية أوليفر تويست [Oliver Twist: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه البدايات الرياضية زمنياً، فأيها سُجِّل بعد غيره؟",
+   "o": [
+    "انطلاق الدوري الإنجليزي الممتاز",
+    "أول مونديال للسيدات",
+    "أولى ميداليات المغرب الذهبية",
+    "أول كأس للخليج"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1992 انطلاق الدوري الإنجليزي الممتاز [Premier League: DBpedia]; 1991 أول مونديال للسيدات [1991 FIFA Women's World Cup: DBpedia]; 1984 أولى ميداليات المغرب الذهبية [Morocco at the 1984 Summer Olympics: DBpedia]; 1970 أول كأس للخليج [1st Arabian Gulf Cup: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "لو رتّبنا هذه الاكتشافات والسوابق زمنياً، فأيها تم أولاً؟",
+   "o": [
+    "كشف تركيب الحمض النووي",
+    "أول زراعة قلب بشري",
+    "أول زراعة كلية ناجحة",
+    "ولادة أول طفل أنابيب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1953 كشف تركيب الحمض النووي [Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid: DBpedia]; 1967 أول زراعة قلب بشري [Christiaan Barnard: web search]; 1954 أول زراعة كلية ناجحة [Kidney transplantation: web search]; 1978 ولادة أول طفل أنابيب [Louise Brown: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه البدايات الرياضية، أيها سُجِّل أولاً؟",
+   "o": [
+    "أول كأس لأبطال أوروبا",
+    "أول كأس للخليج",
+    "أول كأس لأمم أوروبا",
+    "أول كأس للعرب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1955 أول كأس لأبطال أوروبا [1955–56 European Cup: DBpedia]; 1970 أول كأس للخليج [1st Arabian Gulf Cup: DBpedia]; 1960 أول كأس لأمم أوروبا [1960 European Nations' Cup: DBpedia]; 1963 أول كأس للعرب [1963 Arab Cup: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "تأمّل هذه الإنجازات: أيها تحقق قبل البقية؟",
+   "o": [
+    "بدء بناء المحطة الدولية",
+    "وصول كاسيني لزحل",
+    "هبوط مركبة كيوريوسيتي",
+    "إطلاق تلسكوب جيمس ويب"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1998 بدء بناء المحطة الدولية [International Space Station: DBpedia]; 2004 وصول كاسيني لزحل [Cassini–Huygens: web search]; 2012 هبوط مركبة كيوريوسيتي [Curiosity (rover): DBpedia]; 2021 إطلاق تلسكوب جيمس ويب [James Webb Space Telescope: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه البدايات الرياضية، فأيها سُجِّل قبل غيره؟",
+   "o": [
+    "أول أولمبياد شتوي",
+    "دورة الألعاب الآسيوية",
+    "أول بطولة فورمولا",
+    "كأس العالم الأول"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1924 أول أولمبياد شتوي [1924 Winter Olympics: DBpedia]; 1951 دورة الألعاب الآسيوية [1951 Asian Games: DBpedia]; 1950 أول بطولة فورمولا [1950 Formula One season: DBpedia]; 1930 كأس العالم الأول [1930 FIFA World Cup: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه الأفلام، فأيها عُرض أخيراً؟",
+   "o": [
+    "فيلم بامبي",
+    "فيلم بياض الثلج",
+    "فيلم ساحر أوز",
+    "فيلم بينوكيو"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1942 فيلم بامبي [Bambi: DBpedia]; 1937 فيلم بياض الثلج [Snow White and the Seven Dwarfs (1937 film): DBpedia]; 1939 فيلم ساحر أوز [The Wizard of Oz: DBpedia]; 1940 فيلم بينوكيو [Pinocchio (1940 film): DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "من بين هذه الهيئات والمنظمات، أيها تأسس بعد البقية؟",
+   "o": [
+    "الصندوق العالمي للطبيعة",
+    "منظمة الصحة العالمية",
+    "منظمة أوبك",
+    "منظمة اليونيسف"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1961 الصندوق العالمي للطبيعة [World Wide Fund for Nature: DBpedia]; 1948 منظمة الصحة العالمية [World Health Organization: DBpedia]; 1960 منظمة أوبك [OPEC: DBpedia]; 1946 منظمة اليونيسف [UNICEF: DBpedia]"
+  },
+  {
+   "points": 600,
+   "q": "قارن تواريخ هذه المعالم، فأيها افتُتح أولاً؟",
+   "o": [
+    "مترو القاهرة",
+    "متحف غوغنهايم بلباو",
+    "نفق المانش",
+    "نفق سيكان"
+   ],
+   "image": null,
+   "credit": null,
+   "source": "1987 مترو القاهرة [Cairo Metro: DBpedia]; 1997 متحف غوغنهايم بلباو [Guggenheim Museum Bilbao: DBpedia]; 1994 نفق المانش [Channel Tunnel: DBpedia]; 1988 نفق سيكان [Seikan Tunnel: DBpedia]"
+  }
+ ]
+}
