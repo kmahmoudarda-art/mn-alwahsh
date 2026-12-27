@@ -8,7 +8,6 @@ import { fetchQuestion, insertGameSession, updateGameSession } from '../utils/su
 import { loadCategoriesFast } from '../utils/categoryCache';
 import { fetchAndCacheImage, getCachedImageUrl } from '../utils/questionGenerator';
 import { displayName, getIcon } from '../utils/categoryIcons';
-import { isSoloExcluded } from '../utils/soloExcluded';
 import { isHiddenCategory } from '../utils/hiddenCategories';
 import { isPremiumCategory, isTestAccount } from '../utils/premiumConfig';
 import { fetchUnlockedCategories } from '../utils/entitlements';
@@ -263,7 +262,7 @@ export default function SoloGame() {
     if (pool) return pool;
     const [cats, unlockedList] = await Promise.all([loadCategoriesFast(), fetchUnlockedCategories().catch(() => [])]);
     if (!cats.length) throw new Error('no-categories');
-    const visible = cats.filter(c => !isHiddenCategory(c) && !isSoloExcluded(c));
+    const visible = cats.filter(c => !isHiddenCategory(c));
     setAllCats(visible);
     const playable = computePlayable(visible, unlockedList);
     setPool(playable);
