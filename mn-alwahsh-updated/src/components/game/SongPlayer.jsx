@@ -8,11 +8,13 @@
 import { useEffect, useRef, useState } from 'react';
 
 const MAX_WAIT_MS = 60000; // never leave the game stuck if play is never pressed
-const CLIP_SECONDS = 5;   // how long each press of play lasts
+const SONG_SECONDS = 5;   // how long each press of play lasts
+const SOUND_SECONDS = 8;  // hosted sound clips are already cut short
 const LOAD_TIMEOUT_MS = 10000; // the clip's address must be found and the audio created by then
 const PLAY_TIMEOUT_MS = 8000;  // after pressing play, sound must actually start by then
 
-export default function SongPlayer({ itunesId, onStarted, onFailed, onSkip, skipsLeft = 0, solo = false }) {
+export default function SongPlayer({ itunesId, audioUrl, onStarted, onFailed, onSkip, skipsLeft = 0, solo = false }) {
+  const CLIP_SECONDS = audioUrl ? SOUND_SECONDS : SONG_SECONDS;
   const audioRef = useRef(null);
   const startedRef = useRef(false);
   const stopTimerRef = useRef(null);
@@ -57,8 +59,9 @@ export default function SongPlayer({ itunesId, onStarted, onFailed, onSkip, skip
     };
     // Server lookup first (works regardless of the player's region/ad blocker),
     // then Apple directly as a fallback.
-    viaServer().catch(() => null)
-      .then(u => u || lookup(`https://itunes.apple.com/lookup?id=${encodeURIComponent(itunesId)}`).catch(() => null))
+    const findUrl = audioUrl ? Promise.resolve(audioUrl) : viaServer().catch(() => null)
+      .then(u => u || lookup(`https://itunes.apple.com/lookup?id=${encodeURIComponent(itunesId)}`).catch(() => null));
+    findUrl
       .then(url => {
         if (!url) { const e = new Error('no-preview'); e.code = 2; throw e; }
         if (cancelled) return;
@@ -95,7 +98,7 @@ export default function SongPlayer({ itunesId, onStarted, onFailed, onSkip, skip
       if (a) { a.onplaying = a.onpause = a.onended = a.onerror = a.ontimeupdate = null; a.pause(); }
       audioRef.current = null;
     };
-  }, [itunesId, attempt]);
+  }, [itunesId, audioUrl, attempt]);
 
   const toggle = () => {
     if (status === 'error') { setStatus('loading'); setAttempt(n => n + 1); return; } // tap to retry
@@ -122,13 +125,13 @@ export default function SongPlayer({ itunesId, onStarted, onFailed, onSkip, skip
         cursor: status === 'loading' ? 'default' : 'pointer', minWidth:200,
       }}>{label}</button>
       <span style={{ fontFamily:'var(--font-cairo)', fontSize:11, color:'#555', marginTop:6 }}>
-        {solo ? 'مقطع قصير (٥ ثوانٍ) · العدّاد (30 ثانية) يبدأ عند التشغيل · ♪ Preview by Apple' : 'مقطع قصير (٥ ثوانٍ) · العدّاد يبدأ عند التشغيل · ♪ Preview by Apple'}
+        {`مقطع قصير · العدّاد${solo ? ' (30 ثانية)' : ''} يبدأ عند التشغيل`}{audioUrl ? <> · <a href="/image-credits.html" target="_blank" rel="noopener">المصادر</a></> : ' · ♪ Preview by Apple'}
       </span>
       {onSkip && attempted && skipsLeft > 0 && status !== 'loading' && (
         <button onClick={onSkip} style={{
           fontFamily:'var(--font-cairo)', fontWeight:700, fontSize:13, marginTop:8, padding:'6px 14px', borderRadius:20,
           border:'1px solid #8B1A1A', background:'transparent', color:'#8B1A1A', cursor:'pointer',
-        }}>🔄 لا تسمع الصوت؟ بدّل الأغنية ({skipsLeft})</button>
+        }}>🔄 لا تسمع الصوت؟ بدّل المقطع ({skipsLeft})</button>
       )}
     </div>
   );

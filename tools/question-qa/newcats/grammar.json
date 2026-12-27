@@ -1,0 +1,2165 @@
+{
+"category": "Grammar",
+"rows": [
+{
+"points": 200,
+"q": "She ___ to school every day.",
+"o": [
+"goes",
+"go",
+"going",
+"gone"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "They ___ football in the park right now.",
+"o": [
+"are playing",
+"is playing",
+"plays",
+"playing"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I ___ a letter yesterday.",
+"o": [
+"wrote",
+"write",
+"written",
+"writing"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "There ___ three cats in the garden.",
+"o": [
+"are",
+"is",
+"am",
+"be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "My father ___ like coffee.",
+"o": [
+"doesn't",
+"don't",
+"isn't",
+"aren't"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "___ you speak Arabic?",
+"o": [
+"Do",
+"Does",
+"Are",
+"Is"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "He is ___ than his brother.",
+"o": [
+"taller",
+"tall",
+"tallest",
+"more tall"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "This is ___ umbrella.",
+"o": [
+"an",
+"a",
+"two",
+"many"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "We have English lessons ___ Monday.",
+"o": [
+"on",
+"in",
+"at",
+"of"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "The meeting starts ___ seven o'clock.",
+"o": [
+"at",
+"on",
+"in",
+"of"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "My birthday is ___ July.",
+"o": [
+"in",
+"on",
+"at",
+"to"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Look at ___ birds over there!",
+"o": [
+"those",
+"this",
+"that",
+"much"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "How ___ water do you drink daily?",
+"o": [
+"much",
+"many",
+"few",
+"lot"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "How ___ brothers have you got?",
+"o": [
+"many",
+"much",
+"any",
+"lot"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Sara lost ___ keys this morning.",
+"o": [
+"her",
+"she",
+"hers",
+"herself"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "This book belongs to me. It is ___.",
+"o": [
+"mine",
+"my",
+"our",
+"your"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Can you help ___, please?",
+"o": [
+"us",
+"we",
+"our",
+"ours"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "The children ___ very happy yesterday.",
+"o": [
+"were",
+"was",
+"are",
+"be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "___ Ali at home last night?",
+"o": [
+"Was",
+"Were",
+"Did",
+"Is"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I can ___ very fast.",
+"o": [
+"swim",
+"to swim",
+"swimming",
+"swims"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "She ___ her homework every evening.",
+"o": [
+"does",
+"do",
+"doing",
+"done"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "We ___ to the zoo last Friday.",
+"o": [
+"went",
+"go",
+"goes",
+"gone"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "He didn't ___ breakfast this morning.",
+"o": [
+"eat",
+"ate",
+"eats",
+"eaten"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Listen! The baby ___.",
+"o": [
+"is crying",
+"are crying",
+"crying now",
+"be crying"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "___ your mother work in a hospital?",
+"o": [
+"Does",
+"Do",
+"Is",
+"Has"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I ___ not tired at all.",
+"o": [
+"am",
+"is",
+"are",
+"be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Ahmad and I ___ good friends.",
+"o": [
+"are",
+"am",
+"is",
+"be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "It is the ___ building in our city.",
+"o": [
+"tallest",
+"taller",
+"most tall",
+"more tall"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "This test is ___ difficult than the last one.",
+"o": [
+"more",
+"most",
+"much",
+"many"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I have two ___ and one daughter.",
+"o": [
+"sons",
+"son",
+"son's",
+"sones"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "There isn't ___ milk in the fridge.",
+"o": [
+"any",
+"a",
+"many",
+"few"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Would you like ___ tea?",
+"o": [
+"some",
+"many",
+"few",
+"these"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "What ___ your name?",
+"o": [
+"is",
+"are",
+"am",
+"be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "___ do you live?",
+"o": [
+"Where",
+"What",
+"Who",
+"Which one"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "___ are you crying?",
+"o": [
+"Why",
+"What",
+"Who",
+"Which"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "The cat is hiding ___ the bed, so I cannot see it.",
+"o": [
+"under",
+"between",
+"during",
+"since"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "My sister ___ a new bicycle.",
+"o": [
+"has",
+"have",
+"having",
+"are"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "They ___ got a big house.",
+"o": [
+"have",
+"has",
+"are",
+"is"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Please ___ quiet in the library.",
+"o": [
+"be",
+"are",
+"is",
+"being"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "___ run near the swimming pool!",
+"o": [
+"Don't",
+"Not",
+"Doesn't",
+"No to"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I am going ___ my grandmother tomorrow.",
+"o": [
+"to visit",
+"visit",
+"visiting to",
+"visited"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "She likes ___ books before bed.",
+"o": [
+"reading",
+"read",
+"reads",
+"readed"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Yesterday it ___ very cold.",
+"o": [
+"was",
+"were",
+"is",
+"be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "Look! It ___ to rain.",
+"o": [
+"is starting",
+"are starting",
+"starting",
+"be starting"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "She sings very ___.",
+"o": [
+"beautifully",
+"beautiful",
+"more beautiful",
+"beauty"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "She is a ___ driver.",
+"o": [
+"careful",
+"carefully",
+"care",
+"caring about"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I brush my teeth ___ I go to bed.",
+"o": [
+"before",
+"during",
+"until of",
+"than"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I wanted to go, ___ I was too tired.",
+"o": [
+"but",
+"despite",
+"during",
+"than"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "We stayed inside ___ it was raining.",
+"o": [
+"because",
+"because of",
+"despite",
+"during"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "The shop is ___ to the bank.",
+"o": [
+"next",
+"near of",
+"beside",
+"between"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I ___ seen that film twice.",
+"o": [
+"have",
+"has",
+"am",
+"was"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "My uncle is ___ engineer.",
+"o": [
+"an",
+"a",
+"two",
+"many"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "The sun ___ in the east.",
+"o": [
+"rises",
+"rise",
+"rising",
+"risen"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "___ they coming to the party tonight?",
+"o": [
+"Are",
+"Do",
+"Is",
+"Does"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "There are ___ apples in the basket.",
+"o": [
+"some",
+"any",
+"much",
+"a"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "These shoes are too small; I need a bigger ___.",
+"o": [
+"pair",
+"pairs",
+"couple of",
+"two"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "She can't ___ a car yet.",
+"o": [
+"drive",
+"drives",
+"driving",
+"to drive"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "What ___ you doing at the moment?",
+"o": [
+"are",
+"do",
+"is",
+"does"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "This is my ___ room; he sleeps here.",
+"o": [
+"brother's",
+"brother",
+"brothers",
+"of brother"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 200,
+"q": "I always ___ up early on school days.",
+"o": [
+"get",
+"gets",
+"getting",
+"am get"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I ___ in this city since 2015.",
+"o": [
+"have lived",
+"live",
+"am living",
+"lives"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "When I arrived, the train ___ already left.",
+"o": [
+"had",
+"has",
+"have",
+"was"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "If I ___ more money, I would travel the world.",
+"o": [
+"had",
+"have",
+"will have",
+"am having"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "If it is sunny tomorrow, we ___ to the beach.",
+"o": [
+"will go",
+"have gone",
+"had gone",
+"going"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "While I ___ dinner, the phone rang.",
+"o": [
+"was cooking",
+"am cooking",
+"have cooked",
+"cook"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "This bridge ___ built in 1932.",
+"o": [
+"was",
+"is being",
+"has",
+"did"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "English ___ spoken in many countries.",
+"o": [
+"is",
+"are",
+"has",
+"does"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "She asked me where I ___.",
+"o": [
+"lived",
+"do live",
+"am live",
+"living"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "He told me that he ___ busy.",
+"o": [
+"was",
+"be",
+"being",
+"been"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "You ___ smoke here; it is strictly forbidden.",
+"o": [
+"mustn't",
+"mustn't to",
+"couldn't have",
+"don't must"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "Tomorrow is a holiday, so you don't ___ get up early.",
+"o": [
+"have to",
+"must",
+"should",
+"can to"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I'm looking forward to ___ you soon.",
+"o": [
+"seeing",
+"see",
+"saw",
+"seen"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "She enjoys ___ in the sea.",
+"o": [
+"swimming",
+"to swim",
+"swim",
+"swam"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "They decided ___ a new car.",
+"o": [
+"to buy",
+"buying",
+"to buying",
+"to bought"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "He avoided ___ my question.",
+"o": [
+"answering",
+"to answer",
+"answer",
+"answered"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I'm used to ___ up early now.",
+"o": [
+"getting",
+"get",
+"got",
+"gets"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "My grandfather used to ___ long stories.",
+"o": [
+"tell",
+"telling",
+"told",
+"tells"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "The man ___ lives next door is a doctor.",
+"o": [
+"who",
+"which",
+"whose",
+"whom"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "The woman ___ car was stolen called the police.",
+"o": [
+"whose",
+"who",
+"which",
+"whom"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "This is the house ___ I was born.",
+"o": [
+"where",
+"which",
+"who",
+"when"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "You're a teacher, ___ you?",
+"o": [
+"aren't",
+"don't",
+"isn't",
+"are"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "She never visits us, ___ she?",
+"o": [
+"does",
+"doesn't",
+"is",
+"has"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I have ___ friends here, so I never feel lonely.",
+"o": [
+"a few",
+"a little",
+"much",
+"a lot"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "There is very ___ time left, so hurry up!",
+"o": [
+"little",
+"few",
+"a few",
+"many"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "Neither my parents nor my brother ___ fish.",
+"o": [
+"likes",
+"are liking",
+"liking",
+"to like"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "Each of the students ___ a certificate.",
+"o": [
+"has received",
+"have receiving",
+"receiving",
+"are received"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "This is ___ interesting book I have ever read.",
+"o": [
+"the most",
+"more",
+"most of",
+"the more"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "The older I get, the ___ I understand.",
+"o": [
+"more",
+"most",
+"much",
+"many"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "He is not as ___ as his sister.",
+"o": [
+"clever",
+"cleverer",
+"cleverest",
+"more clever"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I wish I ___ how to play the piano.",
+"o": [
+"knew",
+"know",
+"will know",
+"am knowing"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "You look exhausted. You ___ take a rest.",
+"o": [
+"should",
+"ought",
+"should to",
+"must to"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "She ___ be at home; her car is in the drive and the lights are on.",
+"o": [
+"must",
+"musts",
+"must to",
+"must be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "That ___ be Tom; he is in Australia this week.",
+"o": [
+"can't",
+"can't to",
+"isn't",
+"don't can"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I ___ him yesterday at the market.",
+"o": [
+"saw",
+"have seen",
+"am seeing",
+"seen"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "How long ___ waiting here?",
+"o": [
+"have you been",
+"are you",
+"do you",
+"you have been"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "By the time we got there, the film ___.",
+"o": [
+"had started",
+"has started",
+"starts",
+"was start"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "This time tomorrow, I ___ over the Atlantic.",
+"o": [
+"will be flying",
+"am be flying",
+"have been flew",
+"will flying"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "If I were you, I ___ apologise to her.",
+"o": [
+"would",
+"will",
+"am",
+"did"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "We'll wait here until he ___ back.",
+"o": [
+"comes",
+"will come",
+"would come",
+"came"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "Unless you ___ now, you will miss the bus.",
+"o": [
+"leave",
+"don't leave",
+"will leave",
+"left"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "He succeeded ___ passing the exam.",
+"o": [
+"in",
+"on",
+"at",
+"to"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "She apologised ___ being late.",
+"o": [
+"for",
+"of",
+"from",
+"to"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "It depends ___ the weather.",
+"o": [
+"on",
+"of",
+"from",
+"at"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I prefer tea ___ coffee.",
+"o": [
+"to",
+"than",
+"from",
+"of"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "The film was so ___ that I fell asleep.",
+"o": [
+"boring",
+"bored",
+"bore",
+"boredom"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "We were very ___ in the lecture.",
+"o": [
+"interested",
+"interesting",
+"interest",
+"interests"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "You had better ___ your coat; it's freezing.",
+"o": [
+"take",
+"to take",
+"taking",
+"took"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "My parents made me ___ my room.",
+"o": [
+"tidy",
+"to tidy",
+"tidying",
+"tidied"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "She has her hair ___ every month.",
+"o": [
+"cut",
+"to cut",
+"cutting",
+"cuts"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "___ it was raining heavily, they continued the match.",
+"o": [
+"Although",
+"Despite",
+"However",
+"In spite"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "___ the traffic, we arrived on time.",
+"o": [
+"Despite",
+"Although",
+"Even",
+"However"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I didn't go to the party because I ___ invited.",
+"o": [
+"wasn't",
+"didn't",
+"don't",
+"weren't"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "He suggested ___ to the museum.",
+"o": [
+"going",
+"to go",
+"go",
+"gone"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "The work must ___ finished by Friday.",
+"o": [
+"be",
+"being",
+"been",
+"to be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I have ___ information that might help you.",
+"o": [
+"some",
+"an",
+"many",
+"a few"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "Would you mind ___ the window?",
+"o": [
+"closing",
+"to close",
+"close",
+"closed"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "She is the girl ___ I told you about.",
+"o": [
+"that",
+"whose",
+"where",
+"what"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "I haven't finished my project ___.",
+"o": [
+"yet",
+"since",
+"ago",
+"just"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "We have been friends ___ ten years.",
+"o": [
+"for",
+"since",
+"during",
+"from"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 400,
+"q": "Nobody phoned while I was out, ___?",
+"o": [
+"did they",
+"didn't they",
+"did he not",
+"didn't anyone"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Never ___ such a breathtaking view.",
+"o": [
+"have I seen",
+"I have seen",
+"I saw",
+"saw I"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Hardly had we sat down ___ the phone rang.",
+"o": [
+"when",
+"that",
+"then",
+"so"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "No sooner had she left ___ it began to pour.",
+"o": [
+"than",
+"when",
+"then",
+"that"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Not only ___ late, but he also forgot the documents.",
+"o": [
+"was he",
+"he was",
+"he is",
+"has he"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Only after the meeting ___ how serious the problem was.",
+"o": [
+"did I realise",
+"I realised",
+"realised I",
+"I did realise"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ you need any further help, please contact us.",
+"o": [
+"Should",
+"Would",
+"Might",
+"Could"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ I known about the delay, I would have stayed at home.",
+"o": [
+"Had",
+"If",
+"Have",
+"Should"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Were it not ___ your support, we would have given up.",
+"o": [
+"for",
+"of",
+"by",
+"with"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "If she had studied medicine, she ___ a doctor now.",
+"o": [
+"would be",
+"will be",
+"had been",
+"is being"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "If he weren't so careless, he ___ his passport last week.",
+"o": [
+"wouldn't have lost",
+"hadn't have lost",
+"doesn't have lost",
+"would haven't lost"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "It's high time we ___ something about this.",
+"o": [
+"did",
+"have done",
+"will do",
+"are doing"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "I'd rather you ___ here; it is bad for my chest.",
+"o": [
+"didn't smoke",
+"to not smoke",
+"not smoking",
+"won't smoke"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The committee recommended that the rule ___ abolished.",
+"o": [
+"be",
+"being",
+"to be",
+"been"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "It is essential that every applicant ___ the form in person, not just online.",
+"o": [
+"sign",
+"signing",
+"to sign",
+"signed"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "He behaves as though he ___ the whole company, but he is only an intern.",
+"o": [
+"owned",
+"will own",
+"owning",
+"to own"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "She denied ___ the money.",
+"o": [
+"having taken",
+"to have taken",
+"to take",
+"have taken"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ finished the report, he went home.",
+"o": [
+"Having",
+"Have",
+"Has",
+"Had"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ from the top of the hill, the town looks tiny.",
+"o": [
+"Seen",
+"Seeing",
+"Saw",
+"Having saw"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The suspect is believed ___ the country last night.",
+"o": [
+"to have left",
+"to having left",
+"that has left",
+"having to left"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "I regret ___ you that your application has been unsuccessful.",
+"o": [
+"to inform",
+"inform",
+"for informing",
+"having inform"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Stop ___ that noise; I'm trying to concentrate.",
+"o": [
+"making",
+"make",
+"made",
+"from make"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "I clearly remember ___ the door before we left, because I can still hear the click.",
+"o": [
+"locking",
+"to lock",
+"lock",
+"have lock"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "We had difficulty ___ a parking space.",
+"o": [
+"finding",
+"to find",
+"find",
+"found"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "There is no point ___ about it now.",
+"o": [
+"in worrying",
+"for worry",
+"of worried",
+"to worrying"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The report, ___ findings were published on Monday, has caused concern.",
+"o": [
+"whose",
+"which",
+"of which",
+"that"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "He has two sisters, neither of ___ lives nearby.",
+"o": [
+"whom",
+"who",
+"them",
+"which"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The speed ___ the virus spread surprised scientists.",
+"o": [
+"at which",
+"which",
+"in that",
+"of which"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ you say, I will not change my mind.",
+"o": [
+"Whatever",
+"However",
+"No matter",
+"Although"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ hard she tried, she could not open the jar.",
+"o": [
+"However",
+"Whatever",
+"Although",
+"Despite"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Tired ___ he was, he kept on working.",
+"o": [
+"though",
+"despite",
+"however",
+"even"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Such ___ the force of the storm that trees were uprooted.",
+"o": [
+"was",
+"did",
+"has",
+"so"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "So rapidly ___ that few people could keep up.",
+"o": [
+"did prices rise",
+"prices did rise",
+"rose did prices",
+"prices rose did"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Under no circumstances ___ this door.",
+"o": [
+"should you open",
+"you should open",
+"you open should",
+"open you should"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Little ___ that his life was about to change.",
+"o": [
+"did he know",
+"he knew",
+"knew he did",
+"he did know"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Not until years later ___ the truth.",
+"o": [
+"did she discover",
+"she discovered",
+"discovered she",
+"she did discover"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "It was not until midnight ___ the guests left.",
+"o": [
+"that",
+"when did",
+"than",
+"which time"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "What I need ___ a long holiday.",
+"o": [
+"is",
+"are",
+"be",
+"being"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "It ___ Mona who solved the puzzle, not Huda.",
+"o": [
+"was",
+"were",
+"did",
+"has"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "You ___ have bought bread; we already had plenty.",
+"o": [
+"needn't",
+"needn't to",
+"mustn't to",
+"don't need"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "I can't find my wallet. I ___ have left it on the bus, but I'm not sure.",
+"o": [
+"might",
+"mights",
+"ought",
+"should to"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "She ___ have been at the office yesterday; she was with me all day.",
+"o": [
+"can't",
+"can't to",
+"isn't",
+"doesn't can"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "By next June, I ___ here for twenty years.",
+"o": [
+"will have been working",
+"will have been work",
+"will be have working",
+"would have been worked"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The hall ___ painted when we visited, so we couldn't go in.",
+"o": [
+"was being",
+"was been",
+"has being",
+"had be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "He is said ___ a fortune in the oil business before he retired.",
+"o": [
+"to have made",
+"to have make",
+"having made",
+"that he made"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "We object ___ treated like children.",
+"o": [
+"to being",
+"to be",
+"being",
+"against be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "She is not accustomed to ___ to in that tone.",
+"o": [
+"being spoken",
+"be spoken",
+"speak",
+"have spoken"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The more evidence we gathered, ___ the case became.",
+"o": [
+"the stronger",
+"the strongest",
+"more the strong",
+"the strength"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The new model is nowhere near ___ as the old one.",
+"o": [
+"as reliable",
+"so reliability",
+"more reliable",
+"reliable than"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ the weather improve, the match will go ahead.",
+"o": [
+"Should",
+"If",
+"Would",
+"Did"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Scarcely ___ the station when the train pulled out.",
+"o": [
+"had he reached",
+"he had reached",
+"he reached",
+"did he reached"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "He talks as if he ___ there himself, although he was not even born then.",
+"o": [
+"had been",
+"having been",
+"to be",
+"be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Had it not been for the lifeguard, the boy ___.",
+"o": [
+"might have drowned",
+"may drown",
+"had drowned",
+"will have drowned"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The manager had the technician ___ the server.",
+"o": [
+"restart",
+"restarted",
+"to restart",
+"restarts"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "I didn't expect there ___ so many people.",
+"o": [
+"to be",
+"be",
+"being",
+"were be"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "The children were nowhere ___.",
+"o": [
+"to be seen",
+"for being seen",
+"to being seen",
+"to see"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "With the deadline ___, the team worked through the night.",
+"o": [
+"approaching",
+"approached it",
+"to approaching",
+"is approaching"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "___ to the public last year, the gallery has already become popular.",
+"o": [
+"Opened",
+"Opening it",
+"Having open",
+"To opening"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "It is no use ___ to persuade him.",
+"o": [
+"trying",
+"for try",
+"that try",
+"tried"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Far ___ it from me to criticise, but this plan is flawed.",
+"o": [
+"be",
+"is",
+"being",
+"was"
+],
+"image": null,
+"credit": null
+},
+{
+"points": 600,
+"q": "Rarely ___ such a generous offer.",
+"o": [
+"does one receive",
+"one receives",
+"receives one",
+"one does receive"
+],
+"image": null,
+"credit": null
+}
+]
+}
