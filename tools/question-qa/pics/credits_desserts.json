@@ -1,0 +1,298 @@
+[
+ {
+  "title": "Knafeh",
+  "file": "Künefe.jpg",
+  "license": "CC BY 2.0",
+  "artist": "elif ayse",
+  "page": "https://commons.wikimedia.org/wiki/File:K%C3%BCnefe.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Baklava",
+  "file": "Baklava(1).png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sakaman",
+  "page": "https://commons.wikimedia.org/wiki/File:Baklava(1).png",
+  "needs_attribution": true
+ },
+ {
+  "title": "Basbousa",
+  "file": "Basboosa.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "stu_spivack",
+  "page": "https://commons.wikimedia.org/wiki/File:Basboosa.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Qatayef",
+  "file": "قطايف_عصافيري2.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "عباد ديرانية",
+  "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B7%D8%A7%D9%8A%D9%81_%D8%B9%D8%B5%D8%A7%D9%81%D9%8A%D8%B1%D9%8A2.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Croissant",
+  "file": "Croissant-Petr_Kratochvil.jpg",
+  "license": "CC0",
+  "artist": "Petr Kratochvil",
+  "page": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg",
+  "needs_attribution": false
+ },
+ {
+  "title": "Waffle",
+  "file": "Waffles_with_Strawberries.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Parkerman &amp; Christie from San Diego, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Macaron",
+  "file": "VanillaMacaron.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michelle Naherny",
+  "page": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Ma'amoul",
+  "file": "Mamoul_biscotti_libanesi.jpg",
+  "license": "CC BY 2.0",
+  "artist": "fugzu",
+  "page": "https://commons.wikimedia.org/wiki/File:Mamoul_biscotti_libanesi.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Turkish delight",
+  "file": "TurkishDelightDisplay.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Quick fix",
+  "page": "https://commons.wikimedia.org/wiki/File:TurkishDelightDisplay.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Banana split",
+  "file": "Banana_split_1.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Edward Allen Lim",
+  "page": "https://commons.wikimedia.org/wiki/File:Banana_split_1.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Tiramisu",
+  "file": "Tiramisu_-_Raffaele_Diomede.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Raffaele Diomede from Pordenone, ITALIA",
+  "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Éclair",
+  "file": "Two_Safeway_Chocolate_Eclairs_(19043880936).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Willis Lam",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Safeway_Chocolate_Eclairs_(19043880936).jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Jalebi",
+  "file": "Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Gpkp",
+  "page": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Cannoli",
+  "file": "Cannoli_siciliani_al_Caffè_Impero,_ad_Alcamo.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ensahequ",
+  "page": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero,_ad_Alcamo.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Crème brûlée",
+  "file": "2014_0531_Crème_brûlée_Doi_Mae_Salong_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Takeaway",
+  "page": "https://commons.wikimedia.org/wiki/File:2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_(cropped).jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Mille-feuille",
+  "file": "Mille-feuille_français_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Zantastik",
+  "page": "https://commons.wikimedia.org/wiki/File:Mille-feuille_fran%C3%A7ais_1.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Profiterole",
+  "file": "Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg",
+  "license": "CC0",
+  "artist": "Romainbehar",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg",
+  "needs_attribution": false
+ },
+ {
+  "title": "Panettone",
+  "file": "Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+  "license": "CC BY 2.0",
+  "artist": "N i c o l a from Fiumicino (Rome), Italy",
+  "page": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Black Forest gateau",
+  "file": "Black_Forest_gateau.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Mikelo",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Stroopwafel",
+  "file": "Stroopwafels_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Takeaway",
+  "page": "https://commons.wikimedia.org/wiki/File:Stroopwafels_01.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Fortune cookie",
+  "file": "Fortune_cookies.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Ksayer1",
+  "page": "https://commons.wikimedia.org/wiki/File:Fortune_cookies.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Gulab jamun",
+  "file": "Gulab-jamun-wallpaper-1.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sapra5379",
+  "page": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Mooncake",
+  "file": "Mooncake_3-4,_lotus_seed_paste.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Fanny Schertzer",
+  "page": "https://commons.wikimedia.org/wiki/File:Mooncake_3-4,_lotus_seed_paste.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Dorayaki",
+  "file": "Dorayaki_001_(3).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ocdp",
+  "page": "https://commons.wikimedia.org/wiki/File:Dorayaki_001_(3).jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Croquembouche",
+  "file": "Croquembouche_wedding_cake.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Eric Baker",
+  "page": "https://commons.wikimedia.org/wiki/File:Croquembouche_wedding_cake.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Paris–Brest",
+  "file": "Paris-Brest_IMG_0875.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "Deror_avi",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris-Brest_IMG_0875.JPG",
+  "needs_attribution": true
+ },
+ {
+  "title": "Dango",
+  "file": "Mitarashi_dango_by_denver935.jpg",
+  "license": "CC BY 2.0",
+  "artist": "denver935",
+  "page": "https://commons.wikimedia.org/wiki/File:Mitarashi_dango_by_denver935.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Lamington",
+  "file": "Mocha_Flake_amingtons.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Zeitgeistlondon",
+  "page": "https://commons.wikimedia.org/wiki/File:Mocha_Flake_amingtons.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Semla",
+  "file": "SemlaFlickr.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Frugan",
+  "page": "https://commons.wikimedia.org/wiki/File:SemlaFlickr.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Sfogliatella",
+  "file": "Sfogliatelle_ricce_e_frolle.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Saggittarius A",
+  "page": "https://commons.wikimedia.org/wiki/File:Sfogliatelle_ricce_e_frolle.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Linzer torte",
+  "file": "Foto.Linzertorte.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Leo Jindrak (Originally uploaded by: Uwe berger)",
+  "page": "https://commons.wikimedia.org/wiki/File:Foto.Linzertorte.JPG",
+  "needs_attribution": true
+ },
+ {
+  "title": "Kransekake",
+  "file": "Kransekage_(wreath_cake).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Lorie Shaull",
+  "page": "https://commons.wikimedia.org/wiki/File:Kransekage_(wreath_cake).jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Kaiserschmarrn",
+  "file": "2015_0731_Kaiserschmarrn_Apfelsoße_Edelweisshütte_Sölden.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Takeaway",
+  "page": "https://commons.wikimedia.org/wiki/File:2015_0731_Kaiserschmarrn_Apfelso%C3%9Fe_Edelweissh%C3%BCtte_S%C3%B6lden.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Makroudh",
+  "file": "Makrouds.JPG",
+  "license": "Public domain",
+  "artist": "Credits to Mourad Ben Abdallah / Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Makrouds.JPG",
+  "needs_attribution": false
+ },
+ {
+  "title": "Pandoro",
+  "file": "Pandoro_with_slice.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Wittylama",
+  "page": "https://commons.wikimedia.org/wiki/File:Pandoro_with_slice.jpg",
+  "needs_attribution": true
+ },
+ {
+  "title": "Nanaimo bar",
+  "file": "Nanaimo_bar.JPG",
+  "license": "CC BY 2.5",
+  "artist": "Stephanie Spencer",
+  "page": "https://commons.wikimedia.org/wiki/File:Nanaimo_bar.JPG",
+  "needs_attribution": true
+ },
+ {
+  "title": "Quindim",
+  "file": "Quindim.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Leonardo \"Leguas\" Carvalho",
+  "page": "https://commons.wikimedia.org/wiki/File:Quindim.jpg",
+  "needs_attribution": true
+ }
+]
