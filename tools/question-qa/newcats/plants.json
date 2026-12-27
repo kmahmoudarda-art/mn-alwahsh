@@ -1,0 +1,2389 @@
+{
+ "category": "النباتات",
+ "rows": [
+  {
+   "points": 200,
+   "q": "ما الغاز الذي تمتصه النباتات من الهواء لصنع غذائها؟",
+   "o": [
+    "ثاني أكسيد الكربون",
+    "غاز أول أكسيد",
+    "غاز الهيليوم",
+    "غاز النيتروجين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الغاز الذي تطلقه النباتات أثناء عملية البناء الضوئي؟",
+   "o": [
+    "الأكسجين",
+    "الهيدروجين",
+    "النيتروجين",
+    "الميثان"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي جزء من النبات يمتص الماء من التربة؟",
+   "o": [
+    "الجذور",
+    "الأزهار",
+    "الثمار",
+    "البذور"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما المادة التي تعطي أوراق النبات لونها الأخضر؟",
+   "o": [
+    "الكلوروفيل",
+    "الكاروتين",
+    "الميلانين",
+    "الهيموغلوبين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما مصدر الطاقة الذي يعتمد عليه النبات في صنع غذائه؟",
+   "o": [
+    "ضوء الشمس",
+    "ضوء القمر",
+    "حرارة التربة",
+    "حركة الرياح"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما العملية التي يصنع بها النبات غذاءه بنفسه؟",
+   "o": [
+    "البناء الضوئي",
+    "التنفس الخلوي",
+    "التخمر الكحولي",
+    "الهضم الكيميائي"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي شجرة تعطينا ثمار البلوط؟",
+   "o": [
+    "شجرة السنديان",
+    "شجرة الصنوبر",
+    "شجرة الصفصاف",
+    "شجرة النخيل"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "من أي شجرة نحصل على التمر؟",
+   "o": [
+    "نخلة البلح",
+    "نخلة الزيت",
+    "شجرة التين",
+    "شجرة الزيتون"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي نبات صحراوي يخزن الماء وتغطيه الأشواك غالباً؟",
+   "o": [
+    "الصبار",
+    "النعناع",
+    "البقدونس",
+    "الريحان"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما النبات الذي تتبع براعمه الصغيرة حركة الضوء من الشرق إلى الغرب؟",
+   "o": [
+    "دوار الشمس",
+    "شقائق النعمان",
+    "زنبق الماء",
+    "ياسمين الليل"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي حشرة تشتهر بنقل حبوب اللقاح بين الأزهار؟",
+   "o": [
+    "النحلة",
+    "النملة",
+    "الذبابة المنزلية",
+    "الصرصور"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الذي يجمعه النحل من الأزهار ليصنع العسل؟",
+   "o": [
+    "الرحيق",
+    "الصمغ",
+    "اللحاء",
+    "الأشواك"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الشجرة التي تظهر على علم لبنان؟",
+   "o": [
+    "شجرة الأرز",
+    "شجرة الزيتون",
+    "شجرة النخيل",
+    "شجرة السرو"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي ورقة شجر تتوسط علم كندا؟",
+   "o": [
+    "ورقة القيقب",
+    "ورقة البلوط",
+    "ورقة التين",
+    "ورقة الزيتون"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما النبات الأخضر العطري الذي يضاف عادة إلى الشاي؟",
+   "o": [
+    "النعناع",
+    "الخس",
+    "السبانخ",
+    "الملفوف"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي نبات هو الغذاء المفضل لدب الباندا العملاق؟",
+   "o": [
+    "الخيزران",
+    "البرسيم",
+    "القمح",
+    "الصبار"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الجزء الذي يحمل الأوراق ويرفعها في النبات؟",
+   "o": [
+    "الساق",
+    "الجذر",
+    "البذرة",
+    "المتك"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ماذا نسمي الأشجار التي تخسر خضرتها كل خريف؟",
+   "o": [
+    "متساقطة الأوراق",
+    "دائمة الخضرة",
+    "عارية البذور",
+    "استوائية المناخ"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الأداة التي تستخدم عادة لسقي أزهار الحديقة المنزلية؟",
+   "o": [
+    "مرشة الماء",
+    "مقص التقليم",
+    "مجرفة التربة",
+    "عربة اليد"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الأداة المستخدمة لقص الأغصان الصغيرة وتهذيب الشجيرات؟",
+   "o": [
+    "مقص التقليم",
+    "مرشة الماء",
+    "مشط الأوراق",
+    "مضخة الري"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "من أي جزء من النبات ينمو النبات الجديد عادة عند الزراعة؟",
+   "o": [
+    "البذرة",
+    "الشوكة",
+    "التويج",
+    "اللحاء"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الزهرة التي تشتهر بها هولندا حول العالم؟",
+   "o": [
+    "التوليب",
+    "اللوتس",
+    "الأوركيد",
+    "الياسمين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي زهرة بيضاء عطرة تشتهر بها مدينة دمشق؟",
+   "o": [
+    "الياسمين",
+    "التوليب",
+    "اللوتس",
+    "الأقحوان"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ماذا يسمى المكان المغلق الشفاف المخصص لزراعة النباتات في جو دافئ؟",
+   "o": [
+    "البيت الزجاجي",
+    "الحوض المائي",
+    "المشتل المكشوف",
+    "المخزن المبرد"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الذي يضاف إلى التربة لتزويد النبات بالعناصر الغذائية؟",
+   "o": [
+    "السماد",
+    "الحصى",
+    "الإسمنت",
+    "الملح"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي من هذه النباتات من الأشجار دائمة الخضرة؟",
+   "o": [
+    "السرو",
+    "التين",
+    "الرمان",
+    "المشمش"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما اسم النبات الذي تصنع من أليافه معظم الملابس القطنية؟",
+   "o": [
+    "نبات القطن",
+    "نبات الكتان",
+    "نبات القنب",
+    "نبات الجوت"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ماذا يسمى السائل اللزج الذي يخرج من جذوع بعض الأشجار؟",
+   "o": [
+    "الصمغ",
+    "الرحيق",
+    "العسل",
+    "الزيت"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي نبات ينمو طافياً وله أوراق دائرية على سطح البرك؟",
+   "o": [
+    "زنبق الماء",
+    "دوار الشمس",
+    "إكليل الجبل",
+    "عباد القمر"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الذي يمكن عدّه داخل الشجرة المقطوعة لمعرفة عمرها؟",
+   "o": [
+    "حلقات الجذع",
+    "عقد الأغصان",
+    "عروق الأوراق",
+    "تفرعات الجذور"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما النبات العطري المستخدم أساساً في إعداد التبولة مع البرغل؟",
+   "o": [
+    "البقدونس",
+    "الشبت",
+    "الميرمية",
+    "الزعتر"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي نبتة تستخدم أوراقها الهلامية في ترطيب الجلد؟",
+   "o": [
+    "الألوفيرا",
+    "اللافندر",
+    "البابونج",
+    "الريحان"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الكائن الذي يشبه النبات لكنه لا يقوم بالبناء الضوئي؟",
+   "o": [
+    "الفطر",
+    "السرخس",
+    "الطحلب",
+    "الخيزران"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي فاكهة صفراء طويلة تنمو على شكل عناقيد كبيرة؟",
+   "o": [
+    "الموز",
+    "الأناناس",
+    "الشمام",
+    "المانجو"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي من هذه الثمار تنمو تحت سطح التربة؟",
+   "o": [
+    "الفول السوداني",
+    "التفاح الأخضر",
+    "العنب الأحمر",
+    "التين الشوكي"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي من هذه النباتات متسلق يلتف على الدعامات ويعطينا العنقود؟",
+   "o": [
+    "كرمة العنب",
+    "شجرة اللوز",
+    "نبتة الخس",
+    "شجرة الجوز"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "متى تتفتح معظم الأزهار في المناطق المعتدلة؟",
+   "o": [
+    "فصل الربيع",
+    "فصل الشتاء",
+    "فصل الخريف",
+    "أواخر الخريف"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الذي يحتاجه النبات ليبقى حياً إلى جانب الضوء والهواء؟",
+   "o": [
+    "الماء",
+    "السكر",
+    "الدخان",
+    "الزيت"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ماذا تسمى الأرض المزروعة بأشجار الفاكهة؟",
+   "o": [
+    "البستان",
+    "الصحراء",
+    "المستنقع",
+    "المرعى"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ماذا يسمى المكان الذي تربى فيه الشتلات الصغيرة قبل نقلها؟",
+   "o": [
+    "المشتل",
+    "المخبز",
+    "المنجم",
+    "المرصد"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي زهرة شهيرة تهدى في المناسبات تحمل سيقانها الأشواك غالباً؟",
+   "o": [
+    "الورد",
+    "التوليب",
+    "الياسمين",
+    "البنفسج"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ماذا نسمي مساحة كبيرة تغطيها الأشجار بكثافة؟",
+   "o": [
+    "الغابة",
+    "الواحة",
+    "السهل",
+    "الهضبة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الذي يتحول عادة إلى ثمرة بعد تلقيح الزهرة؟",
+   "o": [
+    "المبيض",
+    "التويج",
+    "الكأس",
+    "المتك"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي من هذه يعد من الخضروات الورقية؟",
+   "o": [
+    "السبانخ",
+    "الجزر",
+    "البصل",
+    "الباذنجان"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الذي يغلف جذع الشجرة من الخارج ويحميه؟",
+   "o": [
+    "اللحاء",
+    "الرحيق",
+    "التويج",
+    "المبيض"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "أي من هذه النباتات يؤكل منه الجزء النامي تحت الأرض؟",
+   "o": [
+    "الجزر",
+    "الخيار",
+    "الفلفل",
+    "الخس"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما الثمرة التي تشتهر بقشرتها الصلبة ومائها الداخلي المنعش؟",
+   "o": [
+    "جوز الهند",
+    "ثمرة المشمش",
+    "ثمرة الخوخ",
+    "حبة التين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذه الزهرة؟",
+   "o": [
+    "التوليب",
+    "اللوتس",
+    "الياسمين",
+    "الأقحوان"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG/500px-%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+   "credit": {
+    "title": "File:צבעונים.JPG",
+    "file": "צבעונים.JPG",
+    "license": "CC0",
+    "artist": "Dina L",
+    "page": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذا النبات الصحراوي؟",
+   "o": [
+    "الصبار",
+    "الخيزران",
+    "السرخس",
+    "البردي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson%2C_Arizona_during_November_%2858%29.jpg/500px-Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson%2C_Arizona_during_November_%2858%29.jpg",
+   "credit": {
+    "title": "File:Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg",
+    "file": "Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "WClarke",
+    "page": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Arizona_during_November_(58).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذه الثمرة؟",
+   "o": [
+    "الفراولة",
+    "الكرز",
+    "الرمان",
+    "الطماطم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg/500px-Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg",
+   "credit": {
+    "title": "File:Garden strawberry (Fragaria × ananassa) single2.jpg",
+    "file": "Garden strawberry (Fragaria × ananassa) single2.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم الفاكهة التي تنمو في الصورة؟",
+   "o": [
+    "الأناناس",
+    "المانجو",
+    "البابايا",
+    "الموز"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg/500px-%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+   "credit": {
+    "title": "File:കൈതച്ചക്ക.jpg",
+    "file": "കൈതച്ചക്ക.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Suniltg at Malayalam Wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم الفاكهة الظاهرة في الصورة؟",
+   "o": [
+    "الموز",
+    "المانجو",
+    "التمر",
+    "البابايا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bananavarieties.jpg",
+   "credit": {
+    "title": "File:Bananavarieties.jpg",
+    "file": "Bananavarieties.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "TimothyPilgrim",
+    "page": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم الفاكهة التي تظهر حباتها الحمراء في الصورة؟",
+   "o": [
+    "الرمان",
+    "التين",
+    "الكرز",
+    "العنب"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/500px-Pomegranate_Juice_%282019%29.jpg",
+   "credit": {
+    "title": "File:Pomegranate Juice (2019).jpg",
+    "file": "Pomegranate Juice (2019).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Augustus Binu : flickr",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذه النبتة العطرية؟",
+   "o": [
+    "النعناع",
+    "البقدونس",
+    "الكزبرة",
+    "الشبت"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Minze.jpg/500px-Minze.jpg",
+   "credit": {
+    "title": "File:Minze.jpg",
+    "file": "Minze.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Simon Eugster --Simon 13:07, 2 July 2006 (UTC)",
+    "page": "https://commons.wikimedia.org/wiki/File:Minze.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم النبات الظاهر في هذه الغابة؟",
+   "o": [
+    "الخيزران",
+    "الصنوبر",
+    "النخيل",
+    "السرو"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Bamboo_forest.jpg/500px-Bamboo_forest.jpg",
+   "credit": {
+    "title": "File:Bamboo forest.jpg",
+    "file": "Bamboo forest.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Kamakura",
+    "page": "https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذه الشجرة المثمرة؟",
+   "o": [
+    "النخلة",
+    "التينة",
+    "الزيتونة",
+    "الرمانة"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Dates005.jpg/500px-Dates005.jpg",
+   "credit": {
+    "title": "File:Dates005.jpg",
+    "file": "Dates005.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nepenthes",
+    "page": "https://commons.wikimedia.org/wiki/File:Dates005.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذه الخضار؟",
+   "o": [
+    "الباذنجان",
+    "الفلفل",
+    "الخيار",
+    "الكوسا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Solanum_melongena_24_08_2012_%281%29.JPG/500px-Solanum_melongena_24_08_2012_%281%29.JPG",
+   "credit": {
+    "title": "File:Solanum melongena 24 08 2012 (1).JPG",
+    "file": "Solanum melongena 24 08 2012 (1).JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Joydeep",
+    "page": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذه الثمار البرتقالية الكبيرة؟",
+   "o": [
+    "اليقطين",
+    "البطيخ",
+    "الشمام",
+    "البرتقال"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/FrenchMarketPumpkinsB.jpg/500px-FrenchMarketPumpkinsB.jpg",
+   "credit": {
+    "title": "File:FrenchMarketPumpkinsB.jpg",
+    "file": "FrenchMarketPumpkinsB.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Infrogmation of New Orleans",
+    "page": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم الثمار الظاهرة على هذا الغصن؟",
+   "o": [
+    "الزيتون",
+    "اللوز",
+    "العنب",
+    "البلوط"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Olivesfromjordan.jpg",
+   "credit": {
+    "title": "File:Olivesfromjordan.jpg",
+    "file": "Olivesfromjordan.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "en:User:Nickfraser",
+    "page": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم هذه الزهرة الوردية؟",
+   "o": [
+    "الورد",
+    "التوليب",
+    "الأوركيد",
+    "اللوتس"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Rosa_rubiginosa_1.jpg/500px-Rosa_rubiginosa_1.jpg",
+   "credit": {
+    "title": "File:Rosa rubiginosa 1.jpg",
+    "file": "Rosa rubiginosa 1.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Stan Shebs",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم الأنسجة التي تنقل الماء من الجذور إلى الأوراق؟",
+   "o": [
+    "الخشب",
+    "اللحاء",
+    "البشرة",
+    "القشرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما النسيج الذي ينقل السكريات من الأوراق إلى بقية أجزاء النبات؟",
+   "o": [
+    "اللحاء",
+    "الخشب",
+    "النخاع",
+    "البشرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا تسمى الفتحات الدقيقة في الأوراق التي يتم عبرها تبادل الغازات؟",
+   "o": [
+    "الثغور",
+    "العديسات",
+    "الشعيرات",
+    "العقد"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا تسمى عملية فقدان النبات للماء على شكل بخار من أوراقه؟",
+   "o": [
+    "النتح",
+    "التكاثف",
+    "الإنبات",
+    "الامتصاص"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما اسم عضو التذكير في الزهرة؟",
+   "o": [
+    "السداة",
+    "الكربلة",
+    "السبلة",
+    "البتلة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الجزء من الزهرة الذي يستقبل حبوب اللقاح؟",
+   "o": [
+    "الميسم",
+    "المتك",
+    "السبلة",
+    "الخيط"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما أسرع النباتات نمواً في العالم؟",
+   "o": [
+    "الخيزران",
+    "الصنوبر",
+    "السنديان",
+    "الزيتون"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "من أي نبات تستخرج الفانيليا؟",
+   "o": [
+    "الأوركيد",
+    "اللافندر",
+    "التوليب",
+    "الزنبق"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "من أي جزء من زهرة الزعفران يؤخذ التابل المعروف؟",
+   "o": [
+    "المياسم",
+    "البتلات",
+    "الجذور",
+    "الأوراق"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "من لحاء أي شجرة تصنع سدادات الفلين الطبيعي؟",
+   "o": [
+    "البلوط",
+    "الصنوبر",
+    "الأرز",
+    "الصفصاف"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة التي يؤخذ منها المطاط الطبيعي أساساً؟",
+   "o": [
+    "هيفيا البرازيلية",
+    "الأكاسيا السنغالية",
+    "الكينا الزرقاء",
+    "السنديان الأحمر"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة التي تعد أوراقها الغذاء الأساسي لدودة القز؟",
+   "o": [
+    "التوت",
+    "التين",
+    "الصفصاف",
+    "الرمان"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما أوراق الأشجار التي يعتمد عليها حيوان الكوالا في غذائه؟",
+   "o": [
+    "الأوكالبتوس",
+    "السنديان",
+    "الزيتون",
+    "الصنوبر"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "أي نبات من هذه يصطاد الحشرات ليحصل على النيتروجين؟",
+   "o": [
+    "خناق الذباب",
+    "ذيل الحصان",
+    "عباد الشمس",
+    "لسان الثور"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما النبات الذي تنطوي أوراقه بسرعة عند لمسها؟",
+   "o": [
+    "المستحية",
+    "الميرمية",
+    "الخبيزة",
+    "الهندباء"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "البكتيريا النافعة في جذور البقوليات تثبّت أي عنصر من الهواء؟",
+   "o": [
+    "النيتروجين",
+    "الحديد",
+    "الكالسيوم",
+    "الأكسجين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "أي من هذه المحاصيل ينتمي إلى البقوليات؟",
+   "o": [
+    "العدس",
+    "القمح",
+    "الشعير",
+    "الذرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما المجموعة التي ينتمي إليها نبات القمح؟",
+   "o": [
+    "النجيليات",
+    "البقوليات",
+    "الصليبيات",
+    "القرعيات"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما النبات الذي يتكاثر بالأبواغ وليس بالبذور؟",
+   "o": [
+    "السرخس",
+    "الصنوبر",
+    "القمح",
+    "الورد"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا تسمى النباتات التي تكمل دورة حياتها خلال سنة واحدة؟",
+   "o": [
+    "النباتات الحولية",
+    "النباتات المعمرة",
+    "النباتات ثنائية الحول",
+    "النباتات دائمة الخضرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا تسمى زراعة النباتات في محاليل مغذية دون تربة؟",
+   "o": [
+    "الزراعة المائية",
+    "الزراعة البعلية",
+    "الزراعة العضوية",
+    "الزراعة الكثيفة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الفن الياباني المختص بتنمية أشجار مصغرة في أوعية؟",
+   "o": [
+    "البونساي",
+    "الإيكيبانا",
+    "الأوريغامي",
+    "الهايكو"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما اسم الفن الياباني في تنسيق الأزهار؟",
+   "o": [
+    "الإيكيبانا",
+    "البونساي",
+    "الأوريغامي",
+    "الكيمونو"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الزهرة التي يحتفل اليابانيون بتفتحها كل ربيع؟",
+   "o": [
+    "زهرة الكرز",
+    "زهرة اللوتس",
+    "زهرة التوليب",
+    "زهرة الخزامى"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الاسم العربي الآخر لزهرة اللافندر؟",
+   "o": [
+    "الخزامى",
+    "الأقحوان",
+    "البنفسج",
+    "السوسن"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما النبات العطري المعروف أيضاً باسم إكليل الجبل؟",
+   "o": [
+    "الروزماري",
+    "اللافندر",
+    "الأوريغانو",
+    "الكزبرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة التي تعرف ثمرتها المجففة باسم القمر الدين؟",
+   "o": [
+    "المشمش",
+    "الخوخ",
+    "التين",
+    "الإجاص"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة التي يستخرج منها خشب وزيت عطري شهير يدخل في صناعة البخور؟",
+   "o": [
+    "شجرة الصندل",
+    "شجرة الأبنوس",
+    "شجرة الماهوغني",
+    "شجرة الساج"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "من أي شجرة يستخرج اللبان العربي؟",
+   "o": [
+    "شجرة البوزويليا",
+    "شجرة الأكاسيا",
+    "شجرة المورينغا",
+    "شجرة السدر"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة التي يؤخذ من لحائها الداخلي تابل القرفة؟",
+   "o": [
+    "شجرة الدارسين",
+    "شجرة الصندل",
+    "شجرة الغار",
+    "شجرة المطاط"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما القرنفل المستخدم في التوابل من الناحية النباتية؟",
+   "o": [
+    "براعم زهرية",
+    "جذور مجففة",
+    "قشور ثمار",
+    "أوراق مطحونة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "من أي جزء من النبات نحصل على الزنجبيل؟",
+   "o": [
+    "الساق الأرضية",
+    "الأوراق الخضراء",
+    "الأزهار المجففة",
+    "البذور الصغيرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الذي نأكله فعلياً من نبات البطاطا؟",
+   "o": [
+    "درنات ساقية",
+    "ثمار ناضجة",
+    "براعم زهرية",
+    "أوراق متضخمة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "في أي صحراء ينمو صبار الساغوارو العملاق؟",
+   "o": [
+    "صحراء سونورا",
+    "صحراء أتاكاما",
+    "صحراء غوبي",
+    "صحراء كالاهاري"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة المعمرة الضخمة التي تشتهر بها السافانا الأفريقية وتخزن الماء؟",
+   "o": [
+    "الباوباب",
+    "الأرز",
+    "الزيتون",
+    "الدلب"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الحشرة التي تعد صديقة للمزارع لأنها تلتهم المن؟",
+   "o": [
+    "الدعسوقة",
+    "الجرادة",
+    "الذبابة البيضاء",
+    "دودة الورق"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الفيتامين الغني به الليمون والبرتقال؟",
+   "o": [
+    "فيتامين سي",
+    "فيتامين دال",
+    "فيتامين كاف",
+    "فيتامين ألف"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة التي تنتج ثمار الكستناء المشوية؟",
+   "o": [
+    "القسطل",
+    "الزان",
+    "الدردار",
+    "الحور"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "أي من هذه النباتات تعد من نباتات الظل الداخلية الشهيرة؟",
+   "o": [
+    "البوتس",
+    "القمح",
+    "دوار الشمس",
+    "القطن"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا تسمى الأوراق الملونة التي تحيط بأعضاء الزهرة وتجذب الحشرات؟",
+   "o": [
+    "البتلات",
+    "السبلات",
+    "المياسم",
+    "الأسدية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا تسمى الأوراق الخضراء التي تحمي البرعم الزهري قبل تفتحه؟",
+   "o": [
+    "السبلات",
+    "البتلات",
+    "المتوك",
+    "الأقلام"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما المادة التي تخزن فيها النباتات غذاءها الفائض غالباً؟",
+   "o": [
+    "النشا",
+    "الجليكوجين",
+    "الكيراتين",
+    "الكولاجين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا يسمى خروج الجنين من البذرة وبدء نموه؟",
+   "o": [
+    "الإنبات",
+    "التلقيح",
+    "النتح",
+    "التطعيم"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "أي من هذه النباتات تنتشر بذوره بالريح بمظلات ريشية صغيرة؟",
+   "o": [
+    "الهندباء البرية",
+    "جوز الهند",
+    "شجرة الأفوكادو",
+    "شجرة المانجو"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الثمرة التي تطفو لمسافات طويلة في البحر لتنتشر؟",
+   "o": [
+    "جوز الهند",
+    "ثمرة الأفوكادو",
+    "ثمرة الرمان",
+    "حبة الجوز"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الفيتامين الذي يشتهر الجزر بتوفير مادته الأولية؟",
+   "o": [
+    "فيتامين ألف",
+    "فيتامين سي",
+    "فيتامين دال",
+    "فيتامين كاف"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما الشجرة التي يعطينا نسغها الشراب الحلو المشهور في كندا؟",
+   "o": [
+    "القيقب السكري",
+    "الصنوبر الأبيض",
+    "البلوط الأحمر",
+    "الأرز الغربي"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما النبات الذي يصنع من أليافه قماش الكتان؟",
+   "o": [
+    "نبات اللينوم",
+    "نبات القنب",
+    "نبات القطن",
+    "نبات الجوت"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "أي نبتة يصنع من أزهارها شاي معروف بتهدئة الأعصاب؟",
+   "o": [
+    "البابونج",
+    "القرنفل",
+    "الزنجبيل",
+    "الكركم"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ماذا تسمى النباتات التي تعيش لأكثر من سنتين؟",
+   "o": [
+    "النباتات المعمرة",
+    "النباتات الحولية",
+    "النباتات ثنائية الحول",
+    "النباتات الموسمية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذه الزهرة المائية؟",
+   "o": [
+    "اللوتس",
+    "التوليب",
+    "الأوركيد",
+    "الكاميليا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sacred_lotus_Nelumbo_nucifera.jpg/500px-Sacred_lotus_Nelumbo_nucifera.jpg",
+   "credit": {
+    "title": "File:Sacred lotus Nelumbo nucifera.jpg",
+    "file": "Sacred lotus Nelumbo nucifera.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "T.Voekler",
+    "page": "https://commons.wikimedia.org/wiki/File:Sacred_lotus_Nelumbo_nucifera.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذه الأزهار المتدلية؟",
+   "o": [
+    "الأوركيد",
+    "الياسمين",
+    "الوستارية",
+    "اللافندر"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Phalaenopsis_philippinensis_NationalOrchidGarden-Singapore.jpg/500px-Phalaenopsis_philippinensis_NationalOrchidGarden-Singapore.jpg",
+   "credit": {
+    "title": "File:Phalaenopsis philippinensis NationalOrchidGarden-Singapore.jpg",
+    "file": "Phalaenopsis philippinensis NationalOrchidGarden-Singapore.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_philippinensis_NationalOrchidGarden-Singapore.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذه الزهرة البرية الحمراء؟",
+   "o": [
+    "الخشخاش",
+    "التوليب",
+    "الجوري",
+    "القرنفل"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Papaver_rhoeas_Lincolnshire_2026.jpg/500px-Papaver_rhoeas_Lincolnshire_2026.jpg",
+   "credit": {
+    "title": "File:Papaver rhoeas Lincolnshire 2026.jpg",
+    "file": "Papaver rhoeas Lincolnshire 2026.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Kieran Roy Powell",
+    "page": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_Lincolnshire_2026.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذا النبات ذي الأوراق اللحمية؟",
+   "o": [
+    "الألوفيرا",
+    "اليوكا",
+    "الأناناس",
+    "الخرشوف"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Aloe_vera_flower_inset.png/500px-Aloe_vera_flower_inset.png",
+   "credit": {
+    "title": "File:Aloe vera flower inset.png",
+    "file": "Aloe vera flower inset.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Collage by en:User:MidgleyDJ, original images from Wikimedia commons (Image:Aloe_vera_offs",
+    "page": "https://commons.wikimedia.org/wiki/File:Aloe_vera_flower_inset.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذا النبات ذي الأوراق الزهرية الملونة؟",
+   "o": [
+    "الجهنمية",
+    "الكاميليا",
+    "الخبيزة",
+    "الغاردينيا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Bougainvillea_closeup.jpg/500px-Bougainvillea_closeup.jpg",
+   "credit": {
+    "title": "File:Bougainvillea closeup.jpg",
+    "file": "Bougainvillea closeup.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Clint Budd",
+    "page": "https://commons.wikimedia.org/wiki/File:Bougainvillea_closeup.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم الشجرة التي تحمل هذه الثمار؟",
+   "o": [
+    "الكاكاو",
+    "البابايا",
+    "المانجو",
+    "الأفوكادو"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Matadecacao.jpg/500px-Matadecacao.jpg",
+   "credit": {
+    "title": "File:Matadecacao.jpg",
+    "file": "Matadecacao.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Luisovalles",
+    "page": "https://commons.wikimedia.org/wiki/File:Matadecacao.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذه الخضار ذات الحراشف الخضراء؟",
+   "o": [
+    "الخرشوف",
+    "الملفوف",
+    "القرنبيط",
+    "البروكلي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Artichoke_J1.jpg/500px-Artichoke_J1.jpg",
+   "credit": {
+    "title": "File:Artichoke J1.jpg",
+    "file": "Artichoke J1.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Jamain",
+    "page": "https://commons.wikimedia.org/wiki/File:Artichoke_J1.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم الثمار القرنية الداكنة في الصورة؟",
+   "o": [
+    "الخروب",
+    "التمر الهندي",
+    "الفاصوليا",
+    "الفانيليا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Ceratonia_siliqua_Keciboynuzu_1370984_Nevit.jpg/500px-Ceratonia_siliqua_Keciboynuzu_1370984_Nevit.jpg",
+   "credit": {
+    "title": "File:Ceratonia siliqua Keciboynuzu 1370984 Nevit.jpg",
+    "file": "Ceratonia siliqua Keciboynuzu 1370984 Nevit.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nevit Dilmen (talk)",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_Keciboynuzu_1370984_Nevit.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذه الشجيرة المزهرة؟",
+   "o": [
+    "الدفلى",
+    "الغاردينيا",
+    "الكاميليا",
+    "الياسمين"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Nerium_oleander_flowers_leaves.jpg/500px-Nerium_oleander_flowers_leaves.jpg",
+   "credit": {
+    "title": "File:Nerium oleander flowers leaves.jpg",
+    "file": "Nerium oleander flowers leaves.jpg",
+    "license": "CC BY 2.5",
+    "artist": "Alvesgaspar",
+    "page": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flowers_leaves.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذه النبتة ذات الزهرة الكروية؟",
+   "o": [
+    "المستحية",
+    "الأكاسيا",
+    "الهندباء",
+    "البرسيم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mimosa_pudica_in_September_month.jpg/500px-Mimosa_pudica_in_September_month.jpg",
+   "credit": {
+    "title": "File:Mimosa pudica in September month.jpg",
+    "file": "Mimosa pudica in September month.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Suyash.dwivedi",
+    "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_in_September_month.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ماذا تسمى المسام الصغيرة في لحاء الأغصان التي تتبادل الغازات؟",
+   "o": [
+    "العديسات",
+    "الثغور",
+    "الشعيرات",
+    "الأوعية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما اسم العالم السويدي الذي وضع نظام التسمية الثنائية للنباتات؟",
+   "o": [
+    "كارل لينيوس",
+    "غريغور مندل",
+    "تشارلز داروين",
+    "روبرت براون"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "على أي نبات أجرى مندل تجاربه الشهيرة في الوراثة؟",
+   "o": [
+    "البازلاء",
+    "الفاصوليا",
+    "القمح",
+    "الذرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "أي نبات من هذه يحمل أكبر زهرة مفردة في العالم؟",
+   "o": [
+    "رافليسيا أرنولدي",
+    "فيكتوريا الأمازونية",
+    "الأرويد العملاق",
+    "ماغنوليا الكبيرة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما أصغر النباتات المزهرة في العالم؟",
+   "o": [
+    "الولفيا",
+    "الأزولا",
+    "السالفينيا",
+    "الإيلوديا"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "أي نبات ينتج أكبر بذرة في المملكة النباتية؟",
+   "o": [
+    "جوز البحر",
+    "جوز الهند",
+    "الأفوكادو",
+    "المانجو"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما أعلى أنواع الأشجار طولاً في العالم؟",
+   "o": [
+    "السيكويا الساحلية",
+    "السيكويا العملاقة",
+    "الأرز اللبناني",
+    "الباوباب الأفريقي"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما النبات الصحراوي في ناميبيا الذي يعيش بورقتين فقط طوال حياته؟",
+   "o": [
+    "الويلويتشيا",
+    "الليثوبس",
+    "اليوكا",
+    "الأغاف"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الشجرة التي تعد أحفورة حية ولها أوراق على شكل مروحة؟",
+   "o": [
+    "الجنكة",
+    "السرو",
+    "الدلب",
+    "الحور"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الهرمون النباتي الغازي الذي يسرع نضج الثمار؟",
+   "o": [
+    "الإيثيلين",
+    "الأوكسين",
+    "الجبريلين",
+    "السيتوكينين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الهرمون المسؤول أساساً عن انحناء النبات نحو الضوء؟",
+   "o": [
+    "الأوكسين",
+    "الإيثيلين",
+    "حمض الأبسيسيك",
+    "السيتوكينين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا يسمى انحناء النبات استجابة للضوء؟",
+   "o": [
+    "الانتحاء الضوئي",
+    "الانتحاء الأرضي",
+    "الانتحاء المائي",
+    "الانتحاء اللمسي"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا يسمى نمو الجذور نحو الأسفل استجابة للجاذبية؟",
+   "o": [
+    "الانتحاء الأرضي",
+    "الانتحاء الضوئي",
+    "الانتحاء الكيميائي",
+    "الانتحاء الحراري"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما العضية الخلوية التي يحدث فيها البناء الضوئي؟",
+   "o": [
+    "البلاستيدات الخضراء",
+    "أجسام غولجي",
+    "الأجسام المحللة",
+    "الشبكة الإندوبلازمية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما المادة الأساسية المكونة لجدار الخلية النباتية؟",
+   "o": [
+    "السليلوز",
+    "الكيتين",
+    "الكيراتين",
+    "الكولاجين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما المادة التي تكسب الخشب صلابته إلى جانب السليلوز؟",
+   "o": [
+    "اللغنين",
+    "السوبرين",
+    "الكيوتين",
+    "النشا"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما النسيج المسؤول عن زيادة سمك ساق الشجرة؟",
+   "o": [
+    "الكامبيوم الوعائي",
+    "القمة النامية",
+    "النسيج العمادي",
+    "النسيج الإسفنجي"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا تسمى النباتات التي تنمو فوق نباتات أخرى دون التطفل عليها؟",
+   "o": [
+    "النباتات الهوائية",
+    "النباتات الملحية",
+    "النباتات الرمية",
+    "النباتات المفترسة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا تسمى النباتات المتكيفة مع العيش في البيئات الجافة؟",
+   "o": [
+    "النباتات الجفافية",
+    "النباتات المائية",
+    "النباتات الملحية",
+    "النباتات الظلية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا تسمى النباتات التي تعيش في التربة شديدة الملوحة؟",
+   "o": [
+    "النباتات الملحية",
+    "النباتات الجفافية",
+    "النباتات الهوائية",
+    "النباتات المتطفلة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما المجموعة التي تنتمي إليها أشجار الصنوبر والأرز؟",
+   "o": [
+    "عاريات البذور",
+    "مغطاة البذور",
+    "السرخسيات الوعائية",
+    "الحزازيات القائمة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "أي من هذه النباتات من ذوات الفلقة الواحدة؟",
+   "o": [
+    "القمح",
+    "الفول",
+    "البازلاء",
+    "العدس"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما العالم العربي صاحب كتاب الجامع لمفردات الأدوية والأغذية؟",
+   "o": [
+    "ابن البيطار",
+    "ابن الهيثم",
+    "ابن النفيس",
+    "جابر بن حيان"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "من العالم المسلم الذي اشتهر بكتاب النبات في القرن التاسع؟",
+   "o": [
+    "أبو حنيفة الدينوري",
+    "أبو الريحان البيروني",
+    "أبو القاسم الزهراوي",
+    "أبو بكر الرازي"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "من لحاء أي شجرة استخلص دواء الكينين المضاد للملاريا؟",
+   "o": [
+    "شجرة السنكونا البيروفية",
+    "شجرة الصفصاف الأبيض",
+    "شجرة الطقسوس الهادئ",
+    "شجرة الجنكة الصينية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "لحاء أي شجرة كان أصلاً لتطوير دواء الأسبرين؟",
+   "o": [
+    "الصفصاف",
+    "السنديان",
+    "الزيتون",
+    "الحور الرجراج"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "من أي نبات يستخرج دواء الديجوكسين لعلاج القلب؟",
+   "o": [
+    "قفاز الثعلب",
+    "زهرة الربيع",
+    "لسان الحمل",
+    "ناب الأسد"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "من أي شجرة استخلص دواء الباكليتاكسيل المضاد للسرطان؟",
+   "o": [
+    "الطقسوس",
+    "الصنوبر",
+    "العرعر",
+    "الدلب"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما النبات الذي استخلص منه دواء الأرتيميسينين المضاد للملاريا؟",
+   "o": [
+    "الشيح الحولي",
+    "النعناع الفلفلي",
+    "البابونج الألماني",
+    "الزعتر البري"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الموطن الأصلي لشجرة الباوباب من نوع أديانسونيا غرانديدييري؟",
+   "o": [
+    "مدغشقر",
+    "أستراليا",
+    "البرازيل",
+    "الهند"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "في أي جزيرة تنمو شجرة دم الأخوين الشهيرة؟",
+   "o": [
+    "سقطرى",
+    "مدغشقر",
+    "سيلان",
+    "قبرص"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الموطن الأصلي لنبات البن العربي؟",
+   "o": [
+    "إثيوبيا",
+    "البرازيل",
+    "كولومبيا",
+    "فيتنام"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الموطن الأصلي لشجرة الكاكاو؟",
+   "o": [
+    "أمريكا الاستوائية",
+    "أفريقيا الغربية",
+    "جنوب آسيا",
+    "شمال أستراليا"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما المنطقة التي تعد الموطن الأصلي لنبات الذرة؟",
+   "o": [
+    "المكسيك",
+    "الصين",
+    "مصر",
+    "الهند"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الموطن الأصلي لزهرة التوليب قبل اشتهارها في هولندا؟",
+   "o": [
+    "آسيا الوسطى",
+    "أمريكا الجنوبية",
+    "غرب أفريقيا",
+    "شرق أستراليا"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما المصطلح الذي يطلق على نقل حبوب اللقاح من المتك إلى الميسم؟",
+   "o": [
+    "التلقيح",
+    "الإخصاب",
+    "الإنبات",
+    "التبرعم"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا يسمى نقل جزء من نبات وتثبيته على آخر فينموان معاً؟",
+   "o": [
+    "التطعيم",
+    "الترقيد",
+    "التعقيل",
+    "التقليم"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا تسمى طريقة التكاثر بدفن غصن متصل بأمه حتى يكون جذوراً؟",
+   "o": [
+    "الترقيد",
+    "التطعيم",
+    "التقليم",
+    "التبرعم"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الصبغة المسؤولة في الأوراق عن اللونين الأصفر والبرتقالي؟",
+   "o": [
+    "الكاروتينات",
+    "الأنثوسيانين",
+    "الكلوروفيل",
+    "الميلانين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الصبغات التي تعطي كثيراً من الأزهار ألوانها الحمراء والبنفسجية؟",
+   "o": [
+    "الأنثوسيانين",
+    "الكلوروفيل",
+    "الزانثوفيل",
+    "الميلانين"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا ينتج عن العيش التكافلي بين الطحالب والفطريات؟",
+   "o": [
+    "الأشنات",
+    "الحزازيات",
+    "السرخسيات",
+    "الطفيليات"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ماذا تسمى العلاقة التكافلية بين الفطريات وجذور النباتات؟",
+   "o": [
+    "الميكوريزا",
+    "الميتوكوندريا",
+    "المتك",
+    "الميرستيم"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما النبات الطفيلي الذي يشتهر بالتعليق في احتفالات نهاية العام الغربية؟",
+   "o": [
+    "الهدال",
+    "اللبلاب",
+    "الجهنمية",
+    "السحلبية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما العنصر الذي يقع في مركز جزيء الكلوروفيل؟",
+   "o": [
+    "المغنيسيوم",
+    "الحديد",
+    "النحاس",
+    "الزنك"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الاسم العلمي لجنس أشجار القيقب؟",
+   "o": [
+    "أيسر",
+    "كويركوس",
+    "بينوس",
+    "سيدروس"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما الاسم العلمي لجنس أشجار البلوط؟",
+   "o": [
+    "كويركوس",
+    "بينوس",
+    "أوليا",
+    "فيكوس"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما العائلة النباتية التي تنتمي إليها الطماطم؟",
+   "o": [
+    "الباذنجانية",
+    "القرعية",
+    "الصليبية",
+    "الخيمية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما العائلة النباتية التي ينتمي إليها الملفوف والقرنبيط؟",
+   "o": [
+    "الصليبية",
+    "الباذنجانية",
+    "النجيلية",
+    "البقولية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما العائلة النباتية التي ينتمي إليها الجزر والبقدونس؟",
+   "o": [
+    "الخيمية",
+    "الشفوية",
+    "القرعية",
+    "المركبة"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما العائلة النباتية التي ينتمي إليها النعناع والريحان؟",
+   "o": [
+    "الشفوية",
+    "الخيمية",
+    "الوردية",
+    "النخيلية"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "أي من هذه النباتات من ذوات الفلقتين؟",
+   "o": [
+    "الفول",
+    "القمح",
+    "الذرة",
+    "الأرز"
+   ],
+   "image": null,
+   "credit": null
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذا النبات ذي الفكين الصائدين للحشرات؟",
+   "o": [
+    "خناق الذباب",
+    "زهرة الندية",
+    "نبات الإبريق",
+    "نبات الدبق"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Venus_Flytrap_showing_trigger_hairs.jpg/500px-Venus_Flytrap_showing_trigger_hairs.jpg",
+   "credit": {
+    "title": "File:Venus Flytrap showing trigger hairs.jpg",
+    "file": "Venus Flytrap showing trigger hairs.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Noah Elhardt",
+    "page": "https://commons.wikimedia.org/wiki/File:Venus_Flytrap_showing_trigger_hairs.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذا النبات الصحراوي النادر؟",
+   "o": [
+    "الويلويتشيا",
+    "الأغاف",
+    "اليوكا",
+    "الليثوبس"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Welwitschia_mirabilis%282%29.jpg/500px-Welwitschia_mirabilis%282%29.jpg",
+   "credit": {
+    "title": "File:Welwitschia mirabilis(2).jpg",
+    "file": "Welwitschia mirabilis(2).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Thomas Schoch",
+    "page": "https://commons.wikimedia.org/wiki/File:Welwitschia_mirabilis(2).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذه الزهرة العملاقة؟",
+   "o": [
+    "رافليسيا",
+    "ماغنوليا",
+    "أمورفوفالوس",
+    "فيكتوريا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Rafflesia_arnoldii%2C_Sumatra.jpg/500px-Rafflesia_arnoldii%2C_Sumatra.jpg",
+   "credit": {
+    "title": "File:Rafflesia arnoldii, Sumatra.jpg",
+    "file": "Rafflesia arnoldii, Sumatra.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "LukeTriton",
+    "page": "https://commons.wikimedia.org/wiki/File:Rafflesia_arnoldii,_Sumatra.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذه النباتات التي تشبه الحجارة؟",
+   "o": [
+    "الليثوبس",
+    "الأوبونتيا",
+    "الإيشيفيريا",
+    "الهاورثيا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Lithops_2.jpg/500px-Lithops_2.jpg",
+   "credit": {
+    "title": "File:Lithops 2.jpg",
+    "file": "Lithops 2.jpg",
+    "license": "CC BY 2.0",
+    "artist": "yellowcloud",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithops_2.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذا النبات ذي القطرات اللزجة الصائدة؟",
+   "o": [
+    "الندية",
+    "خناق الذباب",
+    "الإبريق",
+    "الدبق"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Drosera_rotundifolia_Ohio.jpg/500px-Drosera_rotundifolia_Ohio.jpg",
+   "credit": {
+    "title": "File:Drosera rotundifolia Ohio.jpg",
+    "file": "Drosera rotundifolia Ohio.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Alan Rockefeller",
+    "page": "https://commons.wikimedia.org/wiki/File:Drosera_rotundifolia_Ohio.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذا النبات ذي الجرار الصائدة للحشرات؟",
+   "o": [
+    "الإبريق",
+    "خناق الذباب",
+    "الندية",
+    "الدبق"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/N.macrophylla_x_lowii.jpg",
+   "credit": {
+    "title": "File:N.macrophylla x lowii.jpg",
+    "file": "N.macrophylla x lowii.jpg",
+    "license": "Public domain",
+    "artist": "hirosi SBM",
+    "page": "https://commons.wikimedia.org/wiki/File:N.macrophylla_x_lowii.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذه الشجرة الغريبة الشكل؟",
+   "o": [
+    "دم الأخوين",
+    "شجرة الباوباب",
+    "شجرة الأكاسيا",
+    "أرز لبنان"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Dragonblood_tree_in_Socotra_2.jpg/500px-Dragonblood_tree_in_Socotra_2.jpg",
+   "credit": {
+    "title": "File:Dragonblood tree in Socotra 2.jpg",
+    "file": "Dragonblood tree in Socotra 2.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Alex38",
+    "page": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذه الزهرة البرتقالية والزرقاء؟",
+   "o": [
+    "عصفور الجنة",
+    "زنبقة النمر",
+    "منقار الببغاء",
+    "عرف الديك"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ave-do-para%C3%ADso%2C_Strelitzia_reginae%2C_em_Bag%C3%A9%2C_Rio_Grande_do_Sul%2C_Brasil_-_55211233712.jpg/500px-Ave-do-para%C3%ADso%2C_Strelitzia_reginae%2C_em_Bag%C3%A9%2C_Rio_Grande_do_Sul%2C_Brasil_-_55211233712.jpg",
+   "credit": {
+    "title": "File:Ave-do-paraíso, Strelitzia reginae, em Bagé, Rio Grande do Sul, Brasil - 55211233712.jpg",
+    "file": "Ave-do-paraíso, Strelitzia reginae, em Bagé, Rio Grande do Sul, Brasil - 55211233712.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Gabriel Collares",
+    "page": "https://commons.wikimedia.org/wiki/File:Ave-do-para%C3%ADso,_Strelitzia_reginae,_em_Bag%C3%A9,_Rio_Grande_do_Sul,_Brasil_-_55211233712.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذه الزهرة الطويلة؟",
+   "o": [
+    "قفاز الثعلب",
+    "ذيل الحصان",
+    "لسان الثور",
+    "عرف الديك"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Digitalis_purpurea_LC0101.jpg/500px-Digitalis_purpurea_LC0101.jpg",
+   "credit": {
+    "title": "File:Digitalis purpurea LC0101.jpg",
+    "file": "Digitalis purpurea LC0101.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "artist": "Jörg Hempel",
+    "page": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_LC0101.jpg",
+    "needs_attribution": true
+   }
+  }
+ ]
+}
