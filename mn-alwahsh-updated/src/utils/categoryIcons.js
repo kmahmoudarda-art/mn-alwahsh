@@ -1,4 +1,5 @@
 const CATEGORY_ICONS = {
+  'الأركان والحج والعمرة': '🕋',
   'قصص الأنبياء': '📖',
   'Grammar': '✍️',
   'Vocabulary': '🔡',
