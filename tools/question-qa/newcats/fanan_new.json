@@ -1,0 +1,1657 @@
+{
+ "rows": [
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عمر الشريف",
+    "حكيم",
+    "سمير غانم",
+    "تامر عاشور"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Omar_Sharif_1963.JPG/500px-Omar_Sharif_1963.JPG",
+   "credit": {
+    "title": "عمر الشريف",
+    "file": "Omar Sharif 1963.JPG",
+    "license": "Public domain",
+    "artist": "Photographer-Gene Weber, Seattle",
+    "page": "https://commons.wikimedia.org/wiki/File:Omar_Sharif_1963.JPG",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "فاتن حمامة",
+    "فاطمة رشدي",
+    "صباح",
+    "وردة الجزائرية"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Faten_Hamama_%281965%29.jpg/500px-Faten_Hamama_%281965%29.jpg",
+   "credit": {
+    "title": "فاتن حمامة",
+    "file": "Faten Hamama (1965).jpg",
+    "license": "Public domain",
+    "artist": "Press",
+    "page": "https://commons.wikimedia.org/wiki/File:Faten_Hamama_(1965).jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "شادية",
+    "داليا البحيري",
+    "هاني رمزي",
+    "بهيجة حافظ"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Shadia_actress_%281961%29.jpg/500px-Shadia_actress_%281961%29.jpg",
+   "credit": {
+    "title": "شادية",
+    "file": "Shadia actress (1961).jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Shadia_actress_(1961).jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عادل إمام",
+    "محمود قابيل",
+    "أحمد زكي",
+    "حسين فهمي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Adel_Imam_2009_cropped.jpg/500px-Adel_Imam_2009_cropped.jpg",
+   "credit": {
+    "title": "عادل إمام",
+    "file": "Adel Imam 2009 cropped.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Adel Imam 2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adel_Imam_2009_cropped.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "أحمد زكي",
+    "أحمد السقا",
+    "نور الشريف",
+    "محمد حماقي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ahmed_Zaki_%281979%29.jpg/500px-Ahmed_Zaki_%281979%29.jpg",
+   "credit": {
+    "title": "أحمد زكي",
+    "file": "Ahmed Zaki (1979).jpg",
+    "license": "Public domain",
+    "artist": "Production Company",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahmed_Zaki_(1979).jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "محمد حماقي",
+    "آسر ياسين",
+    "حمادة هلال",
+    "أحمد زكي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Mohamed_Hamaki_2.jpg/500px-Mohamed_Hamaki_2.jpg",
+   "credit": {
+    "title": "محمد حماقي",
+    "file": "Mohamed Hamaki 2.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Lalla plus",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Hamaki_2.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "منى زكي",
+    "غادة عبد الرازق",
+    "ليلى مراد",
+    "ليلى فوزي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Mona_Zaki_2015.jpg/500px-Mona_Zaki_2015.jpg",
+   "credit": {
+    "title": "منى زكي",
+    "file": "Mona Zaki 2015.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Akhbar El yom TV",
+    "page": "https://commons.wikimedia.org/wiki/File:Mona_Zaki_2015.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "سمير غانم",
+    "آسر ياسين",
+    "أحمد حلمي",
+    "عماد حمدي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Samir_Ghanem_1972.jpg/500px-Samir_Ghanem_1972.jpg",
+   "credit": {
+    "title": "سمير غانم",
+    "file": "Samir Ghanem 1972.jpg",
+    "license": "Public domain",
+    "artist": "Un credited",
+    "page": "https://commons.wikimedia.org/wiki/File:Samir_Ghanem_1972.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "محمد هنيدي",
+    "هاني شاكر",
+    "محمد رمضان",
+    "محمود قابيل"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Mohamed_Henedy.png/500px-Mohamed_Henedy.png",
+   "credit": {
+    "title": "محمد هنيدي",
+    "file": "Mohamed Henedy.png",
+    "license": "CC BY 3.0",
+    "artist": "Riyadh Season",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Henedy.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "محمود عبد العزيز",
+    "رامي مالك",
+    "محمد هنيدي",
+    "كريم عبد العزيز"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg/500px-Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg",
+   "credit": {
+    "title": "محمود عبد العزيز",
+    "file": "Mahmoud Abdel Aziz الساحر محمود عبد العزيز.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Essam Azouz",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نجوى كرم",
+    "نادين نسيب نجيم",
+    "هبة طوجي",
+    "نور الهدى"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Najwa_Karam%2C_New_Year%27s_Eve_%281%29.jpg/500px-Najwa_Karam%2C_New_Year%27s_Eve_%281%29.jpg",
+   "credit": {
+    "title": "نجوى كرم",
+    "file": "Najwa Karam, New Year's Eve (1).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Diana Farroukh",
+    "page": "https://commons.wikimedia.org/wiki/File:Najwa_Karam,_New_Year%27s_Eve_(1).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "ليلى مراد",
+    "هند رستم",
+    "ماجدة الصباحي",
+    "هنا الزاهد"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Laila_Mourad.jpg/500px-Laila_Mourad.jpg",
+   "credit": {
+    "title": "ليلى مراد",
+    "file": "Laila Mourad.jpg",
+    "license": "Public domain",
+    "artist": "Unknown",
+    "page": "https://commons.wikimedia.org/wiki/File:Laila_Mourad.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "أصالة",
+    "نادية لطفي",
+    "سعاد ماسي",
+    "نجوى كرم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/%D8%A3%D8%B5%D8%A7%D9%84%D8%A9_%D9%86%D8%B5%D8%B1%D9%8A.jpg/500px-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9_%D9%86%D8%B5%D8%B1%D9%8A.jpg",
+   "credit": {
+    "title": "أصالة نصري",
+    "file": "أصالة نصري.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "أصالة نصري",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%A3%D8%B5%D8%A7%D9%84%D8%A9_%D9%86%D8%B5%D8%B1%D9%8A.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "وائل كفوري",
+    "كارل وولف",
+    "زياد الرحباني",
+    "جورج قرداحي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Wael_Kfoury_in_Al_Bustan_Rotana_Hotel%2C_Dubai.jpg/500px-Wael_Kfoury_in_Al_Bustan_Rotana_Hotel%2C_Dubai.jpg",
+   "credit": {
+    "title": "وائل كفوري",
+    "file": "Wael Kfoury in Al Bustan Rotana Hotel, Dubai.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "listenarabic.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Wael_Kfoury_in_Al_Bustan_Rotana_Hotel,_Dubai.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "راغب علامة",
+    "ملحم بركات",
+    "سامي كلارك",
+    "وائل جسار"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Ragheb_Alama_2014-05-24_04-03.jpg/500px-Ragheb_Alama_2014-05-24_04-03.jpg",
+   "credit": {
+    "title": "راغب علامة",
+    "file": "Ragheb Alama 2014-05-24 04-03.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:Karim wahdan",
+    "page": "https://commons.wikimedia.org/wiki/File:Ragheb_Alama_2014-05-24_04-03.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "ميادة الحناوي",
+    "منى واصف",
+    "لينا شاماميان",
+    "صباح الجزائري"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Mawazine_f%C3%AAte_son_dixi%C3%A8me_anniversaire_dans_un_climat_de_controverses_%285781618927%29.jpg/500px-Mawazine_f%C3%AAte_son_dixi%C3%A8me_anniversaire_dans_un_climat_de_controverses_%285781618927%29.jpg",
+   "credit": {
+    "title": "ميادة الحناوي",
+    "file": "Mawazine fête son dixième anniversaire dans un climat de controverses (5781618927).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Magharebia",
+    "page": "https://commons.wikimedia.org/wiki/File:Mawazine_f%C3%AAte_son_dixi%C3%A8me_anniversaire_dans_un_climat_de_controverses_(5781618927).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عبدالمجيد عبدالله",
+    "ناصر القصبي",
+    "راشد الماجد",
+    "نبيل شعيل"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Prince_Badr_bin_Abdulmohsen_bin_Abdulaziz_Al-Saud_with_Abdul_Majid_Abdullah.jpg/500px-Prince_Badr_bin_Abdulmohsen_bin_Abdulaziz_Al-Saud_with_Abdul_Majid_Abdullah.jpg",
+   "credit": {
+    "title": "عبد المجيد عبد الله",
+    "file": "Prince Badr bin Abdulmohsen bin Abdulaziz Al-Saud with Abdul Majid Abdullah.jpg",
+    "license": "CC BY 2.0",
+    "artist": "yahaycouture.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_Badr_bin_Abdulmohsen_bin_Abdulaziz_Al-Saud_with_Abdul_Majid_Abdullah.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "راشد الماجد",
+    "عبدالمجيد عبدالله",
+    "ناصر القصبي",
+    "نبيل شعيل"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Rashed_Al-Majed.jpg/500px-Rashed_Al-Majed.jpg",
+   "credit": {
+    "title": "راشد الماجد",
+    "file": "Rashed Al-Majed.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Ahmed Zayer",
+    "page": "https://commons.wikimedia.org/wiki/File:Rashed_Al-Majed.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "هاني رمزي",
+    "شمس البارودي",
+    "فاطمة رشدي",
+    "نادية لطفي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Hany_Ramzy.png/500px-Hany_Ramzy.png",
+   "credit": {
+    "title": "هاني رمزي",
+    "file": "Hany Ramzy.png",
+    "license": "CC BY 3.0",
+    "artist": "achewa9e3Tv - آش واقع تيفي",
+    "page": "https://commons.wikimedia.org/wiki/File:Hany_Ramzy.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "هند رستم",
+    "نجاح سلام",
+    "نادية الجندي",
+    "دنيا سمير غانم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Hind_Rostom_1959.jpg/500px-Hind_Rostom_1959.jpg",
+   "credit": {
+    "title": "هند رستم",
+    "file": "Hind Rostom 1959.jpg",
+    "license": "Public domain",
+    "artist": "Not credited",
+    "page": "https://commons.wikimedia.org/wiki/File:Hind_Rostom_1959.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "فايزة أحمد",
+    "سميرة أحمد",
+    "مديحة يسري",
+    "برلنتي عبد الحميد"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Faiza_Ahmed%2C_1976-01.jpg/500px-Faiza_Ahmed%2C_1976-01.jpg",
+   "credit": {
+    "title": "فايزة أحمد",
+    "file": "Faiza Ahmed, 1976-01.jpg",
+    "license": "Public domain",
+    "artist": "Libyan TV",
+    "page": "https://commons.wikimedia.org/wiki/File:Faiza_Ahmed,_1976-01.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نجاة الصغيرة",
+    "عبلة كامل",
+    "سعاد حسني",
+    "ياسمين صبري"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Nagat_El-Sagheera.jpg/500px-Nagat_El-Sagheera.jpg",
+   "credit": {
+    "title": "نجاة الصغيرة",
+    "file": "Nagat El-Sagheera.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Nagat_El-Sagheera.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "أسماء لمنور",
+    "نعيمة سميح",
+    "روبي",
+    "سامية جمال"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Asmae_lmanawar_Studio_Shot_2025.jp.png/500px-Asmae_lmanawar_Studio_Shot_2025.jp.png",
+   "credit": {
+    "title": "أسماء لمنور",
+    "file": "Asmae lmanawar Studio Shot 2025.jp.png",
+    "license": "CC0",
+    "artist": "Lolipo897",
+    "page": "https://commons.wikimedia.org/wiki/File:Asmae_lmanawar_Studio_Shot_2025.jp.png",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "يسرا",
+    "نعيمة عاكف",
+    "منى زكي",
+    "منة شلبي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Youssra.jpg/500px-Youssra.jpg",
+   "credit": {
+    "title": "يسرا",
+    "file": "Youssra.jpg",
+    "license": "CC BY 2.0",
+    "artist": "daly3d abd",
+    "page": "https://commons.wikimedia.org/wiki/File:Youssra.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نيللي كريم",
+    "دنيا سمير غانم",
+    "هند رستم",
+    "غادة عبد الرازق"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Nelly_Karim_%28cropped%29.jpg/500px-Nelly_Karim_%28cropped%29.jpg",
+   "credit": {
+    "title": "نيللي كريم",
+    "file": "Nelly Karim (cropped).jpg",
+    "license": "CC BY 4.0",
+    "artist": "Segolene Liger",
+    "page": "https://commons.wikimedia.org/wiki/File:Nelly_Karim_(cropped).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "محمد رمضان",
+    "تامر عاشور",
+    "رياض السنباطي",
+    "كريم عبد العزيز"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/%D9%85%D8%AD%D9%85%D8%AF_%D8%B1%D9%85%D8%B6%D8%A7%D9%86.jpg/500px-%D9%85%D8%AD%D9%85%D8%AF_%D8%B1%D9%85%D8%B6%D8%A7%D9%86.jpg",
+   "credit": {
+    "title": "محمد رمضان",
+    "file": "محمد رمضان.jpg",
+    "license": "CC BY 3.0",
+    "artist": "ET بالعربي",
+    "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D8%AF_%D8%B1%D9%85%D8%B6%D8%A7%D9%86.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "ليلى علوي",
+    "نجاة الصغيرة",
+    "نادية الجندي",
+    "كارمن سليمان"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Laila_Elwi_at_the_2025_Red_Sea_Film_Festival_20251205_%282%29_%28cropped%29.jpg/500px-Laila_Elwi_at_the_2025_Red_Sea_Film_Festival_20251205_%282%29_%28cropped%29.jpg",
+   "credit": {
+    "title": "ليلى علوي",
+    "file": "Laila Elwi at the 2025 Red Sea Film Festival 20251205 (2) (cropped).jpg",
+    "license": "CC BY 4.0",
+    "artist": "Zafer",
+    "page": "https://commons.wikimedia.org/wiki/File:Laila_Elwi_at_the_2025_Red_Sea_Film_Festival_20251205_(2)_(cropped).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "صابر الرباعي",
+    "سامي بوعجيلة",
+    "لطفي بوشناق",
+    "أنور ابراهم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Saber_Rebai%2C_chante_l%27hymne_tunisien_%C3%A0_El_Jem.png/500px-Saber_Rebai%2C_chante_l%27hymne_tunisien_%C3%A0_El_Jem.png",
+   "credit": {
+    "title": "صابر الرباعي",
+    "file": "Saber Rebai, chante l'hymne tunisien à El Jem.png",
+    "license": "CC BY 3.0",
+    "artist": "Ministère de l'Intérieur - Tunisie / وزارة الداخلية - تونس",
+    "page": "https://commons.wikimedia.org/wiki/File:Saber_Rebai,_chante_l%27hymne_tunisien_%C3%A0_El_Jem.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "مايا دياب",
+    "عبير نعمة",
+    "هبة طوجي",
+    "نور الهدى"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/MAYA_DIAB_%28cropped%29.jpg/500px-MAYA_DIAB_%28cropped%29.jpg",
+   "credit": {
+    "title": "مايا دياب",
+    "file": "MAYA DIAB (cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Facetwap22",
+    "page": "https://commons.wikimedia.org/wiki/File:MAYA_DIAB_(cropped).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "جاد المالح",
+    "سعد لمجرد",
+    "عبد الوهاب الدكالي",
+    "سمير غانم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Gad_Elmaleh_Cannes_2019.jpg/500px-Gad_Elmaleh_Cannes_2019.jpg",
+   "credit": {
+    "title": "جاد المالح",
+    "file": "Gad Elmaleh Cannes 2019.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Georges Biard",
+    "page": "https://commons.wikimedia.org/wiki/File:Gad_Elmaleh_Cannes_2019.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عمرو واكد",
+    "محمد هنيدي",
+    "سعيد صالح",
+    "أحمد السقا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Amr_Waked_at_2025_Cannes_Eagles_of_the_Republic_Photocall_1.jpg/500px-Amr_Waked_at_2025_Cannes_Eagles_of_the_Republic_Photocall_1.jpg",
+   "credit": {
+    "title": "عمرو واكد",
+    "file": "Amr Waked at 2025 Cannes Eagles of the Republic Photocall 1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Kacy Bao",
+    "page": "https://commons.wikimedia.org/wiki/File:Amr_Waked_at_2025_Cannes_Eagles_of_the_Republic_Photocall_1.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "جوليا بطرس",
+    "نور الهدى",
+    "نيكول سابا",
+    "نجوى كرم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Julia_Boutros_Dbayeh_Waterfront_2016.jpg/500px-Julia_Boutros_Dbayeh_Waterfront_2016.jpg",
+   "credit": {
+    "title": "جوليا بطرس",
+    "file": "Julia Boutros Dbayeh Waterfront 2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sadat1384",
+    "page": "https://commons.wikimedia.org/wiki/File:Julia_Boutros_Dbayeh_Waterfront_2016.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عمر سليمان",
+    "جمال سليمان",
+    "باسل خياط",
+    "غسان مسعود"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Omar_Souleyman_%40_Becks_Music_Box_%285_3_2011%29_%285519121452%29.jpg/500px-Omar_Souleyman_%40_Becks_Music_Box_%285_3_2011%29_%285519121452%29.jpg",
+   "credit": {
+    "title": "عمر سليمان",
+    "file": "Omar Souleyman @ Becks Music Box (5 3 2011) (5519121452).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Stuart Sevastos",
+    "page": "https://commons.wikimedia.org/wiki/File:Omar_Souleyman_@_Becks_Music_Box_(5_3_2011)_(5519121452).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "أنور ابراهم",
+    "لطفي بوشناق",
+    "سامي بوعجيلة",
+    "صابر الرباعي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Anouar_Brahem_%2801%29.JPG/500px-Anouar_Brahem_%2801%29.JPG",
+   "credit": {
+    "title": "أنور ابراهم",
+    "file": "Anouar Brahem (01).JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Adel BRAHEM",
+    "page": "https://commons.wikimedia.org/wiki/File:Anouar_Brahem_(01).JPG",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "أحمد بوخاطر",
+    "حسين الجسمي",
+    "ناصيف زيتون",
+    "صلاح ذو الفقار"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Bukhatir_Photo.JPG/500px-Bukhatir_Photo.JPG",
+   "credit": {
+    "title": "أحمد بوخاطر",
+    "file": "Bukhatir Photo.JPG",
+    "license": "Public domain",
+    "artist": "Waleed Hakim",
+    "page": "https://commons.wikimedia.org/wiki/File:Bukhatir_Photo.JPG",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "محمد عساف",
+    "لطفي بوشناق",
+    "إلياس الرحباني",
+    "أحمد عدوية"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mohamamd_Assaf.jpg/500px-Mohamamd_Assaf.jpg",
+   "credit": {
+    "title": "محمد عساف",
+    "file": "Mohamamd Assaf.jpg",
+    "license": "CC0",
+    "artist": "Sonia Sevilla",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohamamd_Assaf.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "بهيجة حافظ",
+    "شمس البارودي",
+    "هند رستم",
+    "زينات صدقي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Bahiga_Hafez.jpg/500px-Bahiga_Hafez.jpg",
+   "credit": {
+    "title": "بهيجة حافظ",
+    "file": "Bahiga Hafez.jpg",
+    "license": "Public domain",
+    "artist": "Crimson2022 Alfred",
+    "page": "https://commons.wikimedia.org/wiki/File:Bahiga_Hafez.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عاصي الحلاني",
+    "حليم الرومي",
+    "وائل كفوري",
+    "مروان خوري"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Assi_El_Helani.png/500px-Assi_El_Helani.png",
+   "credit": {
+    "title": "عاصي الحلاني",
+    "file": "Assi El Helani.png",
+    "license": "CC BY 2.0",
+    "artist": "Magharebia",
+    "page": "https://commons.wikimedia.org/wiki/File:Assi_El_Helani.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "لينا شاماميان",
+    "صباح الجزائري",
+    "منى واصف",
+    "كندة علوش"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Lena_Chamamyan%2C_WADA7_-_Jan_21%2C_2021.jpg/500px-Lena_Chamamyan%2C_WADA7_-_Jan_21%2C_2021.jpg",
+   "credit": {
+    "title": "لينا شاماميان",
+    "file": "Lena Chamamyan, WADA7 - Jan 21, 2021.jpg",
+    "license": "CC BY 3.0",
+    "artist": "WADA7 واضح",
+    "page": "https://commons.wikimedia.org/wiki/File:Lena_Chamamyan,_WADA7_-_Jan_21,_2021.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "مديحة يسري",
+    "كارمن سليمان",
+    "ليلى مراد",
+    "شويكار"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Madiha_Yousry.jpg/500px-Madiha_Yousry.jpg",
+   "credit": {
+    "title": "مديحة يسري",
+    "file": "Madiha Yousry.jpg",
+    "license": "Public domain",
+    "artist": "Not credited",
+    "page": "https://commons.wikimedia.org/wiki/File:Madiha_Yousry.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "هنا الزاهد",
+    "ماري كويني",
+    "مديحة يسري",
+    "منى زكي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Hannah_Elzahed.jpg/500px-Hannah_Elzahed.jpg",
+   "credit": {
+    "title": "هنا الزاهد",
+    "file": "Hannah Elzahed.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hannah Elzahed",
+    "page": "https://commons.wikimedia.org/wiki/File:Hannah_Elzahed.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "هبة طوجي",
+    "نيكول سابا",
+    "نوال الزغبي",
+    "نور الهدى"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Al_ula.jpg/500px-Al_ula.jpg",
+   "credit": {
+    "title": "هبة طوجي",
+    "file": "Al ula.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Madretin",
+    "page": "https://commons.wikimedia.org/wiki/File:Al_ula.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نرمين الفقي",
+    "نادية الجندي",
+    "نجاة الصغيرة",
+    "هاني رمزي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nermin_El-Feki.png/500px-Nermin_El-Feki.png",
+   "credit": {
+    "title": "نرمين الفقي",
+    "file": "Nermin El-Feki.png",
+    "license": "CC BY 3.0",
+    "artist": "وكالة أنباء الشرق الأوسط",
+    "page": "https://commons.wikimedia.org/wiki/File:Nermin_El-Feki.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "حكيم",
+    "محمود حميدة",
+    "شكري سرحان",
+    "أحمد حلمي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Hakim_%28Egyptian_singer%29.jpg/500px-Hakim_%28Egyptian_singer%29.jpg",
+   "credit": {
+    "title": "حكيم",
+    "file": "Hakim (Egyptian singer).jpg",
+    "license": "CC BY 3.0",
+    "artist": "https://arz.wikipedia.org/wiki/مستخدم:Raafat",
+    "page": "https://commons.wikimedia.org/wiki/File:Hakim_(Egyptian_singer).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "أشرف عبد الباقي",
+    "أحمد زكي",
+    "محمود عبد العزيز",
+    "زكي رستم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Ashraf_Abdelbaky.jpg/500px-Ashraf_Abdelbaky.jpg",
+   "credit": {
+    "title": "أشرف عبد الباقي",
+    "file": "Ashraf Abdelbaky.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "AshrafAbdelbaky 1963",
+    "page": "https://commons.wikimedia.org/wiki/File:Ashraf_Abdelbaky.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نادية الجندي",
+    "بهيجة حافظ",
+    "فايزة أحمد",
+    "ماري كويني"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Nadia_Al-Gindi%2C_MTV_Lebanon_-_Mar_2%2C_2020.jpg/500px-Nadia_Al-Gindi%2C_MTV_Lebanon_-_Mar_2%2C_2020.jpg",
+   "credit": {
+    "title": "نادية الجندي",
+    "file": "Nadia Al-Gindi, MTV Lebanon - Mar 2, 2020.jpg",
+    "license": "CC BY 3.0",
+    "artist": "MTV Lebanon",
+    "page": "https://commons.wikimedia.org/wiki/File:Nadia_Al-Gindi,_MTV_Lebanon_-_Mar_2,_2020.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "ياسمين صبري",
+    "غادة عبد الرازق",
+    "إلهام شاهين",
+    "فيفي عبده"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Yasmine_Sabri_2015.jpg/500px-Yasmine_Sabri_2015.jpg",
+   "credit": {
+    "title": "ياسمين صبري",
+    "file": "Yasmine Sabri 2015.jpg",
+    "license": "CC BY 3.0",
+    "artist": "MOHAMED FAWZY FILM",
+    "page": "https://commons.wikimedia.org/wiki/File:Yasmine_Sabri_2015.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "حمادة هلال",
+    "أشرف عبد الباقي",
+    "صلاح ذو الفقار",
+    "هاني شاكر"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hamada_Helal.jpg/500px-Hamada_Helal.jpg",
+   "credit": {
+    "title": "حمادة هلال",
+    "file": "Hamada Helal.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "A7madsameer",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamada_Helal.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "آسر ياسين",
+    "هاني شاكر",
+    "رياض السنباطي",
+    "ماجد الكدواني"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Asser_Yassin.png/500px-Asser_Yassin.png",
+   "credit": {
+    "title": "آسر ياسين",
+    "file": "Asser Yassin.png",
+    "license": "CC BY 3.0",
+    "artist": "Aldar.ma الدار",
+    "page": "https://commons.wikimedia.org/wiki/File:Asser_Yassin.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "ناصيف زيتون",
+    "جمال سليمان",
+    "عابد فهد",
+    "سامر المصري"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/%D9%86%D8%A7%D8%B5%D9%8A%D9%81_%D8%B2%D9%8A%D8%AA%D9%88%D9%86_07.jpg/500px-%D9%86%D8%A7%D8%B5%D9%8A%D9%81_%D8%B2%D9%8A%D8%AA%D9%88%D9%86_07.jpg",
+   "credit": {
+    "title": "ناصيف زيتون",
+    "file": "ناصيف زيتون 07.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Addustour, Jordan Press &amp; Publicatioon Co.",
+    "page": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%A7%D8%B5%D9%8A%D9%81_%D8%B2%D9%8A%D8%AA%D9%88%D9%86_07.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "بلقيس",
+    "هاني رمزي",
+    "منة شلبي",
+    "نجاة الصغيرة"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Balqees_Ad_1.png/500px-Balqees_Ad_1.png",
+   "credit": {
+    "title": "بلقيس",
+    "file": "Balqees Ad 1.png",
+    "license": "CC BY 3.0",
+    "artist": "Samsung Saudi Arabia",
+    "page": "https://commons.wikimedia.org/wiki/File:Balqees_Ad_1.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "شويكار",
+    "زينات صدقي",
+    "نجاة الصغيرة",
+    "تحية كاريوكا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Shwikar3.jpg/500px-Shwikar3.jpg",
+   "credit": {
+    "title": "شويكار",
+    "file": "Shwikar3.jpg",
+    "license": "Public domain",
+    "artist": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Shwikar3.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "صبا مبارك",
+    "رحمة رياض",
+    "منة شلبي",
+    "منى واصف"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Saba_Mubarak_at_the_2025_Red_Sea_Film_Festival_20251206_%281%29.jpg/500px-Saba_Mubarak_at_the_2025_Red_Sea_Film_Festival_20251206_%281%29.jpg",
+   "credit": {
+    "title": "صبا مبارك",
+    "file": "Saba Mubarak at the 2025 Red Sea Film Festival 20251206 (1).jpg",
+    "license": "CC BY 4.0",
+    "artist": "Zafer",
+    "page": "https://commons.wikimedia.org/wiki/File:Saba_Mubarak_at_the_2025_Red_Sea_Film_Festival_20251206_(1).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عبدالحسين عبدالرضا",
+    "عبد الله الرويشد",
+    "نبيل شعيل",
+    "نصير شمة"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Abdulhussain_Abdulredha_2008.jpg/500px-Abdulhussain_Abdulredha_2008.jpg",
+   "credit": {
+    "title": "عبد الحسين عبد الرضا",
+    "file": "Abdulhussain Abdulredha 2008.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Khalid Almasoud",
+    "page": "https://commons.wikimedia.org/wiki/File:Abdulhussain_Abdulredha_2008.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "ناصر القصبي",
+    "عبدالمجيد عبدالله",
+    "راشد الماجد",
+    "الشاب حسني"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Naser_AlQasabi.png/500px-Naser_AlQasabi.png",
+   "credit": {
+    "title": "ناصر القصبي",
+    "file": "Naser AlQasabi.png",
+    "license": "CC BY 3.0",
+    "artist": "MBC1",
+    "page": "https://commons.wikimedia.org/wiki/File:Naser_AlQasabi.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "إلهام المدفعي",
+    "نصير شمة",
+    "ناظم الغزالي",
+    "سعدون جابر"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ilham_Al_Madfai_in_2005.jpg/500px-Ilham_Al_Madfai_in_2005.jpg",
+   "credit": {
+    "title": "إلهام المدفعي",
+    "file": "Ilham Al Madfai in 2005.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Skip The Budgie",
+    "page": "https://commons.wikimedia.org/wiki/File:Ilham_Al_Madfai_in_2005.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نوال الكويتية",
+    "حياة الفهد",
+    "منى واصف",
+    "علية التونسية"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Nawal_El_Kuwaitia.png/500px-Nawal_El_Kuwaitia.png",
+   "credit": {
+    "title": "نوال الكويتية",
+    "file": "Nawal El Kuwaitia.png",
+    "license": "CC BY 3.0",
+    "artist": "hozni sead",
+    "page": "https://commons.wikimedia.org/wiki/File:Nawal_El_Kuwaitia.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "علي الحجار",
+    "حسين فهمي",
+    "حكيم",
+    "أحمد السقا"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Ali_El-Haggar.png/500px-Ali_El-Haggar.png",
+   "credit": {
+    "title": "علي الحجار",
+    "file": "Ali El-Haggar.png",
+    "license": "CC BY 3.0",
+    "artist": "القناة الأولى المصرية",
+    "page": "https://commons.wikimedia.org/wiki/File:Ali_El-Haggar.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "سعاد ماسي",
+    "شيخة ريميتي",
+    "عبلة كامل",
+    "نوال الكويتية"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Souad-Massi.jpg/500px-Souad-Massi.jpg",
+   "credit": {
+    "title": "سعاد ماسي",
+    "file": "Souad-Massi.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Merkur Beqiri",
+    "page": "https://commons.wikimedia.org/wiki/File:Souad-Massi.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "هيام عباس",
+    "إلهام شاهين",
+    "سميرة سعيد",
+    "ماري كويني"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Hiam_Abbass_at_Berlinale_2026-1.jpg/500px-Hiam_Abbass_at_Berlinale_2026-1.jpg",
+   "credit": {
+    "title": "هيام عباس",
+    "file": "Hiam Abbass at Berlinale 2026-1.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Elena Ternovaja",
+    "page": "https://commons.wikimedia.org/wiki/File:Hiam_Abbass_at_Berlinale_2026-1.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "ياسمين حمدان",
+    "عبير نعمة",
+    "يارا",
+    "نجوى كرم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Yasmien_Hamdan_Berlin_Nov_2013f.jpg/500px-Yasmien_Hamdan_Berlin_Nov_2013f.jpg",
+   "credit": {
+    "title": "ياسمين حمدان",
+    "file": "Yasmien Hamdan Berlin Nov 2013f.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "LutzBruno",
+    "page": "https://commons.wikimedia.org/wiki/File:Yasmien_Hamdan_Berlin_Nov_2013f.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نعيمة عاكف",
+    "سعاد حسني",
+    "روبي",
+    "ياسمين صبري"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Naima_Akef_%281960%29.jpg/500px-Naima_Akef_%281960%29.jpg",
+   "credit": {
+    "title": "نعيمة عاكف",
+    "file": "Naima Akef (1960).jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Naima_Akef_(1960).jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "تحية كاريوكا",
+    "فيفي عبده",
+    "إلهام شاهين",
+    "نرمين الفقي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Taheyya_Kariokka.jpg/500px-Taheyya_Kariokka.jpg",
+   "credit": {
+    "title": "تحية كاريوكا",
+    "file": "Taheyya Kariokka.jpg",
+    "license": "Public domain",
+    "artist": "Not credited",
+    "page": "https://commons.wikimedia.org/wiki/File:Taheyya_Kariokka.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "صلاح ذو الفقار",
+    "محمود حميدة",
+    "أشرف عبد الباقي",
+    "كريم عبد العزيز"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Salah_Zulfikar.jpg/500px-Salah_Zulfikar.jpg",
+   "credit": {
+    "title": "صلاح ذو الفقار",
+    "file": "Salah Zulfikar.jpg",
+    "license": "Public domain",
+    "artist": "Sweety 1990",
+    "page": "https://commons.wikimedia.org/wiki/File:Salah_Zulfikar.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نادية لطفي",
+    "منة شلبي",
+    "ليلى مراد",
+    "ياسمين صبري"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nadia_Lutfi_actress.jpg/500px-Nadia_Lutfi_actress.jpg",
+   "credit": {
+    "title": "نادية لطفي",
+    "file": "Nadia Lutfi actress.jpg",
+    "license": "Public domain",
+    "artist": "Production company",
+    "page": "https://commons.wikimedia.org/wiki/File:Nadia_Lutfi_actress.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "مريم فخر الدين",
+    "فاطمة رشدي",
+    "وردة الجزائرية",
+    "برلنتي عبد الحميد"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mariam_Fakhr_Eddine_1958.jpg/500px-Mariam_Fakhr_Eddine_1958.jpg",
+   "credit": {
+    "title": "مريم فخر الدين",
+    "file": "Mariam Fakhr Eddine 1958.jpg",
+    "license": "Public domain",
+    "artist": "Not credited",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariam_Fakhr_Eddine_1958.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "فيفي عبده",
+    "هاني رمزي",
+    "بهيجة حافظ",
+    "سميرة أحمد"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Fifi_Abdou_%28Enhanced_Version%29.png/500px-Fifi_Abdou_%28Enhanced_Version%29.png",
+   "credit": {
+    "title": "فيفي عبده",
+    "file": "Fifi Abdou (Enhanced Version).png",
+    "license": "Public domain",
+    "artist": "AI App؛ Masry1973",
+    "page": "https://commons.wikimedia.org/wiki/File:Fifi_Abdou_(Enhanced_Version).png",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نجلاء فتحي",
+    "يسرا",
+    "ياسمين صبري",
+    "سامية جمال"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Naglaa_Fathi_2.jpg/500px-Naglaa_Fathi_2.jpg",
+   "credit": {
+    "title": "نجلاء فتحي",
+    "file": "Naglaa Fathi 2.jpg",
+    "license": "Public domain",
+    "artist": "Production company",
+    "page": "https://commons.wikimedia.org/wiki/File:Naglaa_Fathi_2.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "فاطمة رشدي",
+    "هنا الزاهد",
+    "نجلاء فتحي",
+    "ميرفت أمين"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Fatma_Roushdi_1941.jpg/500px-Fatma_Roushdi_1941.jpg",
+   "credit": {
+    "title": "فاطمة رشدي",
+    "file": "Fatma Roushdi 1941.jpg",
+    "license": "Public domain",
+    "artist": "Not credited",
+    "page": "https://commons.wikimedia.org/wiki/File:Fatma_Roushdi_1941.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "حسين فهمي",
+    "كريم عبد العزيز",
+    "رامز جلال",
+    "علي الحجار"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Hussein_Fahmy.JPG/500px-Hussein_Fahmy.JPG",
+   "credit": {
+    "title": "حسين فهمي",
+    "file": "Hussein Fahmy.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Raafat",
+    "page": "https://commons.wikimedia.org/wiki/File:Hussein_Fahmy.JPG",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "أحمد عدوية",
+    "رامز جلال",
+    "كريم عبد العزيز",
+    "سمير غانم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Ahmed_Adaweyah_01.png/500px-Ahmed_Adaweyah_01.png",
+   "credit": {
+    "title": "أحمد عدوية",
+    "file": "Ahmed Adaweyah 01.png",
+    "license": "CC BY 3.0",
+    "artist": "Dream TV Egypt",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahmed_Adaweyah_01.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "منى واصف",
+    "لينا شاماميان",
+    "صباح الجزائري",
+    "ميادة الحناوي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Muna_Wassef_2009.jpg/500px-Muna_Wassef_2009.jpg",
+   "credit": {
+    "title": "منى واصف",
+    "file": "Muna Wassef 2009.jpg",
+    "license": "CC BY 2.0",
+    "artist": "daly3d abd",
+    "page": "https://commons.wikimedia.org/wiki/File:Muna_Wassef_2009.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "دحمان الحراشي",
+    "الشاب حسني",
+    "ملحم بركات",
+    "جمال سليمان"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dahman.jpg/500px-Dahman.jpg",
+   "credit": {
+    "title": "دحمان الحراشي",
+    "file": "Dahman.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Dahman.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "ملحم بركات",
+    "عاصي الحلاني",
+    "سامي كلارك",
+    "وائل جسار"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Melhem_Barakat_%E2%80%93_Eid_al-Fitr_2012.jpg/500px-Melhem_Barakat_%E2%80%93_Eid_al-Fitr_2012.jpg",
+   "credit": {
+    "title": "ملحم بركات",
+    "file": "Melhem Barakat – Eid al-Fitr 2012.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "listenarabic.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Melhem_Barakat_%E2%80%93_Eid_al-Fitr_2012.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "فارس كرم",
+    "زياد الرحباني",
+    "عاصي الحلاني",
+    "مروان خوري"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Fares_Karam_-_Karmsaddeh_Festival_-_September_3%2C_2017.jpg/500px-Fares_Karam_-_Karmsaddeh_Festival_-_September_3%2C_2017.jpg",
+   "credit": {
+    "title": "فارس كرم",
+    "file": "Fares Karam - Karmsaddeh Festival - September 3, 2017.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Fonoon.Uploader",
+    "page": "https://commons.wikimedia.org/wiki/File:Fares_Karam_-_Karmsaddeh_Festival_-_September_3,_2017.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "إلياس الرحباني",
+    "عاصي الحلاني",
+    "وديع الصافي",
+    "سامي كلارك"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Elias_Rahbani.jpg/500px-Elias_Rahbani.jpg",
+   "credit": {
+    "title": "إلياس الرحباني",
+    "file": "Elias Rahbani.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Elias_Rahbani.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نعيمة سميح",
+    "أسماء لمنور",
+    "فاطمة رشدي",
+    "منة شلبي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Naima_Samih.jpg/500px-Naima_Samih.jpg",
+   "credit": {
+    "title": "نعيمة سميح",
+    "file": "Naima Samih.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Aldar.ma الدار",
+    "page": "https://commons.wikimedia.org/wiki/File:Naima_Samih.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نور الهدى",
+    "هبة طوجي",
+    "نيكول سابا",
+    "ماغي بو غصن"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Nour_el_Houdda_%284%29.jpg/500px-Nour_el_Houdda_%284%29.jpg",
+   "credit": {
+    "title": "نور الهدى",
+    "file": "Nour el Houdda (4).jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Nour_el_Houdda_(4).jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "محمود قابيل",
+    "عادل إمام",
+    "رامي مالك",
+    "محمود عبد العزيز"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Mahmoud_Kabil_Early_Years.JPG/500px-Mahmoud_Kabil_Early_Years.JPG",
+   "credit": {
+    "title": "محمود قابيل",
+    "file": "Mahmoud Kabil Early Years.JPG",
+    "license": "Public domain",
+    "artist": "Akab1020 (talk)",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahmoud_Kabil_Early_Years.JPG",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "شكري سرحان",
+    "يحيى الفخراني",
+    "رياض السنباطي",
+    "محمد رمضان"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Shoukry_Sarhan_2.jpg/500px-Shoukry_Sarhan_2.jpg",
+   "credit": {
+    "title": "شكري سرحان",
+    "file": "Shoukry Sarhan 2.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Shoukry_Sarhan_2.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "نجاح سلام",
+    "نادية لطفي",
+    "شمس البارودي",
+    "غادة عبد الرازق"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Najah_Salam_%28Nagah_Salem%29_-_1959.jpg/500px-Najah_Salam_%28Nagah_Salem%29_-_1959.jpg",
+   "credit": {
+    "title": "نجاح سلام",
+    "file": "Najah Salam (Nagah Salem) - 1959.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Najah_Salam_(Nagah_Salem)_-_1959.jpg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "سميرة أحمد",
+    "تحية كاريوكا",
+    "كارمن سليمان",
+    "هند رستم"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Samira_Ahmed_%28Enhanced_Version%29.png/500px-Samira_Ahmed_%28Enhanced_Version%29.png",
+   "credit": {
+    "title": "سميرة أحمد",
+    "file": "Samira Ahmed (Enhanced Version).png",
+    "license": "Public domain",
+    "artist": "AI App؛ Masry1973",
+    "page": "https://commons.wikimedia.org/wiki/File:Samira_Ahmed_(Enhanced_Version).png",
+    "needs_attribution": false
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "أبو بكر سالم",
+    "هاني شاكر",
+    "عابد فهد",
+    "أشرف عبد الباقي"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Abu_Bakr_Salem_%28cropped%29.jpg/500px-Abu_Bakr_Salem_%28cropped%29.jpg",
+   "credit": {
+    "title": "أبو بكر سالم",
+    "file": "Abu Bakr Salem (cropped).jpg",
+    "license": "CC BY 3.0",
+    "artist": "اغاني طرب FM",
+    "page": "https://commons.wikimedia.org/wiki/File:Abu_Bakr_Salem_(cropped).jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "سامي كلارك",
+    "إلياس الرحباني",
+    "فارس كرم",
+    "منصور الرحباني"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/The_Lebanese_singer_Sami_Clark.jpg/500px-The_Lebanese_singer_Sami_Clark.jpg",
+   "credit": {
+    "title": "سامي كلارك",
+    "file": "The Lebanese singer Sami Clark.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Tonenight",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Lebanese_singer_Sami_Clark.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "صباح الجزائري",
+    "منى واصف",
+    "لينا شاماميان",
+    "كندة علوش"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Sabah_Al_Jazairi.jpg/500px-Sabah_Al_Jazairi.jpg",
+   "credit": {
+    "title": "صباح الجزائري",
+    "file": "Sabah Al Jazairi.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Production hired Photographer - Nasib Bitar",
+    "page": "https://commons.wikimedia.org/wiki/File:Sabah_Al_Jazairi.jpg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هي هذه الفنانة؟",
+   "o": [
+    "أمينة فاخت",
+    "علية التونسية",
+    "ماري كويني",
+    "فيفي عبده"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Amina_Fakhet_chante_l%27hymne_national_tunisien.png/500px-Amina_Fakhet_chante_l%27hymne_national_tunisien.png",
+   "credit": {
+    "title": "أمينة فاخت",
+    "file": "Amina Fakhet chante l'hymne national tunisien.png",
+    "license": "CC BY 3.0",
+    "artist": "Ministère de l'Intérieur - Tunisie / وزارة الداخلية - تونس",
+    "page": "https://commons.wikimedia.org/wiki/File:Amina_Fakhet_chante_l%27hymne_national_tunisien.png",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "من هو هذا الفنان؟",
+   "o": [
+    "عابد فهد",
+    "دريد لحام",
+    "عباس النوري",
+    "غسان مسعود"
+   ],
+   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Abed_Fahed.jpg/500px-Abed_Fahed.jpg",
+   "credit": {
+    "title": "عابد فهد",
+    "file": "Abed Fahed.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Production hired Photographer - Nasib Bitar",
+    "page": "https://commons.wikimedia.org/wiki/File:Abed_Fahed.jpg",
+    "needs_attribution": true
+   }
+  }
+ ]
+}
