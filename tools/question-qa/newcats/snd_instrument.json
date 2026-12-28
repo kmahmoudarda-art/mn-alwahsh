@@ -1,0 +1,1084 @@
+{
+ "rows": [
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الباسون",
+    "الكلارينيت",
+    "الأوبوا",
+    "التشيلو"
+   ],
+   "file": "snd_instrument_001.mp3",
+   "credit": {
+    "title": "Bassoon rimsky.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bassoon_rimsky.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nikolai Rimsky-Korsakov (1844-1908), composer Mezzofortist, uploader",
+    "page": "https://commons.wikimedia.org/wiki/File:Bassoon_rimsky.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الغيتار الكلاسيكي",
+    "العود العربي",
+    "آلة البانجو",
+    "آلة الماندولين"
+   ],
+   "file": "snd_instrument_002.mp3",
+   "credit": {
+    "title": "ClassicalRiff.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/96/ClassicalRiff.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "RiverCO",
+    "page": "https://commons.wikimedia.org/wiki/File:ClassicalRiff.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الزرنا",
+    "المجوز",
+    "الدودوك",
+    "الأوبوا"
+   ],
+   "file": "snd_instrument_003.mp3",
+   "credit": {
+    "title": "Τζιάκα-1473.wav",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/92/%CE%A4%CE%B6%CE%B9%CE%AC%CE%BA%CE%B1-1473.wav",
+    "license": "CC BY-SA 4.0",
+    "artist": "Unknown",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%A4%CE%B6%CE%B9%CE%AC%CE%BA%CE%B1-1473.wav",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الأرغن",
+    "الهارمونيوم",
+    "الأكورديون",
+    "الباندونيون"
+   ],
+   "file": "snd_instrument_004.mp3",
+   "credit": {
+    "title": "06 Auszug e.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/5c/06_Auszug_e.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Metzner",
+    "page": "https://commons.wikimedia.org/wiki/File:06_Auszug_e.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكاليمبا",
+    "السيليستا",
+    "الغلوكنشبيل",
+    "الماريمبا"
+   ],
+   "file": "snd_instrument_005.mp3",
+   "credit": {
+    "title": "Kalimba Dambatsoko.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Kalimba_Dambatsoko.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "ClawisJM",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalimba_Dambatsoko.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "قيثارة الفم",
+    "قوس الفم",
+    "طبلة الماء",
+    "مزمار القربة"
+   ],
+   "file": "snd_instrument_006.mp3",
+   "credit": {
+    "title": "Munniharppua.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Munniharppua.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "ElectricToothpaste",
+    "page": "https://commons.wikimedia.org/wiki/File:Munniharppua.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الفلوغلهورن",
+    "الترومبيت",
+    "الكورنيت",
+    "الترومبون"
+   ],
+   "file": "snd_instrument_007.mp3",
+   "credit": {
+    "title": "Short flugelhorn excerpt.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Short_flugelhorn_excerpt.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovinus Real",
+    "page": "https://commons.wikimedia.org/wiki/File:Short_flugelhorn_excerpt.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكلارينيت",
+    "الأوبوا",
+    "الساكسوفون",
+    "الباسون"
+   ],
+   "file": "snd_instrument_008.mp3",
+   "credit": {
+    "title": "Clarinette chalumeau.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/99/Clarinette_chalumeau.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. Vatekor assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:Clarinette_chalumeau.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "العود",
+    "البزق",
+    "الطنبور",
+    "الساز"
+   ],
+   "file": "snd_instrument_009.mp3",
+   "credit": {
+    "title": "OUD.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/0/03/OUD.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Houssem bettaibi",
+    "page": "https://commons.wikimedia.org/wiki/File:OUD.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الريكوردر",
+    "الفلوت",
+    "البيكولو",
+    "الأوكارينا"
+   ],
+   "file": "snd_instrument_010.mp3",
+   "credit": {
+    "title": "SopranoRecorder.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/69/SopranoRecorder.ogg",
+    "license": "Public domain",
+    "artist": "User:Thparkth",
+    "page": "https://commons.wikimedia.org/wiki/File:SopranoRecorder.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "التشيلو",
+    "الفيولا",
+    "الكونترباص",
+    "الكمان"
+   ],
+   "file": "snd_instrument_011.mp3",
+   "credit": {
+    "title": "Bach - Cello Suite no. 1 in G major, BWV 1007 - I. Prélude.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Bach_-_Cello_Suite_no._1_in_G_major%2C_BWV_1007_-_I._Pr%C3%A9lude.ogg",
+    "license": "Public domain",
+    "artist": "Bach, Johann-Sebastian.",
+    "page": "https://commons.wikimedia.org/wiki/File:Bach_-_Cello_Suite_no._1_in_G_major,_BWV_1007_-_I._Pr%C3%A9lude.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الباسون",
+    "الكلارينيت",
+    "الأوبوا",
+    "التشيلو"
+   ],
+   "file": "snd_instrument_012.mp3",
+   "credit": {
+    "title": "Bassoon beethoven.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bassoon_beethoven.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ludwig van Beethoven",
+    "page": "https://commons.wikimedia.org/wiki/File:Bassoon_beethoven.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الدودوك",
+    "الزرنا",
+    "المزمار",
+    "الكلارينيت"
+   ],
+   "file": "snd_instrument_013.mp3",
+   "credit": {
+    "title": "SERGO.TEL - April - duduk-improvisation2.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/cc/SERGO.TEL_-_April_-_duduk-improvisation2.ogg",
+    "license": "CC BY 3.0",
+    "artist": "SERGO.TEL",
+    "page": "https://commons.wikimedia.org/wiki/File:SERGO.TEL_-_April_-_duduk-improvisation2.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الترومبيت",
+    "الكورنيت",
+    "الفلوغلهورن",
+    "الترومبون"
+   ],
+   "file": "snd_instrument_014.mp3",
+   "credit": {
+    "title": "Trumpet playing short excerpt for comparison with flugelhorn.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Trumpet_playing_short_excerpt_for_comparison_with_flugelhorn.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ovinus Real",
+    "page": "https://commons.wikimedia.org/wiki/File:Trumpet_playing_short_excerpt_for_comparison_with_flugelhorn.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الغوتشين",
+    "الغوتشنغ",
+    "الكوتو",
+    "البيبا"
+   ],
+   "file": "snd_instrument_015.mp3",
+   "credit": {
+    "title": "PSLY clip.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/4f/PSLY_clip.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Charlie Huang",
+    "page": "https://commons.wikimedia.org/wiki/File:PSLY_clip.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "التيمباني",
+    "الطبل الكبير",
+    "الدربكة",
+    "الطبلة الهندية"
+   ],
+   "file": "snd_instrument_016.mp3",
+   "credit": {
+    "title": "Timpani F major triad.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Timpani_F_major_triad.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Schrauber5",
+    "page": "https://commons.wikimedia.org/wiki/File:Timpani_F_major_triad.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكمان",
+    "الفيولا",
+    "التشيلو",
+    "الكمنجة"
+   ],
+   "file": "snd_instrument_017.mp3",
+   "credit": {
+    "title": "Johann Sebastian Bach - Chaconne for violin alone.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/49/Johann_Sebastian_Bach_-_Chaconne_for_violin_alone.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Performed by Ben Goldstein",
+    "page": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Chaconne_for_violin_alone.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الأرغن",
+    "الهارمونيوم",
+    "الأكورديون",
+    "الباندونيون"
+   ],
+   "file": "snd_instrument_018.mp3",
+   "credit": {
+    "title": "BWV726.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/48/BWV726.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Unknown",
+    "page": "https://commons.wikimedia.org/wiki/File:BWV726.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكمان",
+    "الفيولا",
+    "التشيلو",
+    "الكمنجة"
+   ],
+   "file": "snd_instrument_019.mp3",
+   "credit": {
+    "title": "End of cadenza from Mendelssohn violin concerto in E minor.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/bc/End_of_cadenza_from_Mendelssohn_violin_concerto_in_E_minor.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Myself",
+    "page": "https://commons.wikimedia.org/wiki/File:End_of_cadenza_from_Mendelssohn_violin_concerto_in_E_minor.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الأوكوليلي",
+    "الغيتار",
+    "الماندولين",
+    "البانجو"
+   ],
+   "file": "snd_instrument_020.mp3",
+   "credit": {
+    "title": "Ukulele playing.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ukulele_playing.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Cassa342",
+    "page": "https://commons.wikimedia.org/wiki/File:Ukulele_playing.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الفلوت",
+    "البيكولو",
+    "الريكوردر",
+    "الناي"
+   ],
+   "file": "snd_instrument_021.mp3",
+   "credit": {
+    "title": "Bach - Partita For Solo Flute - Modern Flute - 4. Bouree.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bach_-_Partita_For_Solo_Flute_-_Modern_Flute_-_4._Bouree.ogg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Scott Goff (flute)",
+    "page": "https://commons.wikimedia.org/wiki/File:Bach_-_Partita_For_Solo_Flute_-_Modern_Flute_-_4._Bouree.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكورنيت",
+    "الترومبيت",
+    "الفلوغلهورن",
+    "اليوفونيوم"
+   ],
+   "file": "snd_instrument_022.mp3",
+   "credit": {
+    "title": "100,1 Tre melodier spillet på kornet.flac",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/2b/100%2C1_Tre_melodier_spillet_p%C3%A5_kornet.flac",
+    "license": "CC0",
+    "artist": "Gottfried Ruben, Ruben-samlingen, Statsbiblioteket",
+    "page": "https://commons.wikimedia.org/wiki/File:100,1_Tre_melodier_spillet_p%C3%A5_kornet.flac",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الترومبيت",
+    "الكورنيت",
+    "الفلوغلهورن",
+    "الترومبون"
+   ],
+   "file": "snd_instrument_023.mp3",
+   "credit": {
+    "title": "Hejnal-Warszawski.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Hejnal-Warszawski.ogg",
+    "license": "CC BY 3.0",
+    "artist": "Borys Kozielski",
+    "page": "https://commons.wikimedia.org/wiki/File:Hejnal-Warszawski.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الأكورديون",
+    "الباندونيون",
+    "الهارمونيوم",
+    "الهارمونيكا"
+   ],
+   "file": "snd_instrument_024.mp3",
+   "credit": {
+    "title": "Accordion registers.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/91/Accordion_registers.ogg",
+    "license": "Public domain",
+    "artist": "Necz0r",
+    "page": "https://commons.wikimedia.org/wiki/File:Accordion_registers.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "البانجو",
+    "الماندولين",
+    "الأوكوليلي",
+    "الغيتار"
+   ],
+   "file": "snd_instrument_025.mp3",
+   "credit": {
+    "title": "Banjo.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Banjo.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Poniol60",
+    "page": "https://commons.wikimedia.org/wiki/File:Banjo.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الغوتشين",
+    "الغوتشنغ",
+    "الكوتو",
+    "البيبا"
+   ],
+   "file": "snd_instrument_026.mp3",
+   "credit": {
+    "title": "MHSN clip.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/5f/MHSN_clip.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Charlie Huang",
+    "page": "https://commons.wikimedia.org/wiki/File:MHSN_clip.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "القربة",
+    "المزمار",
+    "الزرنا",
+    "الأكورديون"
+   ],
+   "file": "snd_instrument_027.mp3",
+   "credit": {
+    "title": "Skye Boat Song.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Skye_Boat_Song.ogg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Clan Stewart Pipe Band",
+    "page": "https://commons.wikimedia.org/wiki/File:Skye_Boat_Song.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الماريمبا",
+    "الإكسيليفون",
+    "الفيبرافون",
+    "البالافون"
+   ],
+   "file": "snd_instrument_028.mp3",
+   "credit": {
+    "title": "Chiapanecas marimba.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Chiapanecas_marimba.ogg",
+    "license": "Public domain",
+    "artist": "Alejandro Nuricumbo",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiapanecas_marimba.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الفلوت",
+    "البيكولو",
+    "الريكوردر",
+    "الناي"
+   ],
+   "file": "snd_instrument_029.mp3",
+   "credit": {
+    "title": "Bach - Partita For Solo Flute - Modern Flute - 1. Allemande.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bach_-_Partita_For_Solo_Flute_-_Modern_Flute_-_1._Allemande.ogg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Scott Goff (flute)",
+    "page": "https://commons.wikimedia.org/wiki/File:Bach_-_Partita_For_Solo_Flute_-_Modern_Flute_-_1._Allemande.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "العود",
+    "البزق",
+    "الطنبور",
+    "الساز"
+   ],
+   "file": "snd_instrument_030.mp3",
+   "credit": {
+    "title": "Oud open Strings.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/77/Oud_open_Strings.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:Bottomline",
+    "page": "https://commons.wikimedia.org/wiki/File:Oud_open_Strings.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكلافيكورد",
+    "التشيمبالو",
+    "البيانو",
+    "العود"
+   ],
+   "file": "snd_instrument_031.mp3",
+   "credit": {
+    "title": "Jean Perrichon - Volte.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Jean_Perrichon_-_Volte.ogg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Joan Benson",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean_Perrichon_-_Volte.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "التوبا",
+    "اليوفونيوم",
+    "الترومبون",
+    "الباسون"
+   ],
+   "file": "snd_instrument_032.mp3",
+   "credit": {
+    "title": "Tuba-range-C-high.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tuba-range-C-high.ogg",
+    "license": "Public domain",
+    "artist": "No machine-readable author provided. AntoineVE~commonswiki assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuba-range-C-high.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الأرغن الدولابي",
+    "الكمان النرويجي",
+    "القربة الإسكتلندية",
+    "الأكورديون اليدوي"
+   ],
+   "file": "snd_instrument_033.mp3",
+   "credit": {
+    "title": "HurdySample.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a3/HurdySample.ogg",
+    "license": "Public domain",
+    "artist": "No machine-readable author provided. Fenevad assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:HurdySample.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "التشيمبالو",
+    "البيانو",
+    "الكلافيكورد",
+    "القانون"
+   ],
+   "file": "snd_instrument_034.mp3",
+   "credit": {
+    "title": "Couperin Cinquieme Prelude Ordinaire.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/80/Couperin_Cinquieme_Prelude_Ordinaire.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. Rs newhouse assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File:Couperin_Cinquieme_Prelude_Ordinaire.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الأوبوا",
+    "الكلارينيت",
+    "الباسون",
+    "الفلوت"
+   ],
+   "file": "snd_instrument_035.mp3",
+   "credit": {
+    "title": "Ferling Oboe Study No 28 Aaron Hill.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ferling_Oboe_Study_No_28_Aaron_Hill.ogg",
+    "license": "Public domain",
+    "artist": "Aaron Hill Oboe / Franz Wilhelm Ferling (1796–1874) Bearbeitung (Video entfernt): Lewenstein",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferling_Oboe_Study_No_28_Aaron_Hill.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "البانسوري",
+    "الناي",
+    "الشاكوهاتشي",
+    "الديزي"
+   ],
+   "file": "snd_instrument_036.mp3",
+   "credit": {
+    "title": "Sample2.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sample2.ogg",
+    "license": "Public domain",
+    "artist": "Prithoo",
+    "page": "https://commons.wikimedia.org/wiki/File:Sample2.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الفيبرافون",
+    "الماريمبا",
+    "الإكسيليفون",
+    "الغلوكنشبيل"
+   ],
+   "file": "snd_instrument_037.mp3",
+   "credit": {
+    "title": "Vibes Cm7.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Vibes_Cm7.ogg",
+    "license": "CC BY 2.5",
+    "artist": "Serolillo",
+    "page": "https://commons.wikimedia.org/wiki/File:Vibes_Cm7.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الباندونيون",
+    "الأكورديون",
+    "الهارمونيوم",
+    "الكونسرتينا"
+   ],
+   "file": "snd_instrument_038.mp3",
+   "credit": {
+    "title": "Bandoneón.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bandone%C3%B3n.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Poniol60",
+    "page": "https://commons.wikimedia.org/wiki/File:Bandone%C3%B3n.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "البيانو",
+    "التشيمبالو",
+    "الكلافيكورد",
+    "السيليستا"
+   ],
+   "file": "snd_instrument_039.mp3",
+   "credit": {
+    "title": "Franz Liszt - Consolation No. 3, Lento placido.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Franz_Liszt_-_Consolation_No._3%2C_Lento_placido.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Franz Liszt",
+    "page": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_-_Consolation_No._3,_Lento_placido.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الهارمونيكا",
+    "الأكورديون",
+    "الميلوديكا",
+    "الكونسرتينا"
+   ],
+   "file": "snd_instrument_040.mp3",
+   "credit": {
+    "title": "Harmonica-pumping.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Harmonica-pumping.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "David Monniaux",
+    "page": "https://commons.wikimedia.org/wiki/File:Harmonica-pumping.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكلارينيت",
+    "الأوبوا",
+    "الساكسوفون",
+    "الباسون"
+   ],
+   "file": "snd_instrument_041.mp3",
+   "credit": {
+    "title": "Kegelstatt-Trio III Thema A.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/28/Kegelstatt-Trio_III_Thema_A.ogg",
+    "license": "CC0",
+    "artist": "Gisbert König, Clarinet",
+    "page": "https://commons.wikimedia.org/wiki/File:Kegelstatt-Trio_III_Thema_A.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الأوكارينا",
+    "الريكوردر",
+    "البيكولو",
+    "الفلوت"
+   ],
+   "file": "snd_instrument_042.mp3",
+   "credit": {
+    "title": "Ocarinasample.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ocarinasample.ogg",
+    "license": "CC BY 3.0",
+    "artist": "Ailes Grises at English Wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:Ocarinasample.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الكونترباص",
+    "التشيلو",
+    "الفيولا",
+    "الغيتار"
+   ],
+   "file": "snd_instrument_043.mp3",
+   "credit": {
+    "title": "Jazz walking bass on double bass.oga",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/73/Jazz_walking_bass_on_double_bass.oga",
+    "license": "CC BY 2.5",
+    "artist": "Serolillo",
+    "page": "https://commons.wikimedia.org/wiki/File:Jazz_walking_bass_on_double_bass.oga",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "فيولا دا غامبا",
+    "آلة التشيلو الحديثة",
+    "فيولا الأوركسترا الحديثة",
+    "كمان الباروك الصغير"
+   ],
+   "file": "snd_instrument_044.mp3",
+   "credit": {
+    "title": "Carl Friedrich Abel (1723- 1787) - Allegro, WKO 205 from 27 Pieces for Unaccompanied Viola da Gamba.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/58/Carl_Friedrich_Abel_%281723-_1787%29_-_Allegro%2C_WKO_205_from_27_Pieces_for_Unaccompanied_Viola_da_Gamba.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Phillip W. Serna",
+    "page": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Abel_(1723-_1787)_-_Allegro,_WKO_205_from_27_Pieces_for_Unaccompanied_Viola_da_Gamba.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "السيتار",
+    "السارود",
+    "التانبورا",
+    "الساز"
+   ],
+   "file": "snd_instrument_045.mp3",
+   "credit": {
+    "title": "Sitar clipping.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sitar_clipping.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Sanath311",
+    "page": "https://commons.wikimedia.org/wiki/File:Sitar_clipping.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "القانون",
+    "السنطور",
+    "القيثارة",
+    "التشيمبالو"
+   ],
+   "file": "snd_instrument_046.mp3",
+   "credit": {
+    "title": "ArabicQanunSample.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/49/ArabicQanunSample.ogg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Ariel Qassis",
+    "page": "https://commons.wikimedia.org/wiki/File:ArabicQanunSample.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "كونترا باسون",
+    "باص كلارينيت",
+    "التوبا الكبيرة",
+    "تشيلو كهربائي"
+   ],
+   "file": "snd_instrument_047.mp3",
+   "credit": {
+    "title": "Contra2.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/59/Contra2.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Kat Walsh. Uploaded by Mindspillage at en.wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:Contra2.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الترومبون",
+    "اليوفونيوم",
+    "التوبا",
+    "الترومبيت"
+   ],
+   "file": "snd_instrument_048.mp3",
+   "credit": {
+    "title": "110,1 Drikkevise spillet på basun.flac",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b8/110%2C1_Drikkevise_spillet_p%C3%A5_basun.flac",
+    "license": "CC0",
+    "artist": "Gottfried Ruben, Ruben-samlingen, Statsbiblioteket",
+    "page": "https://commons.wikimedia.org/wiki/File:110,1_Drikkevise_spillet_p%C3%A5_basun.flac",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الثيرمين",
+    "الكمان",
+    "المنشار الموسيقي",
+    "موجات مارتينو"
+   ],
+   "file": "snd_instrument_049.mp3",
+   "credit": {
+    "title": "Epro theremin middle bach.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Epro_theremin_middle_bach.ogg",
+    "license": "Public domain",
+    "artist": "Effebit",
+    "page": "https://commons.wikimedia.org/wiki/File:Epro_theremin_middle_bach.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "التشيمبالو",
+    "البيانو",
+    "الكلافيكورد",
+    "القانون"
+   ],
+   "file": "snd_instrument_050.mp3",
+   "credit": {
+    "title": "Domenico Scarlatti - Allegretto - D minor.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/67/Domenico_Scarlatti_-_Allegretto_-_D_minor.ogg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Domenico Scarlatti / Martha Goldstein",
+    "page": "https://commons.wikimedia.org/wiki/File:Domenico_Scarlatti_-_Allegretto_-_D_minor.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الفيولا",
+    "الكمان",
+    "التشيلو",
+    "الكونترباص"
+   ],
+   "file": "snd_instrument_051.mp3",
+   "credit": {
+    "title": "Bach - Cello Suite No. 5 - 1. Prelude.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Bach_-_Cello_Suite_No._5_-_1._Prelude.ogg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Johann Sebastian Bach",
+    "page": "https://commons.wikimedia.org/wiki/File:Bach_-_Cello_Suite_No._5_-_1._Prelude.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "البانسوري",
+    "الناي",
+    "الشاكوهاتشي",
+    "الديزي"
+   ],
+   "file": "snd_instrument_052.mp3",
+   "credit": {
+    "title": "Carnatic flute.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Carnatic_flute.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Bansuri.arvind",
+    "page": "https://commons.wikimedia.org/wiki/File:Carnatic_flute.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "البيانو",
+    "التشيمبالو",
+    "الكلافيكورد",
+    "السيليستا"
+   ],
+   "file": "snd_instrument_053.mp3",
+   "credit": {
+    "title": "Kimiko Ishizaka - Bach - Well-Tempered Clavier, Book 1 - 01 Prelude No. 1 in C major, BWV 846.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_01_Prelude_No._1_in_C_major%2C_BWV_846.ogg",
+    "license": "CC0",
+    "artist": "Composed by Johann Sebastian Bach, performed by Kimiko Ishizaka",
+    "page": "https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_01_Prelude_No._1_in_C_major,_BWV_846.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الديدجيريدو",
+    "الألبنهورن",
+    "التوبا",
+    "الشوفار"
+   ],
+   "file": "snd_instrument_054.mp3",
+   "credit": {
+    "title": "Didgeridoo sound.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Didgeridoo_sound.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Cassa342",
+    "page": "https://commons.wikimedia.org/wiki/File:Didgeridoo_sound.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الدربكة",
+    "الرق",
+    "الدف",
+    "الطبلة الهندية"
+   ],
+   "file": "snd_instrument_055.mp3",
+   "credit": {
+    "title": "Darbuka.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Darbuka.ogg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Cassa342",
+    "page": "https://commons.wikimedia.org/wiki/File:Darbuka.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "القانون",
+    "السنطور",
+    "القيثارة",
+    "التشيمبالو"
+   ],
+   "file": "snd_instrument_056.mp3",
+   "credit": {
+    "title": "TurkishKanunSample.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/97/TurkishKanunSample.ogg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Ariel Qassis",
+    "page": "https://commons.wikimedia.org/wiki/File:TurkishKanunSample.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الهارمونيوم",
+    "الأرغن",
+    "الأكورديون",
+    "الباندونيون"
+   ],
+   "file": "snd_instrument_057.mp3",
+   "credit": {
+    "title": "César Franck-Harmonium-5e pièce en do.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/ac/C%C3%A9sar_Franck-Harmonium-5e_pi%C3%A8ce_en_do.ogg",
+    "license": "Public domain",
+    "artist": "César Franck",
+    "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9sar_Franck-Harmonium-5e_pi%C3%A8ce_en_do.ogg",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "التشيلو",
+    "الفيولا",
+    "الكونترباص",
+    "الكمان"
+   ],
+   "file": "snd_instrument_058.mp3",
+   "credit": {
+    "title": "VossSarabande.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/7a/VossSarabande.ogg",
+    "license": "CC BY 3.0",
+    "artist": "Gedeckt at English Wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:VossSarabande.ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الساز",
+    "البزق",
+    "العود",
+    "البوزوكي"
+   ],
+   "file": "snd_instrument_059.mp3",
+   "credit": {
+    "title": "Saz (sonido del instrumento).ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/3/39/Saz_%28sonido_del_instrumento%29.ogg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Poniol",
+    "page": "https://commons.wikimedia.org/wiki/File:Saz_(sonido_del_instrumento).ogg",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "ما هي الآلة الموسيقية؟",
+   "o": [
+    "الساكسوفون",
+    "الكلارينيت",
+    "الترومبون",
+    "الأوبوا"
+   ],
+   "file": "snd_instrument_060.mp3",
+   "credit": {
+    "title": "Jazz-Sax.ogg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Jazz-Sax.ogg",
+    "license": "CC BY 2.5",
+    "artist": "Serolillo",
+    "page": "https://commons.wikimedia.org/wiki/File:Jazz-Sax.ogg",
+    "needs_attribution": true
+   }
+  }
+ ]
+}
