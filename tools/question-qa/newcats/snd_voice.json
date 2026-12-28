@@ -1,0 +1,364 @@
+{
+ "rows": [
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "جمال عبد الناصر",
+    "محمد نجيب",
+    "أنور السادات",
+    "عبد السلام عارف"
+   ],
+   "file": "snd_voice_001.mp3",
+   "credit": {
+    "title": "Nasser announcing UAR.flac",
+    "file": "File:Nasser announcing UAR.flac",
+    "license": "Public domain",
+    "artist": "Egyptian Radio and Television",
+    "page": "https://commons.wikimedia.org/wiki/File:Nasser_announcing_UAR.flac",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "جمال عبد الناصر",
+    "أنور السادات",
+    "شكري القوتلي",
+    "أحمد بن بلة"
+   ],
+   "file": "snd_voice_002.mp3",
+   "credit": {
+    "title": "Nasser mansheya incident.oga",
+    "file": "File:Nasser mansheya incident.oga",
+    "license": "Public domain",
+    "artist": "Egyptian TV",
+    "page": "https://commons.wikimedia.org/wiki/File:Nasser_mansheya_incident.oga",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "أنور السادات",
+    "حسني مبارك",
+    "جمال عبد الناصر",
+    "بطرس غالي"
+   ],
+   "file": "snd_voice_003.mp3",
+   "credit": {
+    "title": "President Sadat's Addresses delivered at the State Dinner, 26 March 1979.webm",
+    "file": "File:President Sadat's Addresses delivered at the State Dinner, 26 March 1979.webm",
+    "license": "Public domain",
+    "artist": "Central Intelligence Agency",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Sadat's_Addresses_delivered_at_the_State_Dinner,_26_March_1979.webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "أنور السادات",
+    "محمد نجيب",
+    "حسني مبارك",
+    "إسماعيل فهمي"
+   ],
+   "file": "snd_voice_004.mp3",
+   "credit": {
+    "title": "Egyptian President Sadat's Remarks Upon His Arrival at Camp David Summit , 5 September 1978.webm",
+    "file": "File:Egyptian President Sadat's Remarks Upon His Arrival at Camp David Summit , 5 September 1978.webm",
+    "license": "Public domain",
+    "artist": "Central Intelligence Agency",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_President_Sadat's_Remarks_Upon_His_Arrival_at_Camp_David_Summit_,_5_September_1978.webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "حسني مبارك",
+    "أنور السادات",
+    "عمرو موسى",
+    "عمر سليمان"
+   ],
+   "file": "snd_voice_005.mp3",
+   "credit": {
+    "title": "Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "file": "File:Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "license": "Public domain",
+    "artist": "clintonlibrary42",
+    "page": "https://commons.wikimedia.org/wiki/File:Pres._Clinton_at_Israeli-Palestinian_Interim_Agreement_(1995).webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "حسني مبارك",
+    "عمرو موسى",
+    "أنور السادات",
+    "بطرس غالي"
+   ],
+   "file": "snd_voice_006.mp3",
+   "credit": {
+    "title": "President Clinton With President Mubarak (1997).webm",
+    "file": "File:President Clinton With President Mubarak (1997).webm",
+    "license": "Public domain",
+    "artist": "clintonlibrary42",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Clinton_With_President_Mubarak_(1997).webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "عبد الفتاح السيسي",
+    "محمد حسني مبارك",
+    "محمد حسين طنطاوي",
+    "عدلي محمود منصور"
+   ],
+   "file": "snd_voice_007.mp3",
+   "credit": {
+    "title": "كلمة الرئيس عبد الفتاح السيسي خلال انطلاق مؤتمر المناخ.webm",
+    "file": "File:كلمة الرئيس عبد الفتاح السيسي خلال انطلاق مؤتمر المناخ.webm",
+    "license": "CC BY 3.0",
+    "artist": "وكالة أنباء الشرق الأوسط",
+    "page": "https://commons.wikimedia.org/wiki/File:كلمة_الرئيس_عبد_الفتاح_السيسي_خلال_انطلاق_مؤتمر_المناخ.webm",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "عبد الفتاح السيسي",
+    "عدلي محمود منصور",
+    "مصطفى كمال مدبولي",
+    "محمد مرسي العياط"
+   ],
+   "file": "snd_voice_008.mp3",
+   "credit": {
+    "title": "Press statement by Abdel Fattah El-Sisi, President of Egypt - 2024.webm",
+    "file": "File:Press statement by Abdel Fattah El-Sisi, President of Egypt - 2024.webm",
+    "license": "CC BY 4.0",
+    "artist": "European Commission",
+    "page": "https://commons.wikimedia.org/wiki/File:Press_statement_by_Abdel_Fattah_El-Sisi,_President_of_Egypt_-_2024.webm",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "الملك حسين",
+    "الملك الحسن",
+    "الملك فهد",
+    "الأمير الحسن"
+   ],
+   "file": "snd_voice_009.mp3",
+   "credit": {
+    "title": "Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "file": "File:Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "license": "Public domain",
+    "artist": "clintonlibrary42",
+    "page": "https://commons.wikimedia.org/wiki/File:Pres._Clinton_at_Israeli-Palestinian_Interim_Agreement_(1995).webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "الملك حسين",
+    "الأمير الحسن",
+    "الملك فيصل",
+    "الملك الحسن"
+   ],
+   "file": "snd_voice_010.mp3",
+   "credit": {
+    "title": "Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "file": "File:Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "license": "Public domain",
+    "artist": "clintonlibrary42",
+    "page": "https://commons.wikimedia.org/wiki/File:Pres._Clinton_at_Israeli-Palestinian_Interim_Agreement_(1995).webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ياسر عرفات",
+    "محمود عباس",
+    "أحمد قريع",
+    "فاروق القدومي"
+   ],
+   "file": "snd_voice_011.mp3",
+   "credit": {
+    "title": "Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "file": "File:Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+    "license": "Public domain",
+    "artist": "clintonlibrary42",
+    "page": "https://commons.wikimedia.org/wiki/File:Pres._Clinton_at_Israeli-Palestinian_Interim_Agreement_(1995).webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "السلطان قابوس",
+    "الملك حسين",
+    "الملك فهد",
+    "الشيخ زايد"
+   ],
+   "file": "snd_voice_012.mp3",
+   "credit": {
+    "title": "President Reagan's and Sultan Qaboos Toasts during the State Visit on April 12, 1983.webm",
+    "file": "File:President Reagan's and Sultan Qaboos Toasts during the State Visit on April 12, 1983.webm",
+    "license": "CC BY 3.0",
+    "artist": "Reagan Library",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Reagan's_and_Sultan_Qaboos_Toasts_during_the_State_Visit_on_April_12,_1983.webm",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "السلطان قابوس",
+    "الأمير سلطان",
+    "الشيخ خليفة",
+    "الملك حسين"
+   ],
+   "file": "snd_voice_013.mp3",
+   "credit": {
+    "title": "President Reagan's and Sultan Qaboos Toasts during the State Visit on April 12, 1983.webm",
+    "file": "File:President Reagan's and Sultan Qaboos Toasts during the State Visit on April 12, 1983.webm",
+    "license": "CC BY 3.0",
+    "artist": "Reagan Library",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Reagan's_and_Sultan_Qaboos_Toasts_during_the_State_Visit_on_April_12,_1983.webm",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "تميم بن حمد",
+    "محمد بن زايد",
+    "حمد بن خليفة",
+    "محمد بن سلمان"
+   ],
+   "file": "snd_voice_014.mp3",
+   "credit": {
+    "title": "President Obama Meets with The Amir of Qatar.webm",
+    "file": "File:President Obama Meets with The Amir of Qatar.webm",
+    "license": "Public domain",
+    "artist": "The White House",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Obama_Meets_with_The_Amir_of_Qatar.webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "تميم بن حمد",
+    "محمد بن راشد",
+    "حمد بن عيسى",
+    "عبدالله بن زايد"
+   ],
+   "file": "snd_voice_015.mp3",
+   "credit": {
+    "title": "President Obama Meets with The Amir of Qatar.webm",
+    "file": "File:President Obama Meets with The Amir of Qatar.webm",
+    "license": "Public domain",
+    "artist": "The White House",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Obama_Meets_with_The_Amir_of_Qatar.webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "محمد بن سلمان",
+    "خالد بن سلمان",
+    "محمد بن زايد",
+    "تميم بن حمد"
+   ],
+   "file": "snd_voice_016.mp3",
+   "credit": {
+    "title": "President Trump Participates in a Bilateral Meeting with the Crown Prince of Saudi Arabia - November 18, 2025.webm",
+    "file": "File:President Trump Participates in a Bilateral Meeting with the Crown Prince of Saudi Arabia - November 18, 2025.webm",
+    "license": "Public domain",
+    "artist": "The White House",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Crown_Prince_of_Saudi_Arabia_-_November_18,_2025.webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "محمد بن سلمان",
+    "محمد بن نايف",
+    "عبدالعزيز بن سلمان",
+    "خالد بن سلمان"
+   ],
+   "file": "snd_voice_017.mp3",
+   "credit": {
+    "title": "President Trump Participates in a Bilateral Meeting with the Crown Prince of Saudi Arabia - November 18, 2025.webm",
+    "file": "File:President Trump Participates in a Bilateral Meeting with the Crown Prince of Saudi Arabia - November 18, 2025.webm",
+    "license": "Public domain",
+    "artist": "The White House",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_Crown_Prince_of_Saudi_Arabia_-_November_18,_2025.webm",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "عبد المجيد تبون",
+    "عبد العزيز بوتفليقة",
+    "عبد القادر بن صالح",
+    "أحمد قايد صالح"
+   ],
+   "file": "snd_voice_018.mp3",
+   "credit": {
+    "title": "الخطاب الكامل للسيد رئيس الجمهورية بمناسبة افتتاح السنة القضائية.webm",
+    "file": "File:الخطاب الكامل للسيد رئيس الجمهورية بمناسبة افتتاح السنة القضائية.webm",
+    "license": "CC BY 3.0",
+    "artist": "ALGÉRIE PRESSE SERVICE | وكالة الأنباء الجزائرية",
+    "page": "https://commons.wikimedia.org/wiki/File:الخطاب_الكامل_للسيد_رئيس_الجمهورية_بمناسبة_افتتاح_السنة_القضائية.webm",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "عبد المجيد تبون",
+    "عبد العزيز جراد",
+    "اليمين بن زروال",
+    "عبد القادر بن صالح"
+   ],
+   "file": "snd_voice_019.mp3",
+   "credit": {
+    "title": "الخطاب الكامل للسيد رئيس الجمهورية بمناسبة افتتاح السنة القضائية.webm",
+    "file": "File:الخطاب الكامل للسيد رئيس الجمهورية بمناسبة افتتاح السنة القضائية.webm",
+    "license": "CC BY 3.0",
+    "artist": "ALGÉRIE PRESSE SERVICE | وكالة الأنباء الجزائرية",
+    "page": "https://commons.wikimedia.org/wiki/File:الخطاب_الكامل_للسيد_رئيس_الجمهورية_بمناسبة_افتتاح_السنة_القضائية.webm",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "توكل كرمان",
+    "منال الشريف",
+    "إسراء عبد الفتاح",
+    "لينا بن مهني"
+   ],
+   "file": "snd_voice_020.mp3",
+   "credit": {
+    "title": "Tawakkol Karman (English).ogv",
+    "file": "File:Tawakkol Karman (English).ogv",
+    "license": "CC BY-SA 3.0",
+    "artist": "This file was made possible through the pool of technology at Wikimedia Sverige .",
+    "page": "https://commons.wikimedia.org/wiki/File:Tawakkol_Karman_(English).ogv",
+    "needs_attribution": true
+   }
+  }
+ ]
+}

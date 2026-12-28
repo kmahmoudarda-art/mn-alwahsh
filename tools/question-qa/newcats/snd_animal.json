@@ -1,0 +1,1084 @@
+{
+ "rows": [
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ديك رومي",
+    "دجاجة",
+    "إوزة",
+    "طائر الحجل"
+   ],
+   "file": "snd_animal_001.mp3",
+   "credit": {
+    "title": "Meleagris gallopavo sound 213325 (iNaturalist observation 77732388)",
+    "file": "https://static.inaturalist.org/sounds/213325.m4a?1620385017",
+    "license": "CC BY 4.0",
+    "artist": "Dan MacNeal",
+    "page": "https://www.inaturalist.org/observations/77732388",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "فيل",
+    "وحيد القرن",
+    "فرس النهر",
+    "جاموس"
+   ],
+   "file": "snd_animal_002.mp3",
+   "credit": {
+    "title": "Loxodonta africana sound 103908 (iNaturalist observation 48825579)",
+    "file": "https://static.inaturalist.org/sounds/103908.mp3?1591559784",
+    "license": "CC BY 4.0",
+    "artist": "Tuoichen",
+    "page": "https://www.inaturalist.org/observations/48825579",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "حوت",
+    "دلفين",
+    "فقمة",
+    "فيل"
+   ],
+   "file": "snd_animal_003.mp3",
+   "credit": {
+    "title": "Megaptera novaeangliae sound 1321604 (iNaturalist observation 263707067)",
+    "file": "https://static.inaturalist.org/sounds/1321604.mp3?1740966320",
+    "license": "CC BY-SA 4.0",
+    "artist": "Alberto Alcalá",
+    "page": "https://www.inaturalist.org/observations/263707067",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "خروف",
+    "ماعز",
+    "غزال",
+    "عجل"
+   ],
+   "file": "snd_animal_004.mp3",
+   "credit": {
+    "title": "Ovis aries sound 756345 (iNaturalist observation 170349678)",
+    "file": "https://static.inaturalist.org/sounds/756345.m4a?1688163582",
+    "license": "CC0",
+    "artist": "ahaislip",
+    "page": "https://www.inaturalist.org/observations/170349678",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "أسد",
+    "نمر",
+    "فهد",
+    "دب"
+   ],
+   "file": "snd_animal_005.mp3",
+   "credit": {
+    "title": "Panthera leo melanochaita sound 1590301 (iNaturalist observation 303066452)",
+    "file": "https://static.inaturalist.org/sounds/1590301.mp3?1754123158",
+    "license": "CC0",
+    "artist": "Damien Wallace",
+    "page": "https://www.inaturalist.org/observations/303066452",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "وقواق",
+    "بومة",
+    "هدهد",
+    "حمامة"
+   ],
+   "file": "snd_animal_006.mp3",
+   "credit": {
+    "title": "Cuculus canorus canorus sound 1024470 (iNaturalist observation 214251860)",
+    "file": "https://static.inaturalist.org/sounds/1024470.m4a?1715111723",
+    "license": "CC0",
+    "artist": "Josie Rylands",
+    "page": "https://www.inaturalist.org/observations/214251860",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "بطة",
+    "إوزة",
+    "بجعة",
+    "دجاجة"
+   ],
+   "file": "snd_animal_007.mp3",
+   "credit": {
+    "title": "Anas platyrhynchos sound 139201 (iNaturalist observation 61091611)",
+    "file": "https://static.inaturalist.org/sounds/139201.wav?1601295663",
+    "license": "CC BY 4.0",
+    "artist": "feralbeetle",
+    "page": "https://www.inaturalist.org/observations/61091611",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "بقرة",
+    "جاموس",
+    "جمل",
+    "أيل"
+   ],
+   "file": "snd_animal_008.mp3",
+   "credit": {
+    "title": "Bos taurus sound 159343 (iNaturalist observation 68281846)",
+    "file": "https://static.inaturalist.org/sounds/159343.wav?1610994071",
+    "license": "CC0",
+    "artist": "Anne Parsons",
+    "page": "https://www.inaturalist.org/observations/68281846",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "أيل",
+    "ذئب",
+    "طاووس",
+    "حوت"
+   ],
+   "file": "snd_animal_009.mp3",
+   "credit": {
+    "title": "Cervus canadensis sound 861940 (iNaturalist observation 194317886)",
+    "file": "https://static.inaturalist.org/sounds/861940.m4a?1702944875",
+    "license": "CC BY 4.0",
+    "artist": "Mark Pollock",
+    "page": "https://www.inaturalist.org/observations/194317886",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "دجاجة",
+    "ديك",
+    "بطة",
+    "ديك رومي"
+   ],
+   "file": "snd_animal_010.mp3",
+   "credit": {
+    "title": "Gallus gallus sound 1083233 (iNaturalist observation 221280288)",
+    "file": "https://static.inaturalist.org/sounds/1083233.wav?1717845477",
+    "license": "CC BY 4.0",
+    "artist": "Sam Hambly",
+    "page": "https://www.inaturalist.org/observations/221280288",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "بجعة",
+    "إوزة",
+    "بطة",
+    "كركي"
+   ],
+   "file": "snd_animal_011.mp3",
+   "credit": {
+    "title": "Cygnus cygnus sound 1438143 (iNaturalist observation 278167069)",
+    "file": "https://static.inaturalist.org/sounds/1438143.mp3?1746302046",
+    "license": "CC BY 4.0",
+    "artist": "Andrejus Gaidamavičius",
+    "page": "https://www.inaturalist.org/observations/278167069",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "هدهد",
+    "وقواق",
+    "بومة",
+    "حمامة"
+   ],
+   "file": "snd_animal_012.mp3",
+   "credit": {
+    "title": "Upupa epops sound 1984824 (iNaturalist observation 365965541)",
+    "file": "https://static.inaturalist.org/sounds/1984824.m4a?1779950661",
+    "license": "CC BY 4.0",
+    "artist": "Edoardo Nardelli",
+    "page": "https://www.inaturalist.org/observations/365965541",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "قط",
+    "وشق",
+    "طاووس",
+    "نورس"
+   ],
+   "file": "snd_animal_013.mp3",
+   "credit": {
+    "title": "Felis catus sound 1370568 (iNaturalist observation 269815322)",
+    "file": "https://static.inaturalist.org/sounds/1370568.wav?1744390672",
+    "license": "CC0",
+    "artist": "Patrascu Lucian-Marius",
+    "page": "https://www.inaturalist.org/observations/269815322",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "قط",
+    "وشق",
+    "طاووس",
+    "نورس"
+   ],
+   "file": "snd_animal_014.mp3",
+   "credit": {
+    "title": "Felis catus sound 1370551 (iNaturalist observation 269815310)",
+    "file": "https://static.inaturalist.org/sounds/1370551.wav?1744389818",
+    "license": "CC0",
+    "artist": "Patrascu Lucian-Marius",
+    "page": "https://www.inaturalist.org/observations/269815310",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "غيبون",
+    "شمبانزي",
+    "طاووس",
+    "ذئب"
+   ],
+   "file": "snd_animal_015.mp3",
+   "credit": {
+    "title": "Hylobates pileatus sound 80654 (iNaturalist observation 44447652)",
+    "file": "https://static.inaturalist.org/sounds/80654.mp3?1588310896",
+    "license": "CC BY 4.0",
+    "artist": "Oleg Kosterin",
+    "page": "https://www.inaturalist.org/observations/44447652",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "خروف",
+    "ماعز",
+    "غزال",
+    "عجل"
+   ],
+   "file": "snd_animal_016.mp3",
+   "credit": {
+    "title": "Ovis aries sound 1608873 (iNaturalist observation 307407591)",
+    "file": "https://static.inaturalist.org/sounds/1608873.m4a?1755565203",
+    "license": "CC BY 4.0",
+    "artist": "Redes campesinas “La yunta\"",
+    "page": "https://www.inaturalist.org/observations/307407591",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ديك رومي",
+    "دجاجة",
+    "إوزة",
+    "طائر الحجل"
+   ],
+   "file": "snd_animal_017.mp3",
+   "credit": {
+    "title": "Meleagris gallopavo sound 1363260 (iNaturalist observation 268833566)",
+    "file": "https://static.inaturalist.org/sounds/1363260.mp3?1743897690",
+    "license": "CC BY 4.0",
+    "artist": "William J. Deml",
+    "page": "https://www.inaturalist.org/observations/268833566",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ذئب",
+    "ابن آوى",
+    "قيوط",
+    "كلب هاسكي"
+   ],
+   "file": "snd_animal_018.mp3",
+   "credit": {
+    "title": "Canis lupus italicus sound 2084072 (iNaturalist observation 384171548)",
+    "file": "https://static.inaturalist.org/sounds/2084072.wav?1784788992",
+    "license": "CC BY 4.0",
+    "artist": "Matteo Bellucci",
+    "page": "https://www.inaturalist.org/observations/384171548",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "حصان",
+    "حمار",
+    "بغل",
+    "حمار وحشي"
+   ],
+   "file": "snd_animal_019.mp3",
+   "credit": {
+    "title": "Equus caballus sound 162438 (iNaturalist observation 69121529)",
+    "file": "https://static.inaturalist.org/sounds/162438.wav?1612582008",
+    "license": "CC BY 4.0",
+    "artist": "Jennifer Rycenga",
+    "page": "https://www.inaturalist.org/observations/69121529",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "بطة",
+    "إوزة",
+    "بجعة",
+    "دجاجة"
+   ],
+   "file": "snd_animal_020.mp3",
+   "credit": {
+    "title": "Anas platyrhynchos sound 2098193 (iNaturalist observation 387192514)",
+    "file": "https://static.inaturalist.org/sounds/2098193.wav?1785594870",
+    "license": "CC0",
+    "artist": "Kristi Zoebelein",
+    "page": "https://www.inaturalist.org/observations/387192514",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "وقواق",
+    "بومة",
+    "هدهد",
+    "حمامة"
+   ],
+   "file": "snd_animal_021.mp3",
+   "credit": {
+    "title": "Cuculus canorus sound 420491 (iNaturalist observation 114725698)",
+    "file": "https://static.inaturalist.org/sounds/420491.m4a?1651506224",
+    "license": "CC BY 4.0",
+    "artist": "talum",
+    "page": "https://www.inaturalist.org/observations/114725698",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "أيل",
+    "ذئب",
+    "طاووس",
+    "حوت"
+   ],
+   "file": "snd_animal_022.mp3",
+   "credit": {
+    "title": "Cervus canadensis sound 1658774 (iNaturalist observation 318986945)",
+    "file": "https://static.inaturalist.org/sounds/1658774.mp3?1759698458",
+    "license": "CC BY 4.0",
+    "artist": "Ramsey Sullivan",
+    "page": "https://www.inaturalist.org/observations/318986945",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "نحل",
+    "ذباب",
+    "بعوض",
+    "دبابير"
+   ],
+   "file": "snd_animal_023.mp3",
+   "credit": {
+    "title": "Apis mellifera sound 1299861 (iNaturalist observation 260595517)",
+    "file": "https://static.inaturalist.org/sounds/1299861.m4a?1738669783",
+    "license": "CC BY 4.0",
+    "artist": "E. A.",
+    "page": "https://www.inaturalist.org/observations/260595517",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "شحرور",
+    "عندليب",
+    "كناري",
+    "حسون"
+   ],
+   "file": "snd_animal_024.mp3",
+   "credit": {
+    "title": "Turdus merula sound 127044 (iNaturalist observation 55192031)",
+    "file": "https://static.inaturalist.org/sounds/127044.m4a?1596395880",
+    "license": "CC0",
+    "artist": "Damiano Oldoni",
+    "page": "https://www.inaturalist.org/observations/55192031",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ديك",
+    "طاووس",
+    "ديك رومي",
+    "دراج"
+   ],
+   "file": "snd_animal_025.mp3",
+   "credit": {
+    "title": "Gallus gallus sound 383475 (iNaturalist observation 110186322)",
+    "file": "https://static.inaturalist.org/sounds/383475.wav?1648915937",
+    "license": "CC BY 4.0",
+    "artist": "Wich’yanan (Jay) Limparungpatthanakij",
+    "page": "https://www.inaturalist.org/observations/110186322",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ضفدع",
+    "بطة",
+    "صرصور",
+    "علجوم"
+   ],
+   "file": "snd_animal_026.mp3",
+   "credit": {
+    "title": "Pelophylax ridibundus sound 334150 (iNaturalist observation 102294836)",
+    "file": "https://static.inaturalist.org/sounds/334150.mp3?1638359233",
+    "license": "CC BY 4.0",
+    "artist": "Christoph Moning",
+    "page": "https://www.inaturalist.org/observations/102294836",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "غراب",
+    "صقر",
+    "ببغاء",
+    "بطة"
+   ],
+   "file": "snd_animal_027.mp3",
+   "credit": {
+    "title": "Corvus corax sound 30861 (iNaturalist observation 20043057)",
+    "file": "https://static.inaturalist.org/sounds/30861.mp3?1549154363",
+    "license": "CC BY 4.0",
+    "artist": "Hamilton Bioacoustics Research Project",
+    "page": "https://www.inaturalist.org/observations/20043057",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "إوزة",
+    "بطة",
+    "بجعة",
+    "كركي"
+   ],
+   "file": "snd_animal_028.mp3",
+   "credit": {
+    "title": "Anser anser sound 1748123 (iNaturalist observation 335741916)",
+    "file": "https://static.inaturalist.org/sounds/1748123.wav?1769109786",
+    "license": "CC BY 4.0",
+    "artist": "Mateusz Bronikowski",
+    "page": "https://www.inaturalist.org/observations/335741916",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "عصفور دوري",
+    "طائر السنونو",
+    "حسون",
+    "كناري"
+   ],
+   "file": "snd_animal_029.mp3",
+   "credit": {
+    "title": "Passer domesticus sound 1551526 (iNaturalist observation 294598634)",
+    "file": "https://static.inaturalist.org/sounds/1551526.wav?1751467852",
+    "license": "CC BY 4.0",
+    "artist": "Sam E",
+    "page": "https://www.inaturalist.org/observations/294598634",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ثعلب",
+    "كلب",
+    "ضبع",
+    "ابن آوى"
+   ],
+   "file": "snd_animal_030.mp3",
+   "credit": {
+    "title": "Vulpes vulpes sound 133868 (iNaturalist observation 58209632)",
+    "file": "https://static.inaturalist.org/sounds/133868.wav?1598925668",
+    "license": "CC0",
+    "artist": "Claudia Schipp",
+    "page": "https://www.inaturalist.org/observations/58209632",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "طاووس",
+    "قط",
+    "نورس",
+    "ببغاء"
+   ],
+   "file": "snd_animal_031.mp3",
+   "credit": {
+    "title": "Pavo cristatus sound 1979792 (iNaturalist observation 365289781)",
+    "file": "https://static.inaturalist.org/sounds/1979792.mp3?1779763357",
+    "license": "CC0",
+    "artist": "Damien Wallace",
+    "page": "https://www.inaturalist.org/observations/365289781",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "قيوط",
+    "ذئب",
+    "ابن آوى",
+    "ثعلب"
+   ],
+   "file": "snd_animal_032.mp3",
+   "credit": {
+    "title": "Canis latrans sound 1012608 (iNaturalist observation 212919176)",
+    "file": "https://static.inaturalist.org/sounds/1012608.wav?1714666677",
+    "license": "CC BY 4.0",
+    "artist": "Mary Krieger",
+    "page": "https://www.inaturalist.org/observations/212919176",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "بومة",
+    "حمامة",
+    "وقواق",
+    "هدهد"
+   ],
+   "file": "snd_animal_033.mp3",
+   "credit": {
+    "title": "Strix aluco sound 52349 (iNaturalist observation 36537256)",
+    "file": "https://static.inaturalist.org/sounds/52349.mp3?1576005226",
+    "license": "CC BY-SA 4.0",
+    "artist": "Thibaud Aronson",
+    "page": "https://www.inaturalist.org/observations/36537256",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ضبع",
+    "ابن آوى",
+    "قرد",
+    "ذئب"
+   ],
+   "file": "snd_animal_034.mp3",
+   "credit": {
+    "title": "Crocuta crocuta sound 2229965 (iNaturalist observation 414854816)",
+    "file": "https://static.inaturalist.org/sounds/2229965.m4a?1794734268",
+    "license": "CC BY 4.0",
+    "artist": "i_c_riddell",
+    "page": "https://www.inaturalist.org/observations/414854816",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ابن آوى",
+    "ذئب",
+    "قيوط",
+    "كلب بري"
+   ],
+   "file": "snd_animal_035.mp3",
+   "credit": {
+    "title": "Canis aureus sound 565561 (iNaturalist observation 142538041)",
+    "file": "https://static.inaturalist.org/sounds/565561.mp3?1669047541",
+    "license": "CC BY 4.0",
+    "artist": "katunchik",
+    "page": "https://www.inaturalist.org/observations/142538041",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "نحل",
+    "ذباب",
+    "بعوض",
+    "دبابير"
+   ],
+   "file": "snd_animal_036.mp3",
+   "credit": {
+    "title": "Apis mellifera sound 472615 (iNaturalist observation 121898399)",
+    "file": "https://static.inaturalist.org/sounds/472615.m4a?1655313899",
+    "license": "CC BY 4.0",
+    "artist": "Claire T.",
+    "page": "https://www.inaturalist.org/observations/121898399",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "كلب",
+    "ذئب",
+    "ثعلب",
+    "ضبع"
+   ],
+   "file": "snd_animal_037.mp3",
+   "credit": {
+    "title": "Canis familiaris sound 810474 (iNaturalist observation 182596904)",
+    "file": "https://static.inaturalist.org/sounds/810474.m4a?1694445200",
+    "license": "CC BY 4.0",
+    "artist": "TonyT",
+    "page": "https://www.inaturalist.org/observations/182596904",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "أسد",
+    "نمر",
+    "فهد",
+    "دب"
+   ],
+   "file": "snd_animal_038.mp3",
+   "credit": {
+    "title": "Panthera leo sound 1740779 (iNaturalist observation 334660060)",
+    "file": "https://static.inaturalist.org/sounds/1740779.wav?1768346830",
+    "license": "CC BY 4.0",
+    "artist": "abotto",
+    "page": "https://www.inaturalist.org/observations/334660060",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ذئب",
+    "ابن آوى",
+    "قيوط",
+    "كلب هاسكي"
+   ],
+   "file": "snd_animal_039.mp3",
+   "credit": {
+    "title": "Canis lupus sound 829259 (iNaturalist observation 187221630)",
+    "file": "https://static.inaturalist.org/sounds/829259.m4a?1697100264",
+    "license": "CC0",
+    "artist": "Harrison J Elkins",
+    "page": "https://www.inaturalist.org/observations/187221630",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "كلب",
+    "ذئب",
+    "ثعلب",
+    "ضبع"
+   ],
+   "file": "snd_animal_040.mp3",
+   "credit": {
+    "title": "Canis familiaris sound 1346356 (iNaturalist observation 266621147)",
+    "file": "https://static.inaturalist.org/sounds/1346356.m4a?1742758741",
+    "license": "CC0",
+    "artist": "JIN Pin-Tsen",
+    "page": "https://www.inaturalist.org/observations/266621147",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "حوت",
+    "دلفين",
+    "فقمة",
+    "فيل"
+   ],
+   "file": "snd_animal_041.mp3",
+   "credit": {
+    "title": "Megaptera novaeangliae sound 372251 (iNaturalist observation 108757163)",
+    "file": "https://static.inaturalist.org/sounds/372251.m4a?1647468999",
+    "license": "CC BY 4.0",
+    "artist": "Dan Schofield",
+    "page": "https://www.inaturalist.org/observations/108757163",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "كركي",
+    "إوزة",
+    "بجعة",
+    "لقلق"
+   ],
+   "file": "snd_animal_042.mp3",
+   "credit": {
+    "title": "Grus grus sound 1839463 (iNaturalist observation 347245636)",
+    "file": "https://static.inaturalist.org/sounds/1839463.mp3?1775299286",
+    "license": "CC BY 4.0",
+    "artist": "Andrejus Gaidamavičius",
+    "page": "https://www.inaturalist.org/observations/347245636",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ضفدع",
+    "بطة",
+    "صرصور",
+    "علجوم"
+   ],
+   "file": "snd_animal_043.mp3",
+   "credit": {
+    "title": "Pelophylax ridibundus sound 2059882 (iNaturalist observation 378825770)",
+    "file": "https://static.inaturalist.org/sounds/2059882.wav?1783360622",
+    "license": "CC BY 4.0",
+    "artist": "Julien Fougeroux",
+    "page": "https://www.inaturalist.org/observations/378825770",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "عندليب",
+    "كناري",
+    "شحرور",
+    "حسون"
+   ],
+   "file": "snd_animal_044.mp3",
+   "credit": {
+    "title": "Luscinia megarhynchos sound 1501018 (iNaturalist observation 286251395)",
+    "file": "https://static.inaturalist.org/sounds/1501018.wav?1748866900",
+    "license": "CC BY 4.0",
+    "artist": "Gianni Del Bufalo bygdb",
+    "page": "https://www.inaturalist.org/observations/286251395",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "غيبون",
+    "شمبانزي",
+    "طاووس",
+    "ذئب"
+   ],
+   "file": "snd_animal_045.mp3",
+   "credit": {
+    "title": "Hylobates agilis sound 49065 (iNaturalist observation 34771158)",
+    "file": "https://static.inaturalist.org/sounds/49065.wav?1571809247",
+    "license": "CC BY 4.0",
+    "artist": "T R Shankar Raman",
+    "page": "https://www.inaturalist.org/observations/34771158",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "بومة",
+    "حمامة",
+    "وقواق",
+    "هدهد"
+   ],
+   "file": "snd_animal_046.mp3",
+   "credit": {
+    "title": "Strix aluco sound 486286 (iNaturalist observation 124041613)",
+    "file": "https://static.inaturalist.org/sounds/486286.wav?1656546707",
+    "license": "CC0",
+    "artist": "Vera Korogodina",
+    "page": "https://www.inaturalist.org/observations/124041613",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "حمامة",
+    "بومة",
+    "وقواق",
+    "هدهد"
+   ],
+   "file": "snd_animal_047.mp3",
+   "credit": {
+    "title": "Columba palumbus sound 2112941 (iNaturalist observation 389970494)",
+    "file": "https://static.inaturalist.org/sounds/2112941.wav?1786365941",
+    "license": "CC BY-SA 4.0",
+    "artist": "suntooth",
+    "page": "https://www.inaturalist.org/observations/389970494",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "أفعى مجلجلة",
+    "زيز",
+    "صرصور الليل",
+    "سحلية"
+   ],
+   "file": "snd_animal_048.mp3",
+   "credit": {
+    "title": "Crotalus ornatus sound 1145984 (iNaturalist observation 232264339)",
+    "file": "https://static.inaturalist.org/sounds/1145984.m4a?1722176353",
+    "license": "CC BY 4.0",
+    "artist": "Bob Nieman",
+    "page": "https://www.inaturalist.org/observations/232264339",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ثعلب",
+    "كلب",
+    "ضبع",
+    "ابن آوى"
+   ],
+   "file": "snd_animal_049.mp3",
+   "credit": {
+    "title": "Vulpes vulpes sound 1793764 (iNaturalist observation 341566866)",
+    "file": "https://static.inaturalist.org/sounds/1793764.mp3?1772820460",
+    "license": "CC BY 4.0",
+    "artist": "Andrejus Gaidamavičius",
+    "page": "https://www.inaturalist.org/observations/341566866",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "صرصور الليل",
+    "زيز",
+    "جندب الحقل",
+    "ضفدع"
+   ],
+   "file": "snd_animal_050.mp3",
+   "credit": {
+    "title": "Gryllus campestris sound 1963172 (iNaturalist observation 363115396)",
+    "file": "https://static.inaturalist.org/sounds/1963172.wav?1779212806",
+    "license": "CC BY 4.0",
+    "artist": "Brenda Black",
+    "page": "https://www.inaturalist.org/observations/363115396",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "بقرة",
+    "جاموس",
+    "جمل",
+    "أيل"
+   ],
+   "file": "snd_animal_051.mp3",
+   "credit": {
+    "title": "Bos taurus sound 1014035 (iNaturalist observation 213116477)",
+    "file": "https://static.inaturalist.org/sounds/1014035.mp3?1714734862",
+    "license": "CC0",
+    "artist": "Lottery Discountz",
+    "page": "https://www.inaturalist.org/observations/213116477",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "شمبانزي",
+    "غوريلا",
+    "غيبون",
+    "ضبع"
+   ],
+   "file": "snd_animal_052.mp3",
+   "credit": {
+    "title": "Pan troglodytes sound 1242644 (iNaturalist observation 250108651)",
+    "file": "https://static.inaturalist.org/sounds/1242644.m4a?1730533652",
+    "license": "CC BY 4.0",
+    "artist": "Elliot Greiner",
+    "page": "https://www.inaturalist.org/observations/250108651",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "غراب",
+    "عقعق",
+    "ببغاء",
+    "نورس"
+   ],
+   "file": "snd_animal_053.mp3",
+   "credit": {
+    "title": "Corvus corone sound 514941 (iNaturalist observation 129551947)",
+    "file": "https://static.inaturalist.org/sounds/514941.m4a?1659713448",
+    "license": "CC BY 4.0",
+    "artist": "Claire T.",
+    "page": "https://www.inaturalist.org/observations/129551947",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ضبع",
+    "ابن آوى",
+    "قرد",
+    "ذئب"
+   ],
+   "file": "snd_animal_054.mp3",
+   "credit": {
+    "title": "Crocuta crocuta sound 1557042 (iNaturalist observation 295627373)",
+    "file": "https://static.inaturalist.org/sounds/1557042.m4a?1751789799",
+    "license": "CC BY 4.0",
+    "artist": "i_c_riddell",
+    "page": "https://www.inaturalist.org/observations/295627373",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ماعز",
+    "خروف",
+    "غزال",
+    "عجل"
+   ],
+   "file": "snd_animal_055.mp3",
+   "credit": {
+    "title": "Capra hircus sound 700267 (iNaturalist observation 162042912)",
+    "file": "https://static.inaturalist.org/sounds/700267.m4a?1684274226",
+    "license": "CC BY 4.0",
+    "artist": "Sandy Wolkenberg",
+    "page": "https://www.inaturalist.org/observations/162042912",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "قيوط",
+    "ذئب",
+    "ابن آوى",
+    "ثعلب"
+   ],
+   "file": "snd_animal_056.mp3",
+   "credit": {
+    "title": "Canis latrans sound 569374 (iNaturalist observation 143527137)",
+    "file": "https://static.inaturalist.org/sounds/569374.wav?1670024140",
+    "license": "CC BY 4.0",
+    "artist": "Dakota Parish",
+    "page": "https://www.inaturalist.org/observations/143527137",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "زيز",
+    "صرصور الليل",
+    "جندب",
+    "أفعى مجلجلة"
+   ],
+   "file": "snd_animal_057.mp3",
+   "credit": {
+    "title": "Cicada orni sound 1092845 (iNaturalist observation 222602143)",
+    "file": "https://static.inaturalist.org/sounds/1092845.m4a?1718353964",
+    "license": "CC BY-SA 4.0",
+    "artist": "RAUL DAL SANTO",
+    "page": "https://www.inaturalist.org/observations/222602143",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "قرد عوّاء",
+    "قرد شمبانزي",
+    "دب بني",
+    "أسد"
+   ],
+   "file": "snd_animal_058.mp3",
+   "credit": {
+    "title": "Alouatta palliata sound 1682300 (iNaturalist observation 324063522)",
+    "file": "https://static.inaturalist.org/sounds/1682300.m4a?1761865829",
+    "license": "CC0",
+    "artist": "Emily",
+    "page": "https://www.inaturalist.org/observations/324063522",
+    "needs_attribution": false
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "ابن آوى",
+    "ذئب",
+    "قيوط",
+    "كلب بري"
+   ],
+   "file": "snd_animal_059.mp3",
+   "credit": {
+    "title": "Canis aureus moreoticus sound 829357 (iNaturalist observation 187245693)",
+    "file": "https://static.inaturalist.org/sounds/829357.mp3?1697120312",
+    "license": "CC BY 4.0",
+    "artist": "Matthias Bethke",
+    "page": "https://www.inaturalist.org/observations/187245693",
+    "needs_attribution": true
+   }
+  },
+  {
+   "q": "لمن هذا الصوت؟",
+   "o": [
+    "عندليب",
+    "كناري",
+    "شحرور",
+    "حسون"
+   ],
+   "file": "snd_animal_060.mp3",
+   "credit": {
+    "title": "Luscinia megarhynchos sound 1378870 (iNaturalist observation 270979145)",
+    "file": "https://static.inaturalist.org/sounds/1378870.wav?1744883586",
+    "license": "CC BY 4.0",
+    "artist": "Gianni Del Bufalo bygdb",
+    "page": "https://www.inaturalist.org/observations/270979145",
+    "needs_attribution": true
+   }
+  }
+ ]
+}
