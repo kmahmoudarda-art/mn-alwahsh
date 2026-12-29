@@ -1,0 +1,9 @@
+html,body{margin:0;background:#120d0b}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#17130f;direction:rtl}
+.sc,.cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 46%}.w{position:absolute;left:0;top:0;width:0;height:0}
+.w img{max-width:none;display:block}.tvs{position:absolute;left:-440px;top:-242px;width:880px;height:500px;overflow:hidden;background:#0b0808}.tvs img{width:100%;height:100%;object-fit:cover;display:block}
+.phs{position:absolute;left:-190px;top:-410px;width:382px;height:822px;overflow:hidden;background:#000}.phs img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.mast{position:absolute;left:0;top:150px;width:1080px;text-align:center;color:#17130f}.mast b{display:block;font:400 168px/170px Rakkas}.mast span{display:block;font:700 40px/64px Amiri;border-top:7px solid;border-bottom:3px solid;margin:26px 70px 0;background:#efe5cdcc}
+#cap{position:absolute;left:50%;top:1640px;translate:-50% 0;transform-origin:50% 50%;rotate:-.6deg;z-index:999;white-space:nowrap;font:900 60px/1.2 Cairo;color:#fff;background:#17130f;padding:14px 38px 20px;clip-path:polygon(0 8%,22% 0,48% 6%,76% 0,100% 7%,99% 52%,100% 94%,70% 100%,41% 95%,18% 100%,1% 93%,1% 48%)}
+#cap span{display:inline-block;padding:0 3px}#cap .on{color:#ffc53d}#cap.mon{background:#b3121d}
+#cap.lite{background:#f6efdf;color:#17130f}#cap.lite .on{color:#c4121f}

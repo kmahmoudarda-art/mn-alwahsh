@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>كيف تلعب من الوحش</title>
+<meta name="claude:search" content="Interactive Arabic paper cut-out explainer video for the trivia party game Min Al Wahsh. It shows how to mirror the phone to the TV and play team against team. The viewer picks a team, chooses points, answers a question and opens a gift, and a wrong answer jumps to the steal scene. Collage look with newspaper, scissors and a red paper monster.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="base.css">
+<style>
+@font-face{font-family:Rakkas;src:url(fonts/Rakkas.woff2)}@font-face{font-family:Lalezar;src:url(fonts/Lalezar.woff2)}@font-face{font-family:Amiri;src:url(fonts/Amiriwght700.woff2)}@font-face{font-family:Cairo;font-weight:900;src:url(fonts/Cairowght900.woff2)}
+body{color-scheme:dark;height:100dvh;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr);overflow:hidden;background:linear-gradient(#120d0bd6,#120d0bd6),#120d0b url(news.webp) center/560px;font:400 18px/1.4 Lalezar,Cairo,sans-serif;color:#f6efdf}
+#fit{position:relative;overflow:hidden}#stage{position:absolute;left:50%;top:50%;transform-origin:0 0}
+#ui{position:absolute;inset:0;z-index:1200}
+button,a{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-decoration:none}
+:focus-visible{outline:4px solid #ffc53d;outline-offset:3px}
+.hot{position:absolute;translate:-50% -50%;border-radius:40px;animation:p 1s ease-in-out infinite alternate;border:9px dashed #fff!important;filter:drop-shadow(0 0 14px #0009)}
+@keyframes p{to{scale:1.05}}
+.ask{position:absolute;left:50%;translate:-50% -50%;white-space:nowrap;background:#ffc53d;color:#17130f;font-size:74px;line-height:1.2;padding:12px 44px;rotate:-2deg;clip-path:polygon(0 6%,30% 0,70% 5%,100% 0,99% 95%,66% 100%,30% 95%,1% 100%)}
+#score{position:absolute;top:44px;left:50px;right:50px;display:flex;justify-content:space-between;font-size:46px;line-height:1.2}
+#score span{padding:8px 26px;background:#7d0a14;clip-path:polygon(0 5%,100% 0,98% 100%,2% 94%)}#score span+span{background:#0f2f69}#score .me{outline:0;box-shadow:inset 0 -9px #ffc53d}
+#big{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:34px;background:#17130fb8;text-align:center}
+#big img{width:760px}#big h1{font:400 118px/1.1 Rakkas;margin:0}#big p{font-size:56px;margin:0;max-width:900px}
+.go{background:#c4121f;color:#fff;font-size:88px!important;line-height:1.2!important;padding:20px 80px!important;clip-path:polygon(0 6%,34% 0,72% 5%,100% 1%,98% 96%,60% 100%,28% 95%,1% 100%)}.go.y{background:#eda91c;color:#17130f;font-size:66px!important}
+nav{min-width:0;display:flex;gap:8px;align-items:center;padding:8px 12px calc(10px + env(safe-area-inset-bottom));background:#0b0807;max-width:100vw}
+#play{flex:none;width:48px;height:48px;background:#c4121f;display:grid;place-items:center;clip-path:polygon(0 5%,96% 0,100% 95%,5% 100%)}#play svg{width:22px;fill:#fff}
+#ch{display:flex;gap:6px;overflow-x:auto;flex:1;min-width:0;scrollbar-width:none}#ch button{flex:none;min-height:44px;padding:4px 14px;background:#2a211c;font-size:16px;border-bottom:4px solid #2a211c}#ch .on{background:#f6efdf;color:#17130f;border-color:#c4121f}
+@media(prefers-reduced-motion:reduce){.hot{animation:none}}
+[hidden]{display:none!important}
+</style></head><body>
+<div id="fit"><div id="stage"><div id="cap"></div>
+<div id="ui"><div id="score" hidden><span id="s0"></span><span id="s1"></span></div><div id="hots"></div>
+<div id="big"><img src="logo.webp" alt="من الوحش"><h1>كيف تلعبوا؟</h1><p>فيديو تفاعلي: اختاروا فريقكم وجاوبوا</p><button class="go" id="start" disabled>لحظة… 0%</button></div></div></div></div>
+<nav aria-label="التحكم بالفيديو"><button id="play" aria-label="تشغيل أو إيقاف"><svg viewBox="0 0 24 24"><path id="pi" d="M6 3l15 9-15 9z"/></svg></button><div id="ch"></div></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="data.js"></script>
+<script>
+// all paper cut-outs come packed in sprites.json (name: base64 webp); scene.js builds the film once they are here
+const SP={},A=n=>SP[n];
+(async()=>{const r=await fetch('sprites.json'),len=8.6e6;let got=0;const parts=[],rd=r.body.getReader();for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;document.getElementById('start').textContent=`لحظة… ${Math.min(90,Math.round(got/len*90))}%`}
+const j=JSON.parse(await new Blob(parts).text());for(const n in j)SP[n]=URL.createObjectURL(new Blob([Uint8Array.from(atob(j[n]),c=>c.charCodeAt(0))],{type:'image/webp'}));
+const s=document.createElement('script');s.src='scene.js';s.onload=boot;document.body.append(s)})().catch(()=>document.getElementById('start').textContent='ما زبط التحميل، حدّثوا الصفحة');
+function boot(){
+const $=i=>document.getElementById(i),au=new Audio();let ready=0,cur=0,wait=null,done={},me=-1,pts=400,sc=[0,0],last=0,ended=0;
+const fit=()=>{const r=$('fit').getBoundingClientRect(),k=Math.min(r.width/1080,r.height/1920);$('stage').style.transform=`scale(${k}) translate(-50%,-50%)`};new ResizeObserver(fit).observe($('fit'));fit();
+const NAMES=['البداية','التلفزيون','الفريقين','اللوحة','السؤال','السرقة','المساعدة','الفخ والهدايا','الفوز','التحميل'];
+$('ch').innerHTML=NAMES.map((n,i)=>`<button data-i="${i}">${n}</button>`).join('');
+// small feedback sounds while the film is paused
+let ac;const beep=(f,d=.12,v=.15,type='triangle',at=0)=>{try{ac??=new AudioContext();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)}catch{}};
+const show=()=>{$('score').hidden=me<0;['الصقور','النسور'].forEach((n,i)=>{$('s'+i).textContent=n+'  '+sc[i];$('s'+i).className=i==me?'me':''})};
+const icon=()=>$('pi').setAttribute('d',au.paused?'M6 3l15 9-15 9z':'M5 3h5v18H5zM14 3h5v18h-5z');
+const play=()=>{au.play().catch(()=>{});icon()},stop=()=>{au.pause();icon()};
+const go=t=>{au.currentTime=t;last=t;seek(t)};
+const clear=()=>{wait=null;clearInterval(timer);$('hots').innerHTML=''};let timer;
+const hot=(x,y,w,h,l,f)=>{const b=document.createElement('button');b.className='hot';b.setAttribute('aria-label',l);b.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;b.onclick=e=>{e.stopPropagation();clear();f()};$('hots').append(b)};
+const ask=(t,y)=>{const d=document.createElement('div');d.className='ask';d.textContent=t;d.style.top=y+'px';$('hots').append(d);return d};
+const swap=()=>{P4._i.src=A('t_p'+pts/100);COIN._i.src=A('c'+pts)};
+// recolour a scene so that the film follows the team the viewer picked
+const paint=(i,on)=>document.querySelectorAll('.sc')[i].querySelectorAll('img').forEach(e=>{const n=e.dataset.n;if(!n)return;const m=n.replace(/^(p|arm|t_team)([01])/,(_,a,b)=>a+(1-b)).replace(/^grab$/,'grab0').replace(/^sad$/,'sad1');if(m!=n)e.src=A(on?m:n)});
+const lead=()=>paint(8,sc[1]>sc[0]);
+const cue={
+ team(){ask('اكبسوا على فريقكم!',1560);[0,1].forEach(i=>hot(i?275:805,960,500,1080,i?'فريق النسور':'فريق الصقور',()=>{me=i;paint(4,i);paint(5,i);lead();show();beep(660);beep(990,.2,.15,'triangle',.1);play()}))},
+ pick(){ask('كم نقطة؟',1590);[[870,200],[540,400],[210,600]].forEach(([x,p])=>hot(x,1385,300,300,p+' نقطة',()=>{pts=p;swap();beep(880);go(LN.q1.s-.42);play()}))},
+ quiz(){let n=30;const d=ask('جاوبوا! 30',1590);const lose=()=>{clear();beep(140,.5,.2,'square');if(me<0)me=0;sc[1-me]+=pts;lead();done.lost=1;go(LN.steal1.s-.42);play();setTimeout(show,6200)};
+  timer=setInterval(()=>{n--;d.textContent='جاوبوا! '+n;beep(n<6?1500:1100,.04,.08);if(n<1)lose()},1000);
+  [[280,1035,'المريخ'],[800,1035,'المشتري'],[800,1325,'زحل'],[280,1325,'الزهرة']].forEach(([x,y,l],i)=>hot(x,y,340,280,l,()=>{if(i)return lose();if(me<0)me=0;sc[me]+=pts;lead();beep(784);beep(1047,.3,.15,'triangle',.12);play();setTimeout(show,3000)}))},
+ gift(){ask('افتحوا الهدية!',1590);hot(800,730,380,440,'افتحوا الهدية',()=>{if(me<0)me=0;sc[me]+=200;lead();beep(988);beep(1319,.3,.15,'triangle',.08);show();play()})}};
+const finish=()=>{ended=1;stop();const a=sc[Math.max(0,me)],b=sc[1-Math.max(0,me)];$('big').hidden=false;$('big').style.background='#17130fe8';$('big').innerHTML=`<h1>${me<0||a==b?'مين الوحش عندكم؟':a>b?'إنتو الوحش!':'سرقوكم! بدها إعادة'}</h1><p>${me<0?'اجمعوا الحبايب والعبوا الليلة':'نقاطكم '+a+'، والفريق الثاني '+b}</p><a class="go" href="https://mnalwahsh.com" target="_blank" rel="noopener">العبوا اللعبة</a><button class="go y" id="again">من الأول</button>`;$('again').onclick=e=>{e.stopPropagation();reset();go(0);play()}};
+const reset=()=>{clear();done={};me=-1;pts=400;sc=[0,0];swap();[4,5,8].forEach(i=>paint(i,0));show();$('big').hidden=true;ended=0};
+function frame(){requestAnimationFrame(frame);if(!ready)return;const t=au.currentTime;if(!au.paused){for(const [h,id] of HOT)if(!done[id]&&last<h&&t>=h&&t-h<1){done[id]=1;wait=id;stop();au.currentTime=h;last=h;seek(h);cue[id]();return}last=t;seek(t);if(t>DUR-.12&&!ended)finish()}
+ const i=scenes.findLastIndex(s=>last>=s[0]-.01);if(i!=cur){cur=i;[...$('ch').children].forEach((b,k)=>b.classList.toggle('on',k==i));$('ch').children[i]?.scrollIntoView({block:'nearest',inline:'center'})}}
+$('ch').onclick=e=>{const b=e.target.closest('button');if(!b||!ready)return;const i=+b.dataset.i;clear();$('big').hidden=true;ended=0;const t=i?scenes[i][0]+.02:0;for(const [h,id] of HOT)if(h>t)delete done[id];go(t);play()};
+const toggle=()=>{if(!ready||wait||ended)return;$('big').hidden=true;au.paused?play():stop()};$('play').onclick=toggle;$('ui').onclick=e=>{if(!e.target.closest('#big'))toggle()};
+$('start').onclick=e=>{e.stopPropagation();$('big').hidden=true;play()};
+addEventListener('keydown',e=>{if(e.code=='Space'&&e.target.tagName!='BUTTON'){e.preventDefault();toggle()}});
+window.__film={au,go,HOT,get wait(){return wait},get sc(){return sc}};
+(async()=>{const im=[...document.images];let n=0;const tick=()=>{n++;$('start').textContent=`لحظة… ${90+Math.round(n/(im.length+1)*10)}%`};
+ await Promise.all([...im.map(i=>i.decode().catch(()=>0).then(tick)),fetch('mix.mp3').then(r=>r.blob()).then(b=>{au.src=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));tick()}),...['400 20px Rakkas','400 20px Lalezar','700 20px Amiri','900 20px Cairo'].map(f=>document.fonts.load(f,'من'))]);
+ ['grab0','sad1'].forEach(n=>new Image().src=A(n));[200,600].forEach(p=>{new Image().src=A('t_p'+p/100);new Image().src=A('c'+p)});seek(.3);ready=1;$('start').disabled=false;$('start').textContent='يلا نبدأ';frame()})();
+}</script></body></html>
