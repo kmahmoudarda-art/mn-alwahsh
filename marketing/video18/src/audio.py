@@ -51,38 +51,31 @@ def put(b,x,t,g=1,p=0):
     x=x[:max(0,N-i)];b[i:i+len(x),0]+=x*g*(1-max(0,p));b[i:i+len(x),1]+=x*g*(1+min(0,p))
 F=np.zeros((N,2))
 for t,n,v in J['fx']:put(F,sfx(n),t,v*rng.uniform(.88,1.05),rng.uniform(-.25,.25))
-# --- music: maqsum groove, D hijaz, 108 bpm
-M=np.zeros((N,2));B=60/108;e=B/2;t=t_(.35)
-dum=nz(sweep(150,72,.35,.4)*np.exp(-t*11)+.2*lp(n_(.35),900)*np.exp(-t*60));tk=t_(.12);tek=nz(bp(n_(.12),1800,6500)*np.exp(-tk*48)+.5*np.sin(2*np.pi*620*tk)*np.exp(-tk*50));sh=nz(hp(n_(.06),6000)*np.exp(-t_(.06)*70))
-f=lambda s:146.83*2**(s/12);notes={}
-def pl(s,d,b,dec):
-    k=(s,d,b)
-    if k not in notes:notes[k]=nz(ks(f(s),d,b,dec))
-    return notes[k]
-# degrees of D hijaz: D Eb F# G A Bb C
-mel=[[(0,12),(2,13),(3,16),(4,17),(6,16)],[(0,13),(1,16),(2,13),(4,12),(6,10)],[(0,12),(2,16),(3,17),(4,19),(6,20)],[(0,19),(1,17),(2,16),(4,13),(6,12)]]
-bas=[[(0,0),(3,0),(4,7),(6,4)],[(0,1),(3,1),(4,8),(6,1)],[(0,0),(3,4),(4,5),(6,7)],[(0,-2),(3,1),(4,0),(6,0)]]
-S=J['scenes'];quiz=(TL['lines']['q1']['s']+2.2,TL['lines']['q2']['s']);bar=0;T0=TL['lines']['monster1']['e']+.35
-T=T0
-while T<J['dur']-1.9:
-    q=quiz[0]-.5<T<quiz[1]-.3;hold=q
-    for i,k in enumerate('D T.TD.T.'.replace(' ','')):
-        x=T+i*e
-        if hold and i%4:continue
-        if k=='D':put(M,dum,x,.55)
-        elif k=='T':put(M,tek,x,.26,.25)
-        if not hold:put(M,sh,x+e/2,.06+.03*(i%2),-.4)
-    if bar%4==3 and not hold:
-        for j in range(4):put(M,tek,T+(6+j*.5)*e,.16+.05*j,.3)
-    for i,s in bas[bar%4]:put(M,pl(s-12,.7,.15,.992),T+i*e,.42)
-    if not hold and (bar//4)%3!=1:
-        for i,s in mel[bar%4]:put(M,pl(s,.8,.8,.997),T+i*e,.17,-.2);
-    bar+=1;T+=8*e
-put(M,dum,T,.7);[put(M,pl(s,2.4,.6,.9985),T+i*.02,.2) for i,s in enumerate([0,7,12,16,19])]
-# low drone + heartbeat under the opening
-tt=t_(T0);dr=(np.sin(2*np.pi*55*tt)+.6*np.sin(2*np.pi*58.3*tt))*np.clip(tt/1,0,1)*np.clip((T0-tt)/.5,0,1);put(M,dr,0,.1)
+# --- music: a calm, low bed. Soft electric piano chords, round bass, a light brushed pulse. No lead, no loud percussion.
+M=np.zeros((N,2));B=60/92;BAR=4*B;hz=lambda m:440*2**((m-69)/12)
+def ep(m,d):
+    t=t_(d);f=hz(m);x=np.sin(2*np.pi*f*t+.55*np.exp(-t*3)*np.sin(2*np.pi*f*t))+.12*np.sin(4*np.pi*f*t)*np.exp(-t*4)
+    return x*np.clip(t/.02,0,1)*np.exp(-t*1.1)*np.clip((d-t)/.25,0,1)
+def pad(m,d):
+    t=t_(d);f=hz(m);x=sum(np.sin(2*np.pi*f*k*t+p) for k,p in((.998,0),(1.002,1.3),(1,2.1)))/3
+    return x*np.clip(t/.7,0,1)*np.clip((d-t)/.7,0,1)
+def bass(m,d):
+    t=t_(d);return np.sin(2*np.pi*hz(m)*t)*np.clip(t/.015,0,1)*np.exp(-t*1.6)*np.clip((d-t)/.08,0,1)
+t=t_(.22);kick=nz(sweep(95,48,.22,.5)*np.exp(-t*16));t=t_(.16);brush=nz(bp(n_(.16),1500,4200)*np.clip(t/.012,0,1)*np.exp(-t*30))
+CH=[(38,[57,60,64,65]),(34,[57,58,62,65]),(41,[57,60,64,67]),(36,[55,58,62,64])]   # Dm9 Bbmaj7 Fmaj9 C9
+T,bar,E=0,0,J['dur']
+while T<E-2.6:
+    r,ch=CH[bar%4]
+    for k,m in enumerate(ch):
+        put(M,ep(m,BAR*.95),T+k*.018,.12,(k-1.5)*.25);put(M,ep(m,BAR*.45),T+2.5*B+k*.012,.06,(1.5-k)*.25);put(M,pad(m,BAR+.7),T-.05,.05,(k-1.5)*.4)
+    if T>TL['lines']['monster1']['e']:
+        for b,g in((0,.30),(1.5,.16),(2.5,.22)):put(M,bass(r,B*1.3),T+b*B,g)
+        put(M,kick,T,.2);put(M,kick,T+2*B,.14);put(M,brush,T+B,.05,.2);put(M,brush,T+3*B,.05,-.2)
+    T+=BAR;bar+=1
+for k,m in enumerate([50,57,60,65,69]):put(M,ep(m,2.6),T+k*.04,.13)
+M=np.stack([lp(M[:,0],2600),lp(M[:,1],2600)],1)
 V=np.zeros((N,2))
 for k,l in TL['lines'].items():
     x,_=sf.read(f'vo/{k}.wav');r=np.sqrt(np.mean(x[np.abs(x)>.01]**2));put(V,x*(.135/r),l['s'],1.0)
-env=np.abs(V[:,0]);w=int(.12*SR);env=np.convolve(np.pad(env,(w,w)),np.ones(w)/w,'same')[w:-w] if False else lp(env,4);duck=1-.62*np.clip(env/.05,0,1)
-X=V+F*.42*(1-.3*np.clip(env/.05,0,1))[:,None]+M*.5*duck[:,None];X=np.tanh(X*1.15);sf.write('mix_raw.wav',X,SR)
+env=np.abs(V[:,0]);w=int(.12*SR);env=np.convolve(np.pad(env,(w,w)),np.ones(w)/w,'same')[w:-w] if False else lp(env,4);duck=1-.45*np.clip(env/.05,0,1)
+X=V+F*.3*(1-.3*np.clip(env/.05,0,1))[:,None]+M*.42*duck[:,None];X=np.tanh(X*1.15);sf.write('mix_raw.wav',X,SR)

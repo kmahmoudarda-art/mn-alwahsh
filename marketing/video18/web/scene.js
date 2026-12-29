@@ -70,7 +70,7 @@ const HOT=[];// interactive stops: [time,id]
  const h=S('t_2',930,262,.6,6,{z:9}),hh=S('t_3cat',470,262,.86,-3,{z:9});slap(h,LN.team1.s+.1);
  const n0=S('t_team0',806,1215,.78,3,{z:12}),n1=S('t_team1',274,1215,.78,-3,{z:12});slap(n0,at('team2',1));slap(n1,at('team2',2),{r:-14});
  slap(hh,at('team2',3));[0,1,2,3,4,5].forEach(i=>{const x=i<3?970-i*164:434-(i-3)*164;const c=S('k'+i,x,1400,.52,[-5,3,6][i%3],{z:14});fly(c,at('team2',6)-.2+(i%3)*.17+(i>2?.08:0),i<3?500:-500,500,{fx:i<3?'card':0,r:60})});
- P.forEach((p,i)=>p.cheer(end('team2')+.1+i*.03,2));HOT.push([end('team2')+.75,'team'])}
+ P.forEach((p,i)=>p.cheer(end('team2')+.1+i*.03,2));HOT.push([end('team2')+.4,'team'])}
 // 4 ── board
 {const t0=LN.board1.s-.1,t1=at('q1')-.45,S=scene('bg_gold',t0,t1,'l');
  const n=S('t_3',930,262,.62,6,{z:9}),a=S('t_36',470,262,.9,-3,{z:9});slap(n,LN.board1.s+.05);slap(a,at('board1',3),{sh:12});
@@ -83,10 +83,10 @@ const HOT=[];// interactive stops: [time,id]
  const ck=S.box(200,330,.62,6);sp(ck,'clock',0,0,1);const h=sp(ck,'chand',0,0,1,0,{oy:.87});ck._s=.62;pop(ck,LN.q1.s);tl.to(h,{rotation:360*.8,duration:at('q2')-LN.q1.s,ease:'none'},LN.q1.s+.2);
  const s=S('t_30',680,320,1.02,-3);slap(s,at('q1',1));const a=S('t_q1',560,585,1,2),b=S('t_q2',500,770,1.02,-3,{z:7});slap(a,at('q1',4));slap(b,at('q1',7),{sh:10});
  const an=[['jup','a0',800,1025,.86],['mars','a1',280,1025,.98],['saturn','a2',800,1310,.92],['venus','a3',280,1310,.98]].map(([p,l,x,y,k],i)=>{const g=S.box(x,y,1,10);sp(g,p,0,-22,k);sp(g,l,0,92,.92,[2,-3,3,-2][i]);pop(g,at('q1',6)+i*.11,{fx:'pop'});return g});
- for(let i=0;i<4;i++)fx(end('q1')+.1+i*.46,'tick',.9);wob(ck,end('q1')+.9,5,8,.07);
+ for(let i=0;i<3;i++)fx(end('q1')+.1+i*.45,'tick',.9);wob(ck,end('q1')+.6,5,8,.07);
  const T=at('q2')+.05;tap(S,280,1000,T-.05);tl.to(an[1],{scale:1.28,y:1060,x:320,duration:.3,ease:'back.out(2)'},T+.05);[0,2,3].forEach((i,k)=>off(an[i],T+.2+k*.07,i==3?-300:500,900,{fx:k?0:1}));
  const tk=S('tick',480,900,1.0,8,{z:20});slap(tk,at('q2',1),{fx:'ding'});confetti(S,at('q2',2),26,540,1200);const p4=window.P4=S('t_p4',730,1130,.92,-8,{z:22});slap(p4,at('q2',3),{k:2.6,sh:14,fx:'coin'});
- ['00','01','02'].forEach((k,i)=>{const p=man(S,k,300+i*240,1470,.66,15);fly(p,at('q2',2)+.1+i*.08,0,700,{r:0,fx:0});p.cheer(at('q2',3)+i*.06,3)});fx(at('q2',3),'cheer',.7);HOT.push([end('q1')+1.25,'quiz'])}
+ ['00','01','02'].forEach((k,i)=>{const p=man(S,k,300+i*240,1470,.66,15);fly(p,at('q2',2)+.1+i*.08,0,700,{r:0,fx:0});p.cheer(at('q2',3)+i*.06,3)});fx(at('q2',3),'cheer',.7);HOT.push([end('q1')+.95,'quiz'])}
 // 6 ── steal
 {const t0=LN.steal1.s-.1,t1=at('help1')-.4,S=scene('bg_teal',t0,t1,'r');
  const w=S('t_wrong',650,300,1.02,4),x=S('cross',230,310,.95,-8);slap(w,at('steal1',1),{fx:'buzz',sh:14});slap(x,at('steal1',1)+.12);

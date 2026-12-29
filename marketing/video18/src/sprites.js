@@ -93,7 +93,7 @@ S.bg_news=sheet('#efe5cd',{news:3,no:.55});S.bg_gold=sheet('#e7a51d',{news:3,no:
 S.half0=[640,2080,()=>L(scrapD(30,30,580,2020,13),'#b3121d',{f:'c3',news:3,no:.24})];S.half1=[640,2080,()=>L(scrapD(30,30,580,2020,13),'#1c4fa3',{f:'c3',news:3,no:.24})];
 // ---- text scraps ----  [text, font, size, colour, paper, newsprint?]
 const W={t_ajel:['عاجل!','Rakkas',190,'#fff',C.red],t_sahra:['سهرتكم الليلة','Lalezar',120,C.ink,C.paper],
-t_1:['١','Rakkas',190,'#fff',C.red],t_shab:['شبّكوا الموبايل','Lalezar',132,C.ink,C.paper],t_ontv:['على التلفزيون','Rakkas',160,'#fff',C.red],t_wifi:['نفس الواي فاي','Lalezar',88,'#fff',C.blue],t_btn:['عرض على التلفاز','Lalezar',88,C.ink,C.gold],
+t_1:['١','Rakkas',190,'#fff',C.red],t_shab:['اشبكوا الجوال','Lalezar',132,C.ink,C.paper],t_ontv:['على التلفزيون','Rakkas',160,'#fff',C.red],t_wifi:['نفس الواي فاي','Lalezar',88,'#fff',C.blue],t_btn:['عرض على التلفاز','Lalezar',88,C.ink,C.gold],
 t_team0:['فريق الصقور','Lalezar',104,'#fff',C.dred],t_team1:['فريق النسور','Lalezar',104,'#fff',C.dblue],t_2:['٢','Rakkas',190,'#fff',C.ink],t_3cat:['٣ فئات لكل فريق','Lalezar',120,C.ink,C.paper],
 t_3:['٣','Rakkas',190,'#fff',C.red],t_36:['٣٦ سؤال','Rakkas',150,'#fff',C.ink],t_pick:['اختاروا سؤال','Lalezar',124,C.ink,C.paper],
 t_30:['٣٠ ثانية','Rakkas',140,'#fff',C.red],t_q1:['ما هو الكوكب','Lalezar',118,C.ink,C.paper],t_q2:['الأحمر؟','Rakkas',170,'#fff',C.red],a0:['المشتري','Lalezar',76,C.ink,C.paper],a1:['المريخ','Lalezar',76,C.ink,C.paper],a2:['زحل','Lalezar',76,C.ink,C.paper],a3:['الزهرة','Lalezar',76,C.ink,C.paper],

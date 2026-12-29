@@ -1,7 +1,7 @@
 import json,re,subprocess
 w=json.load(open('vo/w.json'))
 # id, gap before the line starts (s)
-G=[('hook',.35),('monster1',.35),('tv1',.75),('tv2',.25),('tv3',.35),('team1',.7),('team2',.3),('board1',1.2),('board2',.25),('q1',1.0),('q2',2.0),('steal1',1.3),('steal2',.25),('help1',1.1),('help2',.25),('trap1',1.2),('trap2',.35),('win1',1.3),('end1',1.9),('monster2',.35)]
+G=[('hook',0.3),('monster1',0.27),('tv1',0.58),('tv2',0.2),('tv3',0.27),('team1',0.55),('team2',0.23),('board1',0.94),('board2',0.2),('q1',0.78),('q2',1.6),('steal1',1.01),('steal2',0.2),('help1',0.86),('help2',0.2),('trap1',0.94),('trap2',0.27),('win1',1.01),('end1',1.6),('monster2',0.27)]
 t=0;o={}
 strip=lambda s:re.sub('[\u064b-\u0652]','',s)
 for i,g in G:
@@ -12,9 +12,9 @@ for i,g in G:
     for k,x in enumerate(W):
         if k:
             pe=W[k-1][0]+W[k-1][1];gap=x[0]-pe
-            if gap>.5:cut.append((pe+.27,x[0]-.12));sh+=gap-.39
+            if gap>.42:cut.append((pe+.22,x[0]-.1));sh+=gap-.32
         W2.append([x[0]-sh,x[1],x[2]])
-    end0=W[-1][0]+W[-1][1]+.3
+    end0=W[-1][0]+W[-1][1]+.42
     keep=[];p=0
     for a,b in cut:
         if a>p:keep.append((p,a))
@@ -28,6 +28,6 @@ for i,g in G:
     ws=[[round(t+a,3),round(d,3),strip(toks[k] if len(toks)==len(W) else x)] for k,(a,d,x) in enumerate(W)]
     end=ws[-1][0]+ws[-1][1]+.08
     o[i]={'s':round(t,3),'e':round(end,3),'w':ws};t=end
-json.dump({'lines':o,'dur':round(t+3,2)},open('tl.json','w'),ensure_ascii=False)
+json.dump({'lines':o,'dur':round(t+2.6,2)},open('tl.json','w'),ensure_ascii=False)
 for k,v in o.items():print(k,v['s'],v['e'],' '.join(f"{x[2]}@{x[0]:.1f}" for x in v['w']))
 print(t+3)
