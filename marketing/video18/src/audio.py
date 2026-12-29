@@ -50,32 +50,54 @@ def put(b,x,t,g=1,p=0):
     if i<0:x=x[-i:];i=0
     x=x[:max(0,N-i)];b[i:i+len(x),0]+=x*g*(1-max(0,p));b[i:i+len(x),1]+=x*g*(1+min(0,p))
 F=np.zeros((N,2))
-for t,n,v in J['fx']:put(F,sfx(n),t,v*rng.uniform(.88,1.05),rng.uniform(-.25,.25))
-# --- music: a calm, low bed. Soft electric piano chords, round bass, a light brushed pulse. No lead, no loud percussion.
-M=np.zeros((N,2));B=60/92;BAR=4*B;hz=lambda m:440*2**((m-69)/12)
-def ep(m,d):
-    t=t_(d);f=hz(m);x=np.sin(2*np.pi*f*t+.55*np.exp(-t*3)*np.sin(2*np.pi*f*t))+.12*np.sin(4*np.pi*f*t)*np.exp(-t*4)
-    return x*np.clip(t/.02,0,1)*np.exp(-t*1.1)*np.clip((d-t)/.25,0,1)
-def pad(m,d):
-    t=t_(d);f=hz(m);x=sum(np.sin(2*np.pi*f*k*t+p) for k,p in((.998,0),(1.002,1.3),(1,2.1)))/3
-    return x*np.clip(t/.7,0,1)*np.clip((d-t)/.7,0,1)
+for t,n,v in J['fx']:
+    n={'laugh':'cheer','grab':'whoosh','tvon':'boom'}.get(n,n);v=v*(.55 if n=='boom' else 1);put(F,sfx(n),t,v*rng.uniform(.88,1.05),rng.uniform(-.25,.25))
+# --- music: upbeat 126 bpm groove. Drums, hand-claps, round bass, short piano stabs. No winds, whistles, pads or lead line.
+M=np.zeros((N,2));B=60/126;BAR=4*B;S16=B/4;hz=lambda m:440*2**((m-69)/12)
+def piano(m,d):   # struck, quickly damped
+    t=t_(d);f=hz(m);x=sum(a*np.sin(2*np.pi*f*k*(1+.0004*k*k)*t)*np.exp(-t*(5+2.2*k)) for k,a in((1,1),(2,.5),(3,.26),(4,.13),(5,.06)))
+    return x*np.clip(t/.004,0,1)*np.clip((d-t)/.05,0,1)
 def bass(m,d):
-    t=t_(d);return np.sin(2*np.pi*hz(m)*t)*np.clip(t/.015,0,1)*np.exp(-t*1.6)*np.clip((d-t)/.08,0,1)
-t=t_(.22);kick=nz(sweep(95,48,.22,.5)*np.exp(-t*16));t=t_(.16);brush=nz(bp(n_(.16),1500,4200)*np.clip(t/.012,0,1)*np.exp(-t*30))
-CH=[(38,[57,60,64,65]),(34,[57,58,62,65]),(41,[57,60,64,67]),(36,[55,58,62,64])]   # Dm9 Bbmaj7 Fmaj9 C9
-T,bar,E=0,0,J['dur']
-while T<E-2.6:
-    r,ch=CH[bar%4]
-    for k,m in enumerate(ch):
-        put(M,ep(m,BAR*.95),T+k*.018,.12,(k-1.5)*.25);put(M,ep(m,BAR*.45),T+2.5*B+k*.012,.06,(1.5-k)*.25);put(M,pad(m,BAR+.7),T-.05,.05,(k-1.5)*.4)
-    if T>TL['lines']['monster1']['e']:
-        for b,g in((0,.30),(1.5,.16),(2.5,.22)):put(M,bass(r,B*1.3),T+b*B,g)
-        put(M,kick,T,.2);put(M,kick,T+2*B,.14);put(M,brush,T+B,.05,.2);put(M,brush,T+3*B,.05,-.2)
-    T+=BAR;bar+=1
-for k,m in enumerate([50,57,60,65,69]):put(M,ep(m,2.6),T+k*.04,.13)
-M=np.stack([lp(M[:,0],2600),lp(M[:,1],2600)],1)
+    t=t_(d);f=hz(m);return np.tanh(1.5*(np.sin(2*np.pi*f*t)+.35*np.sin(4*np.pi*f*t)*np.exp(-t*9)))*np.clip(t/.006,0,1)*np.exp(-t*3)*np.clip((d-t)/.03,0,1)
+t=t_(.28);kick=nz(sweep(140,47,.28,.35)*np.exp(-t*13)+.15*lp(n_(.28),2500)*np.exp(-t*120))
+def clap():
+    o=np.zeros(int(.2*SR))
+    for a in(0,.011,.021,.03):
+        x=bp(n_(.16),900,3600)*np.exp(-t_(.16)*(34 if a==.03 else 120));k=int(a*SR);o[k:k+len(x)]+=x
+    return nz(o)
+claps=[clap() for _ in range(4)];t=t_(.05);shk=nz(bp(n_(.05),4000,8500)*np.sin(np.pi*t/.05)**2)
+t=t_(.16);tom=lambda f:nz(sweep(f*1.5,f,.16,.4)*np.exp(-t*18));toms=[tom(f) for f in(190,150,115,90)]
+CH=[(45,[57,60,64,67]),(41,[57,60,65,69]),(48,[55,60,64,67]),(43,[55,59,62,67])]   # Am7 F C G
+stab=[0,3,6,10,12];alt=[0,3,6,8,11,14];bl=[(0,0),(3,0),(4,12),(6,0),(8,0),(11,7),(12,12),(14,0)]
+L_=TL['lines'];T0=L_['monster1']['e']+.3;qa,qb=L_['q1']['e']-.2,L_['q2']['s'];drop=L_['win1']['w'][5][0]
+def bar_(T,n,lvl):
+    r,ch=CH[n%4]
+    for q in range(16):
+        x=T+q*S16
+        if x>J['dur']-1.7 or x<0:continue
+        quiet=qa<x<qb or drop-.75<x<drop-.02
+        if q%4==0 and (not quiet):put(M,kick,x,.2 if lvl else .14)
+        if quiet:
+            if q%4==0:put(M,kick,x,.1)
+            continue
+        if lvl and q in(4,12):put(M,claps[(n+q//8)%4],x,.32,.1)
+        if lvl>1 and q in(7,15) and n%2:put(M,claps[2],x,.13,-.3)
+        if lvl and q%2==0:put(M,shk,x,.1 if q%4 else .05,-.3)
+        if n%4==3 and lvl and q>=12:put(M,toms[q-12],x,.2,(q-13.5)*.2)
+        for a,s in bl:
+            if a==q:put(M,bass(r-12+s,S16*2.4),x,.1 if lvl else .07)
+        if lvl and q in(alt if n%4==3 else stab):
+            for k,m in enumerate(ch):put(M,piano(m+(12 if lvl>1 and k==0 else 0),.34),x+k*.003,.17 if q else .21,(k-1.5)*.3)
+# intro counts back from the monster line so the groove lands exactly after it
+T=T0-4*BAR;n=0
+while T<T0-.01:bar_(T,n,0);T+=BAR;n+=1
+T=T0;n=0
+while T<J['dur']-1.7:
+    bar_(T,n,2 if (n//4)%2 or T>drop-.1 else 1);T+=BAR;n+=1
+e=J['dur']-1.65;put(M,kick,e,.3);put(M,claps[0],e,.25);put(M,bass(33,1.2),e,.14);[put(M,piano(m,1.5),e+k*.004,.26,(k-2)*.2) for k,m in enumerate([57,60,64,69,72])]
+M=np.stack([lp(hp(M[:,0],35),6500),lp(hp(M[:,1],35),6500)],1)
 V=np.zeros((N,2))
 for k,l in TL['lines'].items():
     x,_=sf.read(f'vo/{k}.wav');r=np.sqrt(np.mean(x[np.abs(x)>.01]**2));put(V,x*(.135/r),l['s'],1.0)
-env=np.abs(V[:,0]);w=int(.12*SR);env=np.convolve(np.pad(env,(w,w)),np.ones(w)/w,'same')[w:-w] if False else lp(env,4);duck=1-.45*np.clip(env/.05,0,1)
-X=V+F*.3*(1-.3*np.clip(env/.05,0,1))[:,None]+M*.42*duck[:,None];X=np.tanh(X*1.15);sf.write('mix_raw.wav',X,SR)
+env=np.abs(V[:,0]);w=int(.12*SR);env=np.convolve(np.pad(env,(w,w)),np.ones(w)/w,'same')[w:-w] if False else lp(env,4);duck=1-.42*np.clip(env/.05,0,1)
+X=V+F*.3*(1-.3*np.clip(env/.05,0,1))[:,None]+M*.7*duck[:,None];X=np.tanh(X*1.15);sf.write('mix_raw.wav',X,SR)
