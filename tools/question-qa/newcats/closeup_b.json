@@ -1,0 +1,1715 @@
+{
+ "category": "صورة عن قرب",
+ "rows": [
+  {
+   "points": 200,
+   "q": "أي فاكهة تظهر هنا عن قرب؟",
+   "o": [
+    "فراولة",
+    "تفاح",
+    "رمان",
+    "بطيخ"
+   ],
+   "image": "/closeup/cl_b_001.jpg",
+   "credit": {
+    "title": "Strawberry - Strawberries",
+    "file": "https://farm7.staticflickr.com/7490/16022182499_0dc40bc4ec_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "U.S. Department of Agriculture",
+    "page": "https://www.flickr.com/photos/usdagov/16022182499",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "لأي فاكهة هذه القشرة؟",
+   "o": [
+    "أناناس",
+    "شمام",
+    "بطيخ",
+    "مانجو"
+   ],
+   "image": "/closeup/cl_b_002.jpg",
+   "credit": {
+    "title": "Pineapple - DSC_0051",
+    "file": "https://c5.staticflickr.com/5/4032/5151684744_21058fe77c_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "jjsala",
+    "page": "https://www.flickr.com/photos/jjsala/5151684744",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما الفاكهة التي نرى لبّها هنا؟",
+   "o": [
+    "بطيخ",
+    "برتقال",
+    "فراولة",
+    "خوخ"
+   ],
+   "image": "/closeup/cl_b_003.jpg",
+   "credit": {
+    "title": "Watermelon - Water melon",
+    "file": "https://c6.staticflickr.com/1/58/201784126_3f5744234f_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Hajime NAKANO",
+    "page": "https://www.flickr.com/photos/jetalone/201784126",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "لأي فاكهة هذه الحبّات؟",
+   "o": [
+    "رمان",
+    "كرز",
+    "عنب",
+    "توت"
+   ],
+   "image": "/closeup/cl_b_004.jpg",
+   "credit": {
+    "title": "Pomegranate seeds - pomegranate seeds",
+    "file": "https://farm1.staticflickr.com/2236/1762597464_b64737c020_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Lindsey Turner",
+    "page": "https://www.flickr.com/photos/theogeo/1762597464",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي فاكهة قُطعت هنا وصُوّرت عن قرب؟",
+   "o": [
+    "برتقال",
+    "مانجو",
+    "أناناس",
+    "مشمش"
+   ],
+   "image": "/closeup/cl_b_005.jpg",
+   "credit": {
+    "title": "Orange slice - Oranges",
+    "file": "https://farm8.staticflickr.com/4140/4783694624_b5f68d6458_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Prem Sichanugrist",
+    "page": "https://www.flickr.com/photos/sikachu/4783694624",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما اسم الفاكهة في هذه اللقطة المقرّبة؟",
+   "o": [
+    "كيوي",
+    "خيار",
+    "جوافة",
+    "ليمون"
+   ],
+   "image": "/closeup/cl_b_006.jpg",
+   "credit": {
+    "title": "Kiwi - KIWIFRUIT",
+    "file": "https://farm1.staticflickr.com/8567/15804924277_9eb8efc681_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "helena cazaerck",
+    "page": "https://www.flickr.com/photos/128526349@N07/15804924277",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذا الطعام الظاهر عن قرب؟",
+   "o": [
+    "ذرة",
+    "حمص",
+    "فول",
+    "عدس"
+   ],
+   "image": "/closeup/cl_b_007.jpg",
+   "credit": {
+    "title": "Corn - Sweet Corn",
+    "file": "https://c8.staticflickr.com/8/7244/13564513675_a23b3edac1_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Trev Grant",
+    "page": "https://www.flickr.com/photos/trevgrant/13564513675",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي نوع من الخضار هذا؟",
+   "o": [
+    "قرنبيط",
+    "بطاطس",
+    "ثوم",
+    "فجل"
+   ],
+   "image": "/closeup/cl_b_008.jpg",
+   "credit": {
+    "title": "Cauliflower - Blumenkohl / Cauliflower",
+    "file": "https://c1.staticflickr.com/4/3723/20006920486_5efdac8b56_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Christian Schnettelker",
+    "page": "https://www.flickr.com/photos/manoftaste-de/20006920486",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما الذي تراه في هذه الصورة المقرّبة؟",
+   "o": [
+    "شمع عسل",
+    "شبك معدني",
+    "قطعة جبن",
+    "كرة قدم"
+   ],
+   "image": "/closeup/cl_b_009.jpg",
+   "credit": {
+    "title": "Honeycomb - sarı odacıklar",
+    "file": "https://c5.staticflickr.com/1/30/63365216_b0320a54cd_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "elif ayse",
+    "page": "https://www.flickr.com/photos/elifayse/63365216",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي حلوى تظهر تفاصيلها هنا؟",
+   "o": [
+    "وافل",
+    "دونات",
+    "كنافة",
+    "كيك"
+   ],
+   "image": "/closeup/cl_b_010.jpg",
+   "credit": {
+    "title": "Waffle - Sunday mornings = fresh waffles (and enough to freeze for the rest of the week). love my foreman grill with waffle iron plates. :-)",
+    "file": "https://farm5.staticflickr.com/8184/8377388488_8a215c1efc_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "alamosbasement",
+    "page": "https://www.flickr.com/photos/alamosbasement/8377388488",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذه التسلية المصوّرة عن قرب؟",
+   "o": [
+    "فشار",
+    "مكسرات",
+    "ترمس",
+    "بسكويت"
+   ],
+   "image": "/closeup/cl_b_011.jpg",
+   "credit": {
+    "title": "Popcorn - • popcorn •",
+    "file": "https://c1.staticflickr.com/4/3206/2331569350_aa68ba3af9_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "FLICKR.com/diapositivasmentales",
+    "page": "https://www.flickr.com/photos/brokensoul_/2331569350",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي خضار قُطع هنا؟",
+   "o": [
+    "جزر",
+    "خيار",
+    "فجل",
+    "بطاطس"
+   ],
+   "image": "/closeup/cl_b_012.jpg",
+   "credit": {
+    "title": "Carrot - porgand",
+    "file": "https://c6.staticflickr.com/4/3948/15395858527_05cb39df52_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Aivar Ruukel",
+    "page": "https://www.flickr.com/photos/soomaa/15395858527/",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "لأي ثمرة هذا العنق الأخضر؟",
+   "o": [
+    "طماطم",
+    "تفاح",
+    "فراولة",
+    "كرز"
+   ],
+   "image": "/closeup/cl_b_013.jpg",
+   "credit": {
+    "title": "Tomato - vine ripened tomatoes",
+    "file": "https://c1.staticflickr.com/4/3402/3606304866_4fc980c6cb_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "www.bluewaikiki.com",
+    "page": "https://www.flickr.com/photos/lfl/3606304866",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما نوع هذا المخبوز؟",
+   "o": [
+    "كرواسون",
+    "كعك",
+    "بيتزا",
+    "توست"
+   ],
+   "image": "/closeup/cl_b_014.jpg",
+   "credit": {
+    "title": "Croissant - Croissants",
+    "file": "https://c1.staticflickr.com/2/1424/4610321956_8b32298bfb_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Sam Greenhalgh",
+    "page": "https://www.flickr.com/photos/zapthedingbat/4610321956",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي طبق يظهر في هذه اللقطة القريبة جدًا؟",
+   "o": [
+    "سباغيتي",
+    "كبسة",
+    "كشري",
+    "شوربة"
+   ],
+   "image": "/closeup/cl_b_015.jpg",
+   "credit": {
+    "title": "Spaghetti - 揚げ茄子とトマトのスパゲッティ",
+    "file": "https://farm3.staticflickr.com/3236/2934740736_e334aca283_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Ryosuke Sekido",
+    "page": "https://www.flickr.com/photos/sekido/2934740736",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذا الشيء الأصفر في الصورة القريبة؟",
+   "o": [
+    "صفار بيض",
+    "عصير برتقال",
+    "شريحة مانجو",
+    "كرة تنس"
+   ],
+   "image": "/closeup/cl_b_016.jpg",
+   "credit": {
+    "title": "Raw egg yolk - Eggs",
+    "file": "https://c7.staticflickr.com/5/4058/4537749023_0db7f8fd4c_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "nathanmac87",
+    "page": "https://www.flickr.com/photos/nathanmac87/4537749023",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "لأي آلة موسيقية هذا الجزء؟",
+   "o": [
+    "بيانو",
+    "عود",
+    "طبل",
+    "ناي"
+   ],
+   "image": "/closeup/cl_b_017.jpg",
+   "credit": {
+    "title": "Piano keys - Texture: Piano 1",
+    "file": "https://c8.staticflickr.com/4/3008/3053001508_94a3189528_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jeric Santiago",
+    "page": "https://www.flickr.com/photos/dawgbyte77/3053001508",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما الآلة الموسيقية الظاهرة هنا؟",
+   "o": [
+    "جيتار",
+    "بيانو",
+    "طبل",
+    "مزمار"
+   ],
+   "image": "/closeup/cl_b_018.jpg",
+   "credit": {
+    "title": "Guitar sound hole - guitarscape",
+    "file": "https://farm5.staticflickr.com/2118/2083442797_2f62cc3df3_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Luis de Bethencourt",
+    "page": "https://www.flickr.com/photos/luisbg/2083442797",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي كرة رياضية هذه؟",
+   "o": [
+    "كرة تنس",
+    "كرة سلة",
+    "كرة قدم",
+    "كرة بولينج"
+   ],
+   "image": "/closeup/cl_b_019.jpg",
+   "credit": {
+    "title": "Tennis ball - Squared Circle - tennis ball",
+    "file": "https://c8.staticflickr.com/1/5/8835405_9a6f2889c9_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Bev Sykes",
+    "page": "https://www.flickr.com/photos/basykes/8835405",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذه القطعة المستخدمة في الألعاب؟",
+   "o": [
+    "حجر نرد",
+    "ورقة لعب",
+    "قطعة شطرنج",
+    "كرة بلياردو"
+   ],
+   "image": "/closeup/cl_b_020.jpg",
+   "credit": {
+    "title": "Dice - Feel lucky?",
+    "file": "https://c7.staticflickr.com/1/15/20539214_2bc9787bec_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Ben Stephenson",
+    "page": "https://www.flickr.com/photos/benstephenson/20539214",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما الشيء المضيء في هذه الصورة؟",
+   "o": [
+    "شمعة",
+    "مصباح",
+    "نجمة",
+    "تلفاز"
+   ],
+   "image": "/closeup/cl_b_021.jpg",
+   "credit": {
+    "title": "Candle flame - DSC_0749",
+    "file": "https://c4.staticflickr.com/5/4069/4426941842_7440e5062b_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Trishhhh",
+    "page": "https://www.flickr.com/photos/trishhhh/4426941842",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذا الشيء المصوّر من الداخل؟",
+   "o": [
+    "مظلة",
+    "خيمة",
+    "عجلة",
+    "مروحة"
+   ],
+   "image": "/closeup/cl_b_022.jpg",
+   "credit": {
+    "title": "Umbrella - Pool Umbrella",
+    "file": "https://farm3.staticflickr.com/5182/5670859038_e10248508b_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "nicgep114",
+    "page": "https://www.flickr.com/photos/62264028@N03/5670859038",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "لأي شيء هذا السطح ذو الأخاديد؟",
+   "o": [
+    "إطار سيارة",
+    "لوح شوكولاتة",
+    "درج حجري",
+    "حقيبة جلدية"
+   ],
+   "image": "/closeup/cl_b_023.jpg",
+   "credit": {
+    "title": "Car tire tread - Texture - tire tread",
+    "file": "https://farm5.staticflickr.com/23/30784753_964ad126fd_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Lee Coursey",
+    "page": "https://www.flickr.com/photos/leeco/30784753",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذا الشيء الصدئ؟",
+   "o": [
+    "سلسلة حديدية",
+    "مفاتيح قديمة",
+    "مسامير طويلة",
+    "ملاعق معدنية"
+   ],
+   "image": "/closeup/cl_b_024.jpg",
+   "credit": {
+    "title": "Iron chain - Rusted Chains",
+    "file": "https://farm2.staticflickr.com/6111/6217177237_d4a7ccf106_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Garry Knight",
+    "page": "https://www.flickr.com/photos/garryknight/6217177237",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما القطعة المعدنية في هذه اللقطة؟",
+   "o": [
+    "سحّاب",
+    "مفتاح",
+    "زر",
+    "خاتم"
+   ],
+   "image": "/closeup/cl_b_025.jpg",
+   "credit": {
+    "title": "Zipper - zipper",
+    "file": "https://c3.staticflickr.com/4/3595/3474989098_bb9b0dc406_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Clare Bell",
+    "page": "https://www.flickr.com/photos/southpaw2305/3474989098",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي لعبة شهيرة تظهر هنا عن قرب؟",
+   "o": [
+    "مكعب روبيك",
+    "لعبة شطرنج",
+    "أحجار دومينو",
+    "كرة بلياردو"
+   ],
+   "image": "/closeup/cl_b_026.jpg",
+   "credit": {
+    "title": "Rubik's cube - Rubik's Cube Brazil",
+    "file": "https://c3.staticflickr.com/2/1360/4604414307_c6d1d86f14_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Gabriel Rocha",
+    "page": "https://www.flickr.com/photos/gabriel_rocha/4604414307",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "لأي أداة رياضية هذه الخيوط المشدودة؟",
+   "o": [
+    "مضرب تنس",
+    "قوس رماية",
+    "لوح تزلج",
+    "عصا هوكي"
+   ],
+   "image": "/closeup/cl_b_027.jpg",
+   "credit": {
+    "title": "Tennis racket strings - Algunas mañanas nubladas es bueno jugar al tenis",
+    "file": "https://farm1.staticflickr.com/2616/4137732355_74a2198424_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Christian Van Der Henst S.",
+    "page": "https://www.flickr.com/photos/cvander/4137732355",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "أي أداة يومية لها هذه الشعيرات؟",
+   "o": [
+    "فرشاة أسنان",
+    "مشط شعر",
+    "مكنسة كهربائية",
+    "ليفة استحمام"
+   ],
+   "image": "/closeup/cl_b_028.jpg",
+   "credit": {
+    "title": "Toothbrush bristles - Toothbrush",
+    "file": "https://farm2.staticflickr.com/4032/4538189171_582d097660_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "James Bowe",
+    "page": "https://www.flickr.com/photos/jamesrbowe/4538189171",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذه الأدوات المكتبية؟",
+   "o": [
+    "أقلام تلوين",
+    "مشابك ورق",
+    "مساطر خشبية",
+    "أعواد لاصق"
+   ],
+   "image": "/closeup/cl_b_029.jpg",
+   "credit": {
+    "title": "Coloured pencils - Coloured Pencils",
+    "file": "https://farm6.staticflickr.com/5558/13976363507_55acb77222_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jonathan Stonehouse",
+    "page": "https://www.flickr.com/photos/gizmo_bunny/13976363507",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 200,
+   "q": "ما هذه الحبوب؟",
+   "o": [
+    "بن",
+    "أرز",
+    "عدس",
+    "ذرة"
+   ],
+   "image": "/closeup/cl_b_030.jpg",
+   "credit": {
+    "title": "Coffee beans - Coffee beans",
+    "file": "https://c7.staticflickr.com/4/3353/3577941255_40f2b85026_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "jphilipg",
+    "page": "https://www.flickr.com/photos/15708236@N07/3577941255",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "أي نوع من المكسرات هذا؟",
+   "o": [
+    "فستق",
+    "بندق",
+    "كاجو",
+    "صنوبر"
+   ],
+   "image": "/closeup/cl_b_031.jpg",
+   "credit": {
+    "title": "Pistachio - Whitley's Pistachios",
+    "file": "https://c1.staticflickr.com/6/5218/5410439343_3e9d1dc9db_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Savannah Lewis",
+    "page": "https://www.flickr.com/photos/openfocusphoto/5410439343",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ثمرة مفتوحة إلى نصفين، ما هي؟",
+   "o": [
+    "جوز",
+    "لوز",
+    "كستناء",
+    "بندق"
+   ],
+   "image": "/closeup/cl_b_032.jpg",
+   "credit": {
+    "title": "Walnut - Walnuts 2",
+    "file": "https://farm8.staticflickr.com/8047/8087725239_9f00efea6a_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Thomas",
+    "page": "https://www.flickr.com/photos/_-o-_/8087725239",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "لأي خضار هذه الرؤوس البنفسجية؟",
+   "o": [
+    "هليون",
+    "خرشوف",
+    "كراث",
+    "بروكلي"
+   ],
+   "image": "/closeup/cl_b_033.jpg",
+   "credit": {
+    "title": "Asparagus tips - apspargus",
+    "file": "https://c6.staticflickr.com/4/3574/3516675834_d7987273f3_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "erinmahollitz",
+    "page": "https://www.flickr.com/photos/erinmahollitz/3516675834",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "صفائح رفيعة تحت غطاء، فما هذا؟",
+   "o": [
+    "فطر",
+    "ملفوف",
+    "بصل",
+    "ثوم"
+   ],
+   "image": "/closeup/cl_b_034.jpg",
+   "credit": {
+    "title": "Mushroom gills - mushrooms",
+    "file": "https://farm1.staticflickr.com/2266/1828596540_71bb05d7dd_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Helga Birna Jónasdóttir",
+    "page": "https://www.flickr.com/photos/helgabj/1828596540",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "شرائح أي خضار هذه؟",
+   "o": [
+    "فجل",
+    "بصل",
+    "شمندر",
+    "باذنجان"
+   ],
+   "image": "/closeup/cl_b_035.jpg",
+   "credit": {
+    "title": "Radish slices - Radish",
+    "file": "https://farm5.staticflickr.com/7418/16450831546_697b5393b3_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jorge Brazil",
+    "page": "https://www.flickr.com/photos/viajor/16450831546",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "لأي ثمرة هذا اللبّ؟",
+   "o": [
+    "تين",
+    "جوافة",
+    "رمان",
+    "فراولة"
+   ],
+   "image": "/closeup/cl_b_036.jpg",
+   "credit": {
+    "title": "Fig - Greece",
+    "file": "https://farm6.staticflickr.com/5113/7089618803_e12d757c04_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "yddis2012",
+    "page": "https://www.flickr.com/photos/yddis2012/7089618803",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما الثمرة صاحبة هذا العنق الطويل؟",
+   "o": [
+    "كمثرى",
+    "تفاح",
+    "مانجو",
+    "برتقال"
+   ],
+   "image": "/closeup/cl_b_037.jpg",
+   "credit": {
+    "title": "Pear - Fresh juicy pears",
+    "file": "https://farm1.staticflickr.com/2501/4065263809_f1a55375bd_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "David Blaikie",
+    "page": "https://www.flickr.com/photos/nikonvscanon/4065263809",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "أي فاكهة استوائية لها هذه الشعيرات؟",
+   "o": [
+    "رامبوتان",
+    "ليتشي",
+    "بابايا",
+    "كيوي"
+   ],
+   "image": "/closeup/cl_b_038.jpg",
+   "credit": {
+    "title": "Rambutan - Rambutan Fruit",
+    "file": "https://c6.staticflickr.com/9/8289/7611204910_af85955e96_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Michael Bentley",
+    "page": "https://www.flickr.com/photos/donhomer/7611204910",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "بذور سوداء داخل لبّ برتقالي، فما الفاكهة؟",
+   "o": [
+    "بابايا",
+    "شمام",
+    "مانجو",
+    "كاكا"
+   ],
+   "image": "/closeup/cl_b_039.jpg",
+   "credit": {
+    "title": "Papaya - Papaya",
+    "file": "https://c2.staticflickr.com/3/2828/9266905178_0e1670330d_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Roberto Verzo",
+    "page": "https://www.flickr.com/photos/verzo/9266905178",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما اسم هذه الثمار الداكنة؟",
+   "o": [
+    "توت أزرق",
+    "زيتون أسود",
+    "عنب أسود",
+    "كرز أسود"
+   ],
+   "image": "/closeup/cl_b_040.jpg",
+   "credit": {
+    "title": "Blueberries - Blueberries",
+    "file": "https://c8.staticflickr.com/4/3239/5771687161_9e97248527_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Clemens v. Vogelsang",
+    "page": "https://www.flickr.com/photos/vauvau/5771687161",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "أي نوع من البقوليات هذا؟",
+   "o": [
+    "حمص",
+    "فول",
+    "عدس",
+    "بازلاء"
+   ],
+   "image": "/closeup/cl_b_041.jpg",
+   "credit": {
+    "title": "Chickpeas - Curry Chili",
+    "file": "https://c5.staticflickr.com/8/7333/9714572932_beb69775db_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jo",
+    "page": "https://www.flickr.com/photos/jshontz/9714572932",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما هذه القطع الشفافة الملوّنة؟",
+   "o": [
+    "حلوى جيلاتينية",
+    "قطع ثلج",
+    "راحة الحلقوم",
+    "سكر نبات"
+   ],
+   "image": "/closeup/cl_b_042.jpg",
+   "credit": {
+    "title": "Gummy bears - Day 264 of 365 - Gummy Bear Head Wall",
+    "file": "https://c5.staticflickr.com/8/7172/6638205515_b7893eb197_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jesse! S?",
+    "page": "https://www.flickr.com/photos/jesssseeee/6638205515",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما هذه الحلوى ذات الرقائق والحشوة؟",
+   "o": [
+    "بقلاوة",
+    "بسبوسة",
+    "معمول",
+    "دونات"
+   ],
+   "image": "/closeup/cl_b_043.jpg",
+   "credit": {
+    "title": "Baklava - Baklava - Stelios (made by his sister)",
+    "file": "https://farm1.staticflickr.com/3782/20436725912_24c967cfae_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Daniel Zemans",
+    "page": "https://www.flickr.com/photos/28655296@N05/20436725912",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "أي أكلة شعبية تظهر هنا؟",
+   "o": [
+    "فلافل",
+    "سمبوسة",
+    "شاورما",
+    "كبة"
+   ],
+   "image": "/closeup/cl_b_044.jpg",
+   "credit": {
+    "title": "Falafel - Falafel",
+    "file": "https://farm5.staticflickr.com/2402/1670914930_7afffc09ff_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Pete Birkinshaw",
+    "page": "https://www.flickr.com/photos/binaryape/1670914930",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما الثمرة الخضراء في هذه اللقطة؟",
+   "o": [
+    "ليمون",
+    "جوافة",
+    "أفوكادو",
+    "تفاح"
+   ],
+   "image": "/closeup/cl_b_045.jpg",
+   "credit": {
+    "title": "Lime - Limes",
+    "file": "https://farm3.staticflickr.com/4043/4473792549_7dddfd8b33_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Milestoned",
+    "page": "https://www.flickr.com/photos/baccharus/4473792549",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "أي فاكهة يظهر لبّها الأحمر هنا؟",
+   "o": [
+    "جريب فروت",
+    "بطيخ أحمر",
+    "ليمون أصفر",
+    "خوخ أحمر"
+   ],
+   "image": "/closeup/cl_b_046.jpg",
+   "credit": {
+    "title": "Grapefruit - Pink grapefruit close up",
+    "file": "https://c3.staticflickr.com/9/8021/7710621710_6987eb1609_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Helena Jacoba",
+    "page": "https://www.flickr.com/photos/69302634@N02/7710621710",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "أنصاف أي فاكهة هذه بعد نزع النواة؟",
+   "o": [
+    "مشمش",
+    "برتقال",
+    "شمام",
+    "كاكا"
+   ],
+   "image": "/closeup/cl_b_047.jpg",
+   "credit": {
+    "title": "Apricot halves - Apricot Tart Tatin",
+    "file": "https://farm1.staticflickr.com/4119/4783707848_5e9aae0515_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Beck",
+    "page": "https://www.flickr.com/photos/beckayork/4783707848",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "لأي جهاز هذا الشبك المعدني؟",
+   "o": [
+    "ميكروفون",
+    "مروحة",
+    "مكيّف",
+    "غسالة"
+   ],
+   "image": "/closeup/cl_b_048.jpg",
+   "credit": {
+    "title": "Microphone grille - Rap game takeover. #macro #macrophotography #microphone #iphoneonly #instacool #webstagram #instagood #swag #style #rapmusic #music #justinbeiber #beyonce #instruments #igers #wutangclan #tbt #throwbackthursday #music  #igdaily #picoftheday #getoffmynuts",
+    "file": "https://c6.staticflickr.com/8/7292/8726484800_644edb7a95_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Anthony Trueheart",
+    "page": "https://www.flickr.com/photos/anthonytrueheart/8726484800",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "سلك دقيق داخل زجاج، فما هذا الشيء؟",
+   "o": [
+    "مصباح كهربائي",
+    "ساعة رملية",
+    "مقياس حرارة",
+    "عدسة مكبرة"
+   ],
+   "image": "/closeup/cl_b_049.jpg",
+   "credit": {
+    "title": "Light bulb filament - an idea",
+    "file": "https://c7.staticflickr.com/2/1130/540105576_ccb81ab15a_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Alosh Bennett",
+    "page": "https://www.flickr.com/photos/aloshbennett/540105576",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما هذه القطعة المكوّنة من حلقات متصلة؟",
+   "o": [
+    "سلسلة دراجة",
+    "سوار ساعة",
+    "سحّاب حقيبة",
+    "قلادة فضية"
+   ],
+   "image": "/closeup/cl_b_050.jpg",
+   "credit": {
+    "title": "Bicycle chain - Lorenzo's drive chain",
+    "file": "https://farm1.staticflickr.com/4132/4831336196_acb03d2065_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Robert Scoble",
+    "page": "https://www.flickr.com/photos/scobleizer/4831336196",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما الشيء المزخرف في هذه الصورة؟",
+   "o": [
+    "سجادة صوفية",
+    "لوحة زيتية",
+    "أرضية رخامية",
+    "نافذة ملونة"
+   ],
+   "image": "/closeup/cl_b_051.jpg",
+   "credit": {
+    "title": "Wool rug - Handmade Wool Rug from the Caucasus",
+    "file": "https://farm8.staticflickr.com/5509/14143291597_e965fc2c0e_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Thomas Galvez",
+    "page": "https://www.flickr.com/photos/togawanderings/14143291597",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما المادة التي صُنع منها هذا السطح الملوّن؟",
+   "o": [
+    "زجاج معشّق",
+    "قماش مطرّز",
+    "ورق ملوّن",
+    "خشب مدهون"
+   ],
+   "image": "/closeup/cl_b_052.jpg",
+   "credit": {
+    "title": "Stained glass - Stained glass lamp",
+    "file": "https://c2.staticflickr.com/5/4020/4433520073_ab19db2b7a_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Zinnia Jones",
+    "page": "https://www.flickr.com/photos/zjemptv/4433520073",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "أين نجد هذه القطع الصغيرة؟",
+   "o": [
+    "لوحة إلكترونية",
+    "ساعة ميكانيكية",
+    "محرك سيارة",
+    "قفل باب"
+   ],
+   "image": "/closeup/cl_b_053.jpg",
+   "credit": {
+    "title": "Circuit board - Circuit board",
+    "file": "https://farm1.staticflickr.com/3804/9354056039_fbd1e07f1c_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Rob Swystun",
+    "page": "https://www.flickr.com/photos/rob_swystun/9354056039",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "من أي مادة طبيعية هذا السياج؟",
+   "o": [
+    "خيزران",
+    "بلوط",
+    "صنوبر",
+    "نخيل"
+   ],
+   "image": "/closeup/cl_b_054.jpg",
+   "credit": {
+    "title": "Bamboo - Bamboo Fence",
+    "file": "https://farm3.staticflickr.com/7309/9635044158_2bd9eb1e20_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Abtin Javid",
+    "page": "https://www.flickr.com/photos/abtinjavid/9635044158",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما هذا السطح الأزرق المقسّم إلى مربعات؟",
+   "o": [
+    "لوح شمسي",
+    "ملعب تنس",
+    "مسبح منزلي",
+    "نافذة برج"
+   ],
+   "image": "/closeup/cl_b_055.jpg",
+   "credit": {
+    "title": "Solar panel - 8 Cabot Rd. roof solar panels",
+    "file": "https://c8.staticflickr.com/9/8002/7538703720_a6debd05dd_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Cummings Properties",
+    "page": "https://www.flickr.com/photos/cummingsproperties/7538703720",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما هذا الشيء المعدني الملتفّ؟",
+   "o": [
+    "سلك شائك",
+    "خطاف صيد",
+    "وتر جيتار",
+    "مفتاح قديم"
+   ],
+   "image": "/closeup/cl_b_056.jpg",
+   "credit": {
+    "title": "Barbed wire - Barbed wire",
+    "file": "https://farm3.staticflickr.com/371/19360582776_a9dee59fbc_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "andy1120willis",
+    "page": "https://www.flickr.com/photos/andy1120willis/19360582776",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "قطعة من أي لعبة هذه؟",
+   "o": [
+    "دومينو",
+    "شطرنج",
+    "طاولة",
+    "كيرم"
+   ],
+   "image": "/closeup/cl_b_057.jpg",
+   "credit": {
+    "title": "Domino - Bakelite Domino",
+    "file": "https://farm6.staticflickr.com/5216/5467420994_229450f3ae_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Calsidyrose",
+    "page": "https://www.flickr.com/photos/calsidyrose/5467420994",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "لأي آلة هذا الجزء المعدني؟",
+   "o": [
+    "ماكينة خياطة",
+    "ماكينة قهوة",
+    "ماكينة حلاقة",
+    "ماكينة طباعة"
+   ],
+   "image": "/closeup/cl_b_058.jpg",
+   "credit": {
+    "title": "Sewing machine - Sew [Costurar]",
+    "file": "https://farm5.staticflickr.com/3640/3489163775_9fc45d02a7_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "João Paulo Corrêa de Carvalho",
+    "page": "https://www.flickr.com/photos/jpcorreacarvalho/3489163775",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "ما الطرف البلاستيكي الشفاف في الصورة؟",
+   "o": [
+    "كابل إنترنت",
+    "شاحن هاتف",
+    "سماعة أذن",
+    "قابس مصباح"
+   ],
+   "image": "/closeup/cl_b_059.jpg",
+   "credit": {
+    "title": "Ethernet cable plug - cat5 patch cable",
+    "file": "https://farm3.staticflickr.com/7246/7716627012_98f67091c3_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Kiran Foster",
+    "page": "https://www.flickr.com/photos/rueful/7716627012",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 400,
+   "q": "لأي آلة موسيقية هذا الثقب؟",
+   "o": [
+    "ناي",
+    "كمان",
+    "أكورديون",
+    "هارمونيكا"
+   ],
+   "image": "/closeup/cl_b_060.jpg",
+   "credit": {
+    "title": "Wooden flute - | la flauta |",
+    "file": "https://c3.staticflickr.com/1/22/97528832_20b94ba42f_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Emi Yañez",
+    "page": "https://www.flickr.com/photos/puntodevista/97528832",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما نوع الخضار صاحب هذه القشرة؟",
+   "o": [
+    "بطاطس",
+    "لفت",
+    "بصل",
+    "كوسا"
+   ],
+   "image": "/closeup/cl_b_061.jpg",
+   "credit": {
+    "title": "Potato - United 313 Ready for Approach to Potato Island",
+    "file": "https://farm1.staticflickr.com/5481/11489865753_4c5903ee9b_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Alan Levine",
+    "page": "https://www.flickr.com/photos/cogdog/11489865753",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ورقة أي نبات من الخضار هذه؟",
+   "o": [
+    "ملفوف",
+    "سبانخ",
+    "جرجير",
+    "خس"
+   ],
+   "image": "/closeup/cl_b_062.jpg",
+   "credit": {
+    "title": "Savoy cabbage leaf - cabbage",
+    "file": "https://farm2.staticflickr.com/3660/3606305432_4da4c9b28f_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "www.bluewaikiki.com",
+    "page": "https://www.flickr.com/photos/lfl/3606305432",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذا الخضار ذي الأشكال الهرمية المتكررة؟",
+   "o": [
+    "رومانسكو",
+    "خرشوف",
+    "هليون",
+    "بامية"
+   ],
+   "image": "/closeup/cl_b_063.jpg",
+   "credit": {
+    "title": "Romanesco - Cauliflower fractals...",
+    "file": "https://c4.staticflickr.com/4/3219/2851361270_f614ba5725_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "ElbtheProf",
+    "page": "https://www.flickr.com/photos/elb_the_prof/2851361270",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "أي فاكهة آسيوية لها هذه الأشواك؟",
+   "o": [
+    "دوريان",
+    "رامبوتان",
+    "ليتشي",
+    "قشطة"
+   ],
+   "image": "/closeup/cl_b_064.jpg",
+   "credit": {
+    "title": "Durian - Durian",
+    "file": "https://c8.staticflickr.com/9/8108/8648835678_ac17a50982_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Noodles and Beef",
+    "page": "https://www.flickr.com/photos/ekigyuu/8648835678",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذه الحبوب المجففة؟",
+   "o": [
+    "حبوب الكاكاو",
+    "حبوب القهوة",
+    "حبوب الفستق",
+    "حبوب الحمص"
+   ],
+   "image": "/closeup/cl_b_065.jpg",
+   "credit": {
+    "title": "Cocoa beans - Chocolate: cacao beans",
+    "file": "https://farm8.staticflickr.com/8389/8605974274_3e18055313_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Andrei D",
+    "page": "https://www.flickr.com/photos/doktoroff/8605974274",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذه الفاكهة الاستوائية البنفسجية؟",
+   "o": [
+    "مانجوستين",
+    "باشن فروت",
+    "دراجون فروت",
+    "رامبوتان"
+   ],
+   "image": "/closeup/cl_b_066.jpg",
+   "credit": {
+    "title": "Mangosteen - mangosteen",
+    "file": "https://farm2.staticflickr.com/5026/5675076652_a2c8c46cc6_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "John Walker",
+    "page": "https://www.flickr.com/photos/whatcouldgowrong/5675076652",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "قشرة أي ثمرة هذه؟",
+   "o": [
+    "أفوكادو",
+    "ليمون",
+    "جوافة",
+    "كمثرى"
+   ],
+   "image": "/closeup/cl_b_067.jpg",
+   "credit": {
+    "title": "Avocado - avocado",
+    "file": "https://c1.staticflickr.com/4/3248/3114503026_5b10bef439_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "olle svensson",
+    "page": "https://www.flickr.com/photos/ollesvensson/3114503026",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "مكسرات في قشرتها المثقّبة، فما هي؟",
+   "o": [
+    "لوز",
+    "جوز",
+    "بندق",
+    "كستناء"
+   ],
+   "image": "/closeup/cl_b_068.jpg",
+   "credit": {
+    "title": "Almonds in shell - Go nuts for them Project 365(3) Day 340",
+    "file": "https://farm5.staticflickr.com/7141/6712993049_0e21f04fd8_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Keith Williamson",
+    "page": "https://www.flickr.com/photos/elwillo/6712993049",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "أي خضار له هذه الأضلاع والزغب الخفيف؟",
+   "o": [
+    "بامية",
+    "خيار",
+    "كوسا",
+    "فاصوليا"
+   ],
+   "image": "/closeup/cl_b_069.jpg",
+   "credit": {
+    "title": "Okra - Okra",
+    "file": "https://farm1.staticflickr.com/7077/7163983339_0ba82b9068_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "NatalieMaynor",
+    "page": "https://www.flickr.com/photos/nataliemaynor/7163983339",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "عروق داكنة على سطح فاتح، فما هذا؟",
+   "o": [
+    "جبن أزرق",
+    "رخام أبيض",
+    "خزف صيني",
+    "حجر جيري"
+   ],
+   "image": "/closeup/cl_b_070.jpg",
+   "credit": {
+    "title": "Blue cheese - Cheeses",
+    "file": "https://farm2.staticflickr.com/4073/4935996570_09644aec70_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Smabs Sputzer",
+    "page": "https://www.flickr.com/photos/10413717@N08/4935996570",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "حراشف خضراء متراكبة، فلأي خضار هي؟",
+   "o": [
+    "خرشوف",
+    "ملفوف",
+    "هليون",
+    "كراث"
+   ],
+   "image": "/closeup/cl_b_071.jpg",
+   "credit": {
+    "title": "Artichoke - Green Patterns",
+    "file": "https://farm6.staticflickr.com/8452/7891654624_08b45a1bd3_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Damian Gadal",
+    "page": "https://www.flickr.com/photos/23024164@N06/7891654624",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "لأي آلة نفخ هذه المفاتيح؟",
+   "o": [
+    "ساكسفون",
+    "ترومبيت",
+    "ترومبون",
+    "هارمونيكا"
+   ],
+   "image": "/closeup/cl_b_072.jpg",
+   "credit": {
+    "title": "Saxophone keys - WG-AS670M",
+    "file": "https://farm5.staticflickr.com/5178/5405992876_79de9c0a54_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "wega-musikinstrumente",
+    "page": "https://www.flickr.com/photos/wega-musikinstrumente/5405992876",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "جزء من أي آلة نفخ هذا؟",
+   "o": [
+    "ترومبيت",
+    "ترومبون",
+    "ساكسفون",
+    "كلارينيت"
+   ],
+   "image": "/closeup/cl_b_073.jpg",
+   "credit": {
+    "title": "Trumpet valves - Church Trumpet",
+    "file": "https://farm3.staticflickr.com/3495/3771744077_0fd8968ed9_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jamie",
+    "page": "https://www.flickr.com/photos/jamiesrabbits/3771744077",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "لأي آلة موسيقية هذه الطيّات الملوّنة؟",
+   "o": [
+    "أكورديون",
+    "قانون",
+    "هارب",
+    "إكسيليفون"
+   ],
+   "image": "/closeup/cl_b_074.jpg",
+   "credit": {
+    "title": "Accordion bellows - sanfona",
+    "file": "https://farm4.staticflickr.com/3299/3414483730_c6f169a2a9_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jean Marconi",
+    "page": "https://www.flickr.com/photos/jmarconi/3414483730",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "أنابيب أي آلة موسيقية هذه؟",
+   "o": [
+    "أرغن",
+    "هارب",
+    "بيانو",
+    "إكسيليفون"
+   ],
+   "image": "/closeup/cl_b_075.jpg",
+   "credit": {
+    "title": "Pipe organ - Pipe-tacular",
+    "file": "https://c7.staticflickr.com/3/2228/1508927611_a1594f072d_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Patrick Quinn-Graham",
+    "page": "https://www.flickr.com/photos/pftqg/1508927611",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذا الشيء ذو الحافة الجلدية المبطّنة؟",
+   "o": [
+    "سماعة رأس",
+    "مقعد دراجة",
+    "حقيبة يد",
+    "حذاء رياضي"
+   ],
+   "image": "/closeup/cl_b_076.jpg",
+   "credit": {
+    "title": "Headphone cushion - step 1",
+    "file": "https://c2.staticflickr.com/7/6033/6243439339_bb80c5d5f7_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "mrausche",
+    "page": "https://www.flickr.com/photos/68653479@N07/6243439339",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذا السطح الأصفر المليء بالمسام؟",
+   "o": [
+    "إسفنجة تنظيف",
+    "قطعة جبن",
+    "شريحة أناناس",
+    "حجر بركاني"
+   ],
+   "image": "/closeup/cl_b_077.jpg",
+   "credit": {
+    "title": "Dish sponge - Dish Sponge",
+    "file": "https://farm7.staticflickr.com/3047/2381407069_fdb91da68f_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "the Original Muddog",
+    "page": "https://www.flickr.com/photos/brycecollier/2381407069",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما اسم هذه القطعة من المركبة؟",
+   "o": [
+    "قرص فرامل",
+    "غطاء محرك",
+    "عمود توازن",
+    "مضخة وقود"
+   ],
+   "image": "/closeup/cl_b_078.jpg",
+   "credit": {
+    "title": "Brake disc - Disk Brake",
+    "file": "https://farm8.staticflickr.com/7424/11688661754_f186e2f8d2_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Dustin Iskandar",
+    "page": "https://www.flickr.com/photos/63258847@N02/11688661754",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذه الصفائح المعدنية المتراصّة؟",
+   "o": [
+    "تروس دراجة",
+    "سوار ساعة",
+    "شفرات مروحة",
+    "مصفاة مطبخ"
+   ],
+   "image": "/closeup/cl_b_079.jpg",
+   "credit": {
+    "title": "Bicycle cassette - Dura Ace 12-27 10 speed cassette",
+    "file": "https://c2.staticflickr.com/4/3389/3326859105_fbd87be81d_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "John Rees",
+    "page": "https://www.flickr.com/photos/jrees/3326859105",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذا الجهاز ذو السطح اللامع والذراع؟",
+   "o": [
+    "هارد ديسك",
+    "مشغّل أسطوانات",
+    "ساعة حائط",
+    "ميزان مطبخ"
+   ],
+   "image": "/closeup/cl_b_080.jpg",
+   "credit": {
+    "title": "Hard disk drive - disque dur - hard disk",
+    "file": "https://c8.staticflickr.com/3/2632/3889737939_54223cae85_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "abdallahh",
+    "page": "https://www.flickr.com/photos/husseinabdallah/3889737939",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما المادة الظاهرة في هذه اللقطة؟",
+   "o": [
+    "جلد طبيعي",
+    "فلين مضغوط",
+    "خشب محروق",
+    "طين متشقق"
+   ],
+   "image": "/closeup/cl_b_081.jpg",
+   "credit": {
+    "title": "Leather - leather textures",
+    "file": "https://c3.staticflickr.com/7/6187/6040448931_0f53339169_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "bm.iphone",
+    "page": "https://www.flickr.com/photos/bmiphone/6040448931",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذه القطع المتراصّة المستخدمة في البناء؟",
+   "o": [
+    "قرميد أسقف",
+    "طوب زجاجي",
+    "بلاط رخام",
+    "ألواح جبس"
+   ],
+   "image": "/closeup/cl_b_082.jpg",
+   "credit": {
+    "title": "Roof tiles - Roofing tiles / 瓦(かわら)",
+    "file": "https://c1.staticflickr.com/4/3088/2462494423_7a84e5b607_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "TANAKA Juuyoh (田中十洋)",
+    "page": "https://www.flickr.com/photos/tanaka_juuyoh/2462494423",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "نقاط حمراء مضيئة، فما هذا الشيء؟",
+   "o": [
+    "إشارة مرور",
+    "شاشة هاتف",
+    "سخّان كهربائي",
+    "لوحة مفاتيح"
+   ],
+   "image": "/closeup/cl_b_083.jpg",
+   "credit": {
+    "title": "LED traffic light - Lamparas a Leds fabricadas en la compañia.",
+    "file": "https://c8.staticflickr.com/3/2588/4057519523_6337edb722_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Alexander Salas",
+    "page": "https://www.flickr.com/photos/alexandersalas/4057519523",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذا الجزء الدائري اللامع؟",
+   "o": [
+    "مكبّر صوت",
+    "غطاء قدر",
+    "عدسة كاميرا",
+    "قرص مدمج"
+   ],
+   "image": "/closeup/cl_b_084.jpg",
+   "credit": {
+    "title": "Loudspeaker cone - speaker",
+    "file": "https://farm1.staticflickr.com/2606/4118542329_b974a5b94c_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Geoffrey Fairchild",
+    "page": "https://www.flickr.com/photos/gcfairch/4118542329",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذه القطع الشفافة الصغيرة؟",
+   "o": [
+    "دبابيس تثبيت",
+    "مكعبات ثلج",
+    "أزرار قمصان",
+    "كرات زجاجية"
+   ],
+   "image": "/closeup/cl_b_085.jpg",
+   "credit": {
+    "title": "Push pins - Push Pins Scattered on Black",
+    "file": "https://c1.staticflickr.com/8/7209/6952156129_972c15b1f0_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Ano Lobb",
+    "page": "https://www.flickr.com/photos/27384147@N02/6952156129",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "جزء من أي شيء نراه في الشوارع هذا؟",
+   "o": [
+    "صنبور إطفاء",
+    "صندوق بريد",
+    "عمود إنارة",
+    "عدّاد مواقف"
+   ],
+   "image": "/closeup/cl_b_086.jpg",
+   "credit": {
+    "title": "Fire hydrant - hydrant",
+    "file": "https://farm6.staticflickr.com/3549/3351207312_d38916e446_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "shalbs",
+    "page": "https://www.flickr.com/photos/shalbs/3351207312",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما هذا الجسم الصدئ؟",
+   "o": [
+    "رأس برغي",
+    "مقبض باب",
+    "غطاء قارورة",
+    "حلقة سلسلة"
+   ],
+   "image": "/closeup/cl_b_087.jpg",
+   "credit": {
+    "title": "Rusty bolt - Rusty bolt",
+    "file": "https://c2.staticflickr.com/4/3293/3423919126_216572de4d_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Glen Edelson",
+    "page": "https://www.flickr.com/photos/glenirah/3423919126",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "لأي جهاز منزلي هذا الجزء؟",
+   "o": [
+    "موقد غاز",
+    "غسالة ملابس",
+    "مكنسة كهربائية",
+    "مكواة بخار"
+   ],
+   "image": "/closeup/cl_b_088.jpg",
+   "credit": {
+    "title": "Gas burner - Stove Hack",
+    "file": "https://farm8.staticflickr.com/5526/12335532164_5baf52f03f_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Kyle Van Horn",
+    "page": "https://www.flickr.com/photos/kvh/12335532164",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "شفرات أي آلة هذه؟",
+   "o": [
+    "محرك طائرة",
+    "مروحة سقف",
+    "خلاط مطبخ",
+    "طاحونة هواء"
+   ],
+   "image": "/closeup/cl_b_089.jpg",
+   "credit": {
+    "title": "Jet engine - IMGP0053.JPG",
+    "file": "https://c1.staticflickr.com/1/226/506329516_9e969950f5_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Ged Carroll",
+    "page": "https://www.flickr.com/photos/renaissancechambara/506329516",
+    "needs_attribution": true
+   }
+  },
+  {
+   "points": 600,
+   "q": "ما الشيء الزجاجي الظاهر عن قرب؟",
+   "o": [
+    "مصباح سيارة",
+    "عدسة كاميرا",
+    "نظارة سباحة",
+    "منظار بحري"
+   ],
+   "image": "/closeup/cl_b_090.jpg",
+   "credit": {
+    "title": "Car headlight - Porsche Boxster (987) headlights",
+    "file": "https://farm6.staticflickr.com/469/18691936441_1ff63259e4_o.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Yahya S.",
+    "page": "https://www.flickr.com/photos/128326674@N06/18691936441",
+    "needs_attribution": true
+   }
+  }
+ ]
+}
