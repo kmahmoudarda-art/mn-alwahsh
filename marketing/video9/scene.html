@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#fff;font-family:'Cairo',sans-serif}
+#root{position:absolute;left:0;top:0;width:960px;height:540px;transform:scale(2);transform-origin:0 0;background:#fff;overflow:hidden;direction:rtl}
+/* header — QuestionModal header */
+#hdr{position:absolute;left:0;right:0;top:0;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;border-bottom:3px solid #CC0000;background:#fff;box-shadow:0 2px 12px rgba(204,0,0,.15)}
+#hdr .cat{font-weight:800;color:#CC0000;font-size:17px;line-height:1.3}
+#hdr .pts{font-family:'Tajawal';color:#666;font-size:13px;font-weight:600;line-height:1.2}
+#hdr .tn{font-weight:700;font-size:14px;color:#1a1a1a;text-align:left}
+#hdr .x{width:32px;height:32px;border-radius:50%;background:#f5f5f5;border:1px solid #e0e0e0;display:flex;align-items:center;justify-content:center;color:#bbb;margin-right:0}
+#hdrL{display:flex;align-items:center;gap:8px}
+#timer{position:absolute;left:50%;top:5px;width:46px;height:46px;margin-left:-23px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px}
+#timer svg{position:absolute;inset:0}
+/* score bar — ScoreBar TeamScore cards */
+#score{position:absolute;left:0;right:0;top:66px;height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;gap:12px}
+.card{position:relative;width:330px;height:78px;border-radius:16px;background:#fff;overflow:visible;box-shadow:0 2px 12px rgba(0,0,0,.45)}
+.card .in{position:absolute;inset:0;border-radius:16px;overflow:hidden;background:#fff}
+.card .bar{height:5px;background:#e5e5e5}
+.card .nm{font-size:14px;font-weight:700;color:#555;padding:6px 14px 0;line-height:1.4}
+.card .nm i{font-style:normal;font-size:10px;margin-right:4px}
+.card .sc{font-size:42px;font-weight:900;line-height:1.05;padding:0 14px;color:#1a1a1a;display:inline-block;transform-origin:50% 60%}
+#cardR{text-align:right}#cardB{text-align:left}
+#centre{display:flex;flex-direction:column;align-items:center;gap:2px;color:#FF4444;font-weight:900;font-size:11px;letter-spacing:2px;text-shadow:0 0 6px #f00}
+#crown{position:absolute;left:50%;top:-34px;width:56px;height:44px;margin-left:-28px;opacity:0;transform-origin:50% 100%}
+/* question */
+#qwrap{position:absolute;left:0;right:0;top:158px;height:112px;display:flex;align-items:center;justify-content:center;padding:0 40px}
+#q{font-weight:800;color:#1a1a1a;font-size:27px;line-height:1.65;text-align:right;direction:rtl}
+/* options 2x2 */
+#opts{position:absolute;left:12px;right:12px;top:282px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 10px}
+.opt{position:relative;height:60px;border-radius:10px;padding:6px 14px;font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:flex-end;gap:10px;direction:rtl;text-align:right;background:#f8f8f8;border:1.5px solid #e0e0e0;color:#1a1a1a;opacity:0}
+.opt .k{font-weight:800;flex-shrink:0;color:hsl(45 90% 42%)}
+.opt .v{flex:1}
+.badge{position:absolute;left:12px;top:50%;width:38px;height:38px;margin-top:-19px;opacity:0;transform-origin:50% 50%}
+#conf{position:absolute;inset:0;pointer-events:none}
+#conf div{position:absolute;left:0;top:0;width:8px;height:12px;border-radius:2px}
+#fly{direction:ltr;unicode-bidi:isolate;position:absolute;left:0;top:0;font-weight:900;font-size:44px;color:#15a34a;text-shadow:0 0 14px rgba(34,197,94,.7),0 2px 0 #fff,0 0 2px #fff;opacity:0;white-space:nowrap}
+</style></head><body>
+<div id="root">
+ <div id="hdr">
+  <div><p class="cat">كرة القدم</p><p class="pts">600 نقطة</p></div>
+  <div id="timer"><svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="20" fill="none" stroke="#e5e5e5" stroke-width="3"/><circle id="ring" cx="23" cy="23" r="20" fill="none" stroke="#4ade80" stroke-width="4" stroke-linecap="round" transform="rotate(-90 23 23)"/></svg><span id="tnum">15</span></div>
+  <div id="hdrL"><p class="tn" id="tname">الأب</p><div class="x"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 2L12 12M12 2L2 12" stroke="#bbb" stroke-width="2" stroke-linecap="round"/></svg></div></div>
+ </div>
+ <div id="score">
+  <div class="card" id="cardR"><div class="in"><div class="bar" id="barR"></div><p class="nm" id="nmR" style="color:#8B0000">الأب <i style="color:#CC0000">● دورهم</i></p><span class="sc" id="scR" style="color:#8B0000">0</span></div></div>
+  <div id="centre"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 5px #f00)"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg><span>من الوحش</span></div>
+  <div class="card" id="cardB"><svg id="crown" viewBox="0 0 56 44"><path d="M4 38 L2 12 L16 24 L28 4 L40 24 L54 12 L52 38 Z" fill="#FFD700" stroke="#b8860b" stroke-width="3" stroke-linejoin="round"/><rect x="4" y="38" width="48" height="6" rx="2" fill="#e6b800" stroke="#b8860b" stroke-width="2"/><circle cx="28" cy="8" r="3" fill="#ff3b3b"/><circle cx="3" cy="12" r="3" fill="#ff3b3b"/><circle cx="53" cy="12" r="3" fill="#ff3b3b"/></svg><div class="in"><div class="bar" id="barB"></div><p class="nm" id="nmB">الابن</p><span class="sc" id="scB">0</span></div></div>
+ </div>
+ <div id="qwrap"><p id="q">ما الفريق الذي قلب تأخره 0–4 إلى فوز 6–1 أمام باريس 2017؟</p></div>
+ <div id="opts">
+  <div class="opt" id="o0"><span class="k">أ.</span><span class="v">ريال مدريد</span><svg class="badge" id="b0" viewBox="0 0 38 38"><circle cx="19" cy="19" r="18" fill="#ef4444" stroke="#fff" stroke-width="2.5"/><path d="M12 12L26 26M26 12L12 26" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg></div>
+  <div class="opt" id="o1"><span class="k">ب.</span><span class="v">برشلونة</span><svg class="badge" id="b1" viewBox="0 0 38 38"><circle cx="19" cy="19" r="18" fill="#22c55e" stroke="#fff" stroke-width="2.5"/><path d="M10 20L17 27L28 12" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="opt" id="o2"><span class="k">ج.</span><span class="v">بايرن ميونخ</span></div>
+  <div class="opt" id="o3"><span class="k">د.</span><span class="v">تشيلسي</span></div>
+ </div>
+ <div id="conf"></div>
+ <div id="fly">+600</div>
+</div>
+<script>
+const $=id=>document.getElementById(id),clamp=x=>Math.min(1,Math.max(0,x)),prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const eo=x=>1-Math.pow(1-x,3);
+const MODE=location.hash.replace('#','')||'q';
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const COLS=['#ff3b3b','#ffcf3d','#22c55e','#1a6fff','#ff7ad9','#ff9f1a'];
+const P=[];for(let i=0;i<70;i++){const d=document.createElement('div');d.style.background=COLS[i%6];$('conf').appendChild(d);
+ const ang=-Math.PI/2+(rnd()-.5)*2.6,sp=150+rnd()*260;P.push({d,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp,r0:rnd()*360,rv:(rnd()-.5)*900,x0:480+(rnd()-.5)*160,y0:312,dl:rnd()*.25});}
+const opt=['o0','o1','o2','o3'];
+function setCard(id,active,red,t){ // active glow like activeCardGlow*
+ const el=$(id),c=red?['204,0,0','255,34,34','#CC0000','#FF2222']:['26,111,255','68,136,255','#1a6fff','#4488ff'];
+ const k=.5+.5*Math.sin(t*2*Math.PI/1.6);
+ el.style.boxShadow=active?`0 0 0 ${2.5+k*.5}px ${k>.5?c[3]:c[2]}, 0 ${4+2*k}px ${24+8*k}px rgba(${c[0]},${.35+.15*k})`:'0 2px 12px rgba(0,0,0,.45)';
+ const bar=$(red?'barR':'barB');
+ bar.style.background=active?(red?'linear-gradient(90deg,#8B0000,#FF0000,#CC0000,#FF0000,#8B0000)':'linear-gradient(90deg,#0033aa,#4488ff,#1a6fff,#4488ff,#0033aa)'):'#e5e5e5';
+ bar.style.backgroundSize=active?'300% 100%':'auto';
+ bar.style.backgroundPosition=active?`${200-400*((t/2.5)%1)}% center`:'0 0';
+}
+window.renderAt=function(t){
+ const rev=MODE==='r';
+ // timer: q screen 15→9 over 6s; reveal continues from 9 and freezes at 1.3s
+ const el=rev?6+Math.min(t,1.3):t, rem=Math.max(0,15-el);
+ const col=rem<=5?'#f87171':rem<=10?'#facc15':'#4ade80';
+ $('ring').setAttribute('stroke',col);
+ const C=2*Math.PI*20;$('ring').setAttribute('stroke-dasharray',C);$('ring').setAttribute('stroke-dashoffset',C*(1-rem/15));
+ $('tnum').textContent=Math.ceil(rem-1e-6);$('tnum').style.color=col;
+ const ph=(el%1);$('timer').style.transform=`scale(${1+.08*Math.max(0,1-ph/.15)*(rev&&t>1.3?0:1)})`;
+ $('timer').style.background=col+'15';$('timer').style.borderRadius='50%';
+ // question + options intro
+ const qa=eo(prog(rev?99:t,0.1,0.65));
+ $('qwrap').style.opacity=rev?1:qa;$('qwrap').style.transform=rev?'none':`translateY(${(1-qa)*18}px)`;
+ opt.forEach((id,i)=>{const e=$(id);const s=rev?1:eb(prog(t,1.0+i*.55,1.6+i*.55));
+  e.style.opacity=rev?1:clamp(s*1.4);e.style.transform=rev?'':`translateX(${(1-s)*-60}px) scale(${.92+.08*s})`;});
+ // teams / scores
+ let sonScore=0,fatherActive=true,sonActive=false;
+ if(!rev){setCard('cardR',true,true,t);setCard('cardB',false,false,t);}
+ if(rev){
+  fatherActive=t<1.3;sonActive=t>=1.3;
+  // father wrong pick
+  const o0=$('o0'),o1=$('o1');
+  if(t>=.5){const a=t-.5,sh=a<.55?Math.sin(a*60)*10*(1-a/.55):0;
+   o0.style.background='rgba(239,68,68,0.12)';o0.style.border='2px solid #ef4444';o0.style.color='#991b1b';o0.querySelector('.k').style.color='rgb(185,28,28)';o0.querySelector('.k').textContent='أ. ✗';
+   o0.style.transform=`translateX(${sh}px)`;o0.style.boxShadow=`0 0 ${14*Math.max(0,1-a/.8)}px rgba(239,68,68,.7)`;
+   const bs=eb(prog(t,.5,.8));$('b0').style.opacity=clamp(bs*2);$('b0').style.transform=`scale(${bs}) rotate(${(1-bs)*-40}deg)`;
+   ['o2','o3'].forEach(i=>{const e=$(i);const d=prog(t,.5,.8);e.style.background=`rgb(${248-3*d},${248-3*d},${248-3*d})`;e.style.color=`rgb(${26+110*d},${26+110*d},${26+110*d})`;});
+  }
+  if(t>=1.3){const a=t-1.3,g=.5+.5*Math.sin(a*7);
+   o1.style.background='rgba(34,197,94,0.15)';o1.style.border='2px solid #22c55e';o1.style.color='#15803d';o1.querySelector('.k').style.color='#CC0000';
+   o1.style.boxShadow=`0 0 ${14+22*g}px rgba(34,197,94,${.45+.25*g}), 0 0 ${40*g}px rgba(34,197,94,.35)`;
+   const pop=1+.05*Math.sin(prog(a,0,.5)*Math.PI);o1.style.transform=`scale(${pop})`;
+   const bs=eb(prog(t,1.3,1.65));$('b1').style.opacity=clamp(bs*2);$('b1').style.transform=`scale(${bs})`;
+  }
+  // +600 fly: from option ب centre to son's score
+  const f=$('fly'),fa=prog(t,1.55,2.3);
+  if(fa>0&&fa<1){const x0=275,y0=312,x1=118,y1=118;const e=fa<.5?eo(fa/.5)*.0+fa:fa; const k=fa*fa*(3-2*fa);
+   const cx=(x0+x1)/2-30,cy=Math.min(y0,y1)-40; const bx=(1-k)*(1-k)*x0+2*(1-k)*k*cx+k*k*x1, by=(1-k)*(1-k)*y0+2*(1-k)*k*cy+k*k*y1;
+   const s=1.5-.6*k; f.style.opacity=fa<.1?fa/.1:fa>.9?(1-fa)/.1:1;
+   f.style.transform=`translate(${bx-60}px,${by-30}px) scale(${s})`;}
+  else f.style.opacity=0;
+  const ca=prog(t,2.2,2.75);sonScore=Math.round(600*eo(ca));
+  const hit=t>=2.3?Math.max(0,1-(t-2.3)/.45):0;
+  $('scB').style.transform=`scale(${1+.35*hit})`;$('scB').style.color=hit>0?'#1a6fff':'#0044cc';
+  setCard('cardR',false,true,t);setCard('cardB',sonActive,false,t);
+  // crown
+  const cr=$('crown'),cs=prog(t,2.7,3.2);
+  if(cs>0){const b=eb(cs);cr.style.opacity=clamp(cs*4);cr.style.transform=`translateY(${(1-b)*-40}px) rotate(${-12*(1-b)+Math.sin(t*3)*2}deg) scale(${.4+.6*b})`;}else cr.style.opacity=0;
+  // confetti
+  P.forEach(p=>{const a=t-1.4-p.dl;if(a<0||a>2.2){p.d.style.opacity=0;return;}
+   const x=p.x0+p.vx*a,y=p.y0+p.vy*a+260*a*a;p.d.style.opacity=a>1.7?(2.2-a)/.5:1;
+   p.d.style.transform=`translate(${x}px,${y}px) rotate(${p.r0+p.rv*a}deg) scaleY(${Math.abs(Math.cos(a*9+p.r0))})`;});
+ }else{P.forEach(p=>p.d.style.opacity=0);}
+ // names / turn labels
+ $('nmR').innerHTML=fatherActive?'الأب <i style="color:#CC0000">● دورهم</i>':'الأب';
+ $('nmR').style.color=fatherActive?'#8B0000':'#555';
+ $('nmB').innerHTML=sonActive?'الابن <i style="color:#1a6fff">● دورهم</i>':'الابن';
+ $('nmB').style.color=sonActive?'#0044cc':'#555';
+ $('tname').textContent=sonActive?'الابن':'الأب';
+ $('scR').textContent=0;$('scB').textContent=sonScore;
+ $('scR').style.color=fatherActive?'#8B0000':'#1a1a1a';if(!(rev&&t>=2.3))$('scB').style.color=sonActive?'#0044cc':'#1a1a1a';
+};
+document.fonts.ready.then(()=>{window.READY=true});
+</script></body></html>

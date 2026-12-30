@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:'Cairo',sans-serif}
+#cap{position:absolute;left:60px;right:60px;direction:rtl;text-align:center;color:#fff;font:900 84px/1.3 'Cairo';opacity:0;paint-order:stroke;-webkit-text-stroke:8px #000;text-shadow:0 6px 0 #000}
+#cap b{color:#ffd23f}
+#lb{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,#3a0610 0%,#12040a 55%,#080206 100%);opacity:0;direction:rtl}
+#lb .title{position:absolute;top:110px;left:0;right:0;text-align:center;color:#fff;font:900 70px 'Cairo'}
+#lb .sub{position:absolute;top:210px;left:0;right:0;text-align:center;color:#ff7a86;font:700 40px 'Cairo'}
+.row{position:absolute;left:70px;right:70px;height:132px;border-radius:30px;background:linear-gradient(90deg,#1b0710,#22070f);border:2px solid #4a1520;display:flex;align-items:center;direction:ltr;padding:0 34px;opacity:0}
+.row .sc{font:900 64px 'Cairo';color:#ffd23f;width:230px;text-align:left}
+.row .gm{font:600 36px 'Cairo';color:#a9a0a4;width:150px;text-align:left}
+.row .nm{flex:1;text-align:right;font:800 46px 'Cairo';color:#fff;letter-spacing:0}
+.row .rk{width:90px;text-align:center;font:900 56px 'Cairo';color:#ff7a86}
+.row.first{border-color:#ffd23f;background:linear-gradient(90deg,#3a2a06,#2a1a05)}
+.row.first .in{display:flex;align-items:center;width:100%;filter:blur(14px)}
+.row.first .tag{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font:900 54px 'Cairo';color:#fff;direction:rtl;text-shadow:0 0 14px #000}
+.row .in{display:flex;align-items:center;width:100%}
+#end{position:absolute;inset:0;background:#0a0a0d;opacity:0;direction:rtl}
+#end .c{position:absolute;left:0;right:0;text-align:center;color:#fff;opacity:0}
+#end img{position:absolute;left:50%;top:150px;width:520px;margin-left:-260px;opacity:0}
+.pill{position:absolute;left:150px;right:150px;height:92px;border-radius:50px;border:3px solid #c4223a;background:#16050a;color:#fff;font:800 42px 'Cairo';display:flex;align-items:center;justify-content:center;opacity:0;direction:rtl}
+.pill.ig{background:linear-gradient(90deg,#8a3ab9,#e95950,#fccc63);border:none}
+.pill .ltr{direction:ltr;unicode-bidi:isolate}
+</style></head><body>
+<div id="lb">
+ <div class="title">🏆 التحدي الفردي</div>
+ <div class="sub">متصدّرو هذا الأسبوع</div>
+ <div class="row first" id="r0" style="top:310px"><div class="in"><div class="sc">00,000</div><div class="gm">00/90</div><div class="nm">••••••••</div><div class="rk">1</div></div><div class="tag">👑 المركز الأول</div></div>
+ <div class="row" id="r1" style="top:470px"><div class="in"><div class="sc">14,390</div><div class="gm">38/90</div><div class="nm">madaweed</div><div class="rk">🥈</div></div></div>
+ <div class="row" id="r2" style="top:630px"><div class="in"><div class="sc">14,084</div><div class="gm">36/90</div><div class="nm">mohamadhnihin</div><div class="rk">🥉</div></div></div>
+ <div class="row" id="r3" style="top:790px"><div class="in"><div class="sc">13,562</div><div class="gm">36/90</div><div class="nm">farahwalid</div><div class="rk">4</div></div></div>
+ <div class="row" id="r4" style="top:950px"><div class="in"><div class="sc">13,441</div><div class="gm">37/90</div><div class="nm">batoolkhaled1999</div><div class="rk">5</div></div></div>
+ <div class="row" id="r5" style="top:1110px"><div class="in"><div class="sc">9,900</div><div class="gm">30/90</div><div class="nm">mohammedarda911</div><div class="rk">6</div></div></div>
+ <div class="row" id="r6" style="top:1270px;border-style:dashed;border-color:#ffd23f"><div class="in"><div class="sc" style="color:#fff">؟؟؟</div><div class="gm"></div><div class="nm" style="font-size:46px;color:#ffd23f;direction:rtl;letter-spacing:0">مكانك هون؟ 👀</div><div class="rk">؟</div></div></div>
+</div>
+<div id="end">
+ <img id="e_logo" src="logo_t.png">
+ <div class="c" id="e1" style="top:760px;font:900 58px/1.3 'Cairo'">التحدي الفردي: الفائز كل أسبوع<br>بياخد <span style="color:#ffd23f">كل الفئات مجاناً 🎁</span></div>
+ <div class="c" id="e2" style="top:1010px;font:700 38px 'Cairo';color:#ddd">ابحث عن «من الوحش» في المتجر</div>
+ <div class="pill" id="p1" style="top:1090px">آيفون · آب ستور 🍎</div>
+ <div class="pill" id="p2" style="top:1200px">أندرويد · جوجل بلاي 🤖</div>
+ <div class="pill" id="p3" style="top:1310px">المتصفح · <span class="ltr">mnalwahsh.com</span> 🌐</div>
+ <div class="pill ig" id="p4" style="top:1420px">إنستغرام · <span class="ltr">@mnalwahsh</span> 📸</div>
+ <div class="c" id="e3" style="top:1580px;font:800 46px 'Cairo';color:#ffd23f">الرابط في أول تعليق 👇</div>
+</div>
+<div id="cap"></div>
+<script>
+const $=id=>document.getElementById(id);
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const CAPS=[
+ [0.3,3.9,'تحدي الأسبوع بدأ! 🔥<br>مين رح يكون <b>الأول</b>؟',1560],
+ [4.2,8.6,'العب <b>التحدي الفردي</b><br>وتصدّر! 🏆',1600],
+ [8.8,11.7,'مين رح ياخد <b>المركز الأول</b>؟ 👑',1640],
+ [12.2,16.2,'الأول نهاية الأسبوع<br>= <b>كل الفئات مجاناً</b> 🎁',1560]
+];
+window.renderAt=function(t){
+  // leaderboard 4.0 - 12.0
+  const lb=$('lb');
+  let lo = clamp((t-3.9)/0.2,0,1)*(1-clamp((t-11.8)/0.2,0,1));
+  lb.style.opacity=lo;
+  const starts=[4.5,4.9,5.3,5.7,6.1,6.5,7.2];
+  ['r0','r1','r2','r3','r4','r5','r6'].forEach((id,i)=>{
+    const a=ease((t-starts[i])/0.35); const el=$(id);
+    el.style.opacity=a; el.style.transform=`translateX(${(1-a)*140}px)`;
+  });
+  $('r0').style.boxShadow=`0 0 ${30+20*Math.sin(t*5)}px rgba(255,210,63,${0.35+0.2*Math.sin(t*5)})`;
+  $('r6').style.transform=`translateX(${(1-ease((t-7.2)/0.35))*140}px) scale(${1+0.03*Math.sin(t*6)})`;
+  // captions
+  const cap=$('cap'); let cur=null; for(const c of CAPS) if(t>=c[0]&&t<c[1]) cur=c;
+  if(cur){const a=clamp((t-cur[0])/0.22,0,1), b=clamp((cur[1]-t)/0.18,0,1);
+    cap.innerHTML=cur[2]; cap.style.opacity=Math.min(a,b); cap.style.top=cur[3]+'px';
+    cap.style.transform=`scale(${0.85+0.15*ease((t-cur[0])/0.3)})`;} else cap.style.opacity=0;
+  // end 16.4 - 20
+  const e=$('end'); e.style.opacity=ease((t-16.4)/0.3);
+  $('e_logo').style.opacity=ease((t-16.7)/0.3);
+  $('e1').style.opacity=ease((t-17.0)/0.3);
+  $('e2').style.opacity=ease((t-17.4)/0.3);
+  ['p1','p2','p3','p4'].forEach((id,i)=>{const a=ease((t-(17.6+i*0.3))/0.25);const el=$(id);el.style.opacity=a;el.style.transform=`translateY(${(1-a)*30}px)`;});
+  $('e3').style.opacity=ease((t-18.9)/0.3);
+};
+window.READY=true; renderAt(0);
+</script></body></html>

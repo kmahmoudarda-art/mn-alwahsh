@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:'Cairo',sans-serif;color:#fff}
+.t{font-weight:900;text-shadow:0 6px 0 rgba(0,0,0,.6),0 0 36px rgba(0,0,0,.9);-webkit-text-stroke:3px rgba(0,0,0,.7);paint-order:stroke fill}
+#caps{position:absolute;inset:0}
+.cap{position:absolute;left:60px;width:960px;top:1500px;height:300px;display:none;align-items:center;justify-content:center;text-align:center;font-size:92px;line-height:1.25;flex-wrap:wrap;align-content:center}
+.cap.big{font-size:112px}
+.w{display:inline-block;margin:0 12px;opacity:0;transform-origin:50% 70%;white-space:nowrap}
+.gr{color:#b6ff3a;text-shadow:0 0 30px #ffb41f,0 0 60px #ffb41f,0 6px 0 #3a4a00}
+.gold{color:#ffcf3d}
+#ring{position:absolute;left:440px;top:1290px;width:200px;height:200px;opacity:0}
+#conf{position:absolute;inset:0;overflow:hidden}
+#conf div{position:absolute;width:20px;height:30px;border-radius:4px;left:0;top:0}
+#end{position:absolute;inset:0;opacity:0;display:none;background:radial-gradient(ellipse at 50% 40%,#2a0000 0%,#150000 50%,#050000 100%)}
+#end .vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 50%,rgba(0,0,0,.65) 100%)}
+.a{position:absolute;white-space:nowrap}
+#logo{left:155px;top:110px;width:770px;height:490px;filter:drop-shadow(0 0 25px #f00) drop-shadow(0 0 60px #a00);transform-origin:50% 50%}
+.pill{position:absolute;left:90px;width:900px;text-align:center;white-space:nowrap;font-size:50px;line-height:1.2;padding:16px 10px;border-radius:80px;border:3px solid #ff6a6a;background:linear-gradient(#e00000,#900000);box-shadow:0 0 30px rgba(255,0,0,.4)}
+</style></head><body>
+<div id="caps"></div>
+<div id="conf"></div>
+<div id="end"><div class="vig"></div>
+ <img id="logo" class="a" src="logo_t.png">
+ <div class="a t" id="h1" style="left:40px;width:1000px;text-align:center;top:650px;font-size:60px;line-height:1.3">متوفرة الحين على آيفون وأندرويد</div>
+ <div class="a t" id="h2" style="left:40px;width:1000px;text-align:center;top:745px;font-size:46px;font-weight:800;color:#ffd0d0">ابحث عن «من الوحش» في المتجر</div>
+ <div class="pill t" id="p1" style="top:870px">🍎 آيفون · آب ستور</div>
+ <div class="pill t" id="p2" style="top:1005px">🤖 أندرويد · جوجل بلاي</div>
+ <div class="pill t" id="p3" style="top:1140px;background:linear-gradient(#222,#000)">🌐 المتصفح · mnalwahsh.com</div>
+ <div class="pill t" id="p4" style="top:1275px;border-color:#ffb3e6;background:linear-gradient(45deg,#7b2ff7,#d62976 55%,#ff9a3c)">📸 إنستغرام · <bdi dir="ltr" style="unicode-bidi:isolate">@mnalwahsh</bdi></div>
+ <div class="a t" id="foot" style="left:0;width:1080px;white-space:nowrap;text-align:center;top:1470px;font-size:64px;color:#ffcf3d">الرابط في أول تعليق 👇</div>
+</div>
+<script>
+const clamp=x=>Math.min(1,Math.max(0,x)),prog=(t,a,b)=>clamp((t-a)/(b-a)),$=id=>document.getElementById(id);
+const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const CAPS=[
+ {a:.3,b:4.1,words:[['الليلة'],['هادية'],['بالمدينة...'],['أو'],['هيك'],['كنا'],['نظن'],['😴']]},
+ {a:4.4,b:7.1,big:1,shake:1,words:[['هاهاها!'],['أنا'],['الوحش!','gr'],['😈']]},
+ {a:7.4,b:11.0,shake:2,words:[['بكسّر!'],['بضرب!'],['هاهاها!'],['💥']]},
+ {a:11.3,b:13.4,words:[['ليش'],['كل'],['هالتخريب؟!'],['😨']]},
+ {a:14.4,b:18.2,words:[['لأني'],['فزت'],['بـ'],['«من الوحش»!','gold'],['🏆']]}
+];
+const caps=$('caps');
+CAPS.forEach(c=>{const d=document.createElement('div');d.className='cap t'+(c.big?' big':'');c.words.forEach(w=>{const s=document.createElement('span');s.className='w '+(w[1]||'');s.textContent=w[0];d.appendChild(s);w.el=s;});caps.appendChild(d);c.el=d;});
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const COLS=['#ff3b3b','#ffcf3d','#35e57a','#3b8bff','#fff','#ff7ad9'];
+const P=[];
+function mk(n,t0,x0,y0,spread,spmin,spvar,cut){for(let i=0;i<n;i++){const d=document.createElement('div');d.style.background=COLS[i%6];$('conf').appendChild(d);
+ const ang=-Math.PI/2+(rnd()-.5)*spread,sp=spmin+rnd()*spvar;P.push({el:d,t0,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp,r:rnd()*360,rv:(rnd()-.5)*900,x0:x0+(rnd()-.5)*cut,y0});}}
+mk(120,14.6,540,1480,2.6,500,900,500);
+window.renderAt=function(t){
+ CAPS.forEach(c=>{
+  const on=t>=c.a&&t<c.b;c.el.style.display=on?'flex':'none';if(!on)return;
+  const out=prog(t,c.b-.25,c.b);
+  c.el.style.opacity=1-out;
+  let sh='';if(c.shake){const q=t-c.a,A=(c.shake==2?16:12)*(c.shake==2?1:Math.max(0,1-q/2.5));const f=c.shake==2?(1+.06*Math.max(0,Math.sin(q*14))):1;sh=` translate(${Math.sin(q*95)*A}px,${Math.cos(q*83)*A}px) rotate(${Math.sin(q*60)*A*.12}deg) scale(${f})`;}
+  c.el.style.transform=`scale(${1-.2*out*out})`+sh;
+  c.words.forEach((w,i)=>{
+   const st=c.a+i*.13;const p=prog(t,st,st+.45);
+   w.el.style.opacity=Math.min(1,p*3);
+   const k=eb(p);let ex='';
+   if(w[1]=='shake'&&t>=st+.4&&t<st+1.4){const q=(t-st-.4),a=(1-q)*12;ex=` translate(${Math.sin(q*90)*a}px,${Math.cos(q*77)*a}px) scale(${1+.18*Math.sin(q*Math.PI)})`;}
+   if(w[1]=='gr'&&t>=st+.4){ex=` scale(${1+.1*Math.sin((t-st)*7)})`;}
+   if(w[1]=='gold'&&t>=st+.4){ex=` scale(${1+.05*Math.sin((t-st)*6)})`;}
+   w.el.style.transform=`translateY(${(1-k)*60}px) scale(${.4+.6*k})`+ex;
+  });
+ });
+ P.forEach(p=>{const ct=t-p.t0;if(ct<0||ct>3){p.el.style.display='none';return;}
+  p.el.style.display='block';const x=p.x0+p.vx*ct,y=p.y0+p.vy*ct+900*ct*ct;
+  p.el.style.opacity=clamp((3-ct)/.8);
+  p.el.style.transform=`translate(${x}px,${y}px) rotate(${p.r+p.rv*ct}deg)`;});
+ const e=$('end');const eo=prog(t,18.4,18.7);e.style.display=t>=18.4?'block':'none';e.style.opacity=eo;
+ const pop=(el,a,extra='')=>{const p=prog(t,a,a+.45);el.style.opacity=Math.min(1,p*3);el.style.transform=`scale(${.3+.7*eb(p)}) ${extra}`;};
+ if(t>=18.4){
+  const pl=1+.03*Math.sin((t-18.4)*3);
+  const lp=prog(t,18.5,19.1);$('logo').style.opacity=lp;$('logo').style.transform=`scale(${(.6+.4*eb(lp))*pl})`;
+  pop($('h1'),18.9);pop($('h2'),19.2);
+  pop($('p1'),19.5);pop($('p2'),19.8);pop($('p3'),20.1);pop($('p4'),20.5);
+  const fp=prog(t,21.5,21.9);$('foot').style.opacity=fp;$('foot').style.transform=`scale(${(t>=21.5?1+.08*Math.sin((t-21.5)*5):1)})`;
+ }
+};
+window.READY=true;
+</script></body></html>
