@@ -2,7 +2,7 @@
 -- "Pick a free premium category" gifts. A row says how many categories a player
 -- may still open for free; the app shows them a picker until it reaches 0.
 --
--- To gift another player later, run only this (User ID is in Authentication -> Users):
+-- This file gives no gift by itself. To gift a player, run this (User ID is in Authentication -> Users):
 --   insert into public.category_gifts (user_id, player_name, remaining)
 --   values ('USER-ID', 'الاسم', 1)
 --   on conflict (user_id) do update
@@ -64,8 +64,3 @@ $$;
 
 revoke all on function public.claim_category_gift(text) from public, anon;
 grant execute on function public.claim_category_gift(text) to authenticated;
-
--- First gift: one category. Running this file again does not add another.
-insert into public.category_gifts (user_id, player_name, remaining)
-values ('49a887ea-2c0b-4d25-a5a2-97aeabba7de5', 'يوسف', 1)
-on conflict (user_id) do nothing;
