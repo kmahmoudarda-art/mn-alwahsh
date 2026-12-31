@@ -14,6 +14,7 @@ import SoloGame from './pages/SoloGame';
 import SoloShare from './pages/SoloShare';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import WeeklyWinnerNotice from '@/components/game/WeeklyWinnerNotice';
+import GiftCategoryNotice from '@/components/game/GiftCategoryNotice';
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
@@ -41,7 +42,7 @@ const AuthenticatedApp = () => {
   // Render the main app
   return (
     <Routes>
-      <Route path="/" element={<><Game /><WeeklyWinnerNotice /></>} />
+      <Route path="/" element={<><Game /><WeeklyWinnerNotice /><GiftCategoryNotice /></>} />
       <Route path="/setup" element={<Game />} />
       <Route path="/game" element={<Game />} />
       <Route path="/winner" element={<Game />} />
